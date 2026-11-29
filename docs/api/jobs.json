@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T08:32:11Z",
+ "generated_at": "2026-11-29T17:35:22Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1647,
+ "count": 1646,
  "jobs": [
   {
    "id": "workday:tranetechnologies:/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529",
@@ -12075,33 +12075,6 @@
    ],
    "source": "lever",
    "h1b_approvals": 10,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261197",
-   "company": "GM financial",
-   "title": "Intern - Data Engineer",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Data & ML/AI",
-   "location": "Arlington, TX, United States",
-   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261197",
-   "posted_at": "2026-10-29",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-10-29T23:18:12Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "Java",
-    "C++",
-    "LLMs",
-    "Git"
-   ],
-   "source": "oracle",
-   "h1b_approvals": null,
    "program": "Internship",
    "remote": false
   },

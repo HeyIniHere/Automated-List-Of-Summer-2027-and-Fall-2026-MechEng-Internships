@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:32:11Z",
+ "generated_at": "2026-11-29T17:35:22Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -2129,20 +2129,6 @@
    "days_until": -74,
    "status": "open",
    "url": "https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082",
-   "note": ""
-  },
-  {
-   "company": "GM financial",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-16",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-16",
-   "days_until": -74,
-   "status": "open",
-   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261197",
    "note": ""
   },
   {
@@ -6025,6 +6011,20 @@
   },
   {
    "company": "Duracell",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-16",
+   "days_until": -74,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "GM financial",
    "last_cycle_posted": "",
    "posted_on": "2026-09-16",
    "precision": "day",

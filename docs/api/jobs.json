@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T18:46:17Z",
+ "generated_at": "2026-11-29T00:28:29Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1651,
+ "count": 1647,
  "jobs": [
   {
    "id": "workday:tranetechnologies:/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529",
@@ -19008,51 +19008,6 @@
    "remote": false
   },
   {
-   "id": "ashby:zus-health:985c43c5-3c2a-4174-831d-b53ef0d6308c",
-   "company": "Zus Health",
-   "title": "Data Acquisition Software Engineering Co-op",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Boston, MA",
-   "url": "https://jobs.ashbyhq.com/zus-health/985c43c5-3c2a-4174-831d-b53ef0d6308c",
-   "posted_at": "2026-10-14T19:21:40.712+00:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-10-28T18:22:06Z",
-   "sponsorship": "unknown",
-   "salary": "$28 per hour",
-   "skills": [
-    "Python",
-    "AWS"
-   ],
-   "source": "ashby",
-   "h1b_approvals": null,
-   "program": "Co-op",
-   "remote": false
-  },
-  {
-   "id": "lever:pattern:ad978732-7171-473d-9400-0a6fc9e23cf7",
-   "company": "Pattern",
-   "title": "Data Science Internship",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Lehi, UT, US",
-   "url": "https://jobs.lever.co/pattern/ad978732-7171-473d-9400-0a6fc9e23cf7",
-   "posted_at": "2026-10-14T19:19:14Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-10-22T23:14:00Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [],
-   "source": "lever",
-   "h1b_approvals": 2,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "workday:caci:/job/Florham-Park-NJ-US/Software-Engineering-Intern---Summer-2027_332543",
    "company": "CACI",
    "title": "Software Engineering Intern - Summer 2027",
@@ -19277,27 +19232,6 @@
    "remote": false
   },
   {
-   "id": "smartrecruiters:RESPECInc:744000155538719",
-   "company": "RESPEC",
-   "title": "Student Engineering Intern (Structural)",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Hardware",
-   "location": "Anchorage, AK, United States",
-   "url": "https://jobs.smartrecruiters.com/RESPECInc/744000155538719",
-   "posted_at": "2026-10-14T14:47:11.581Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-10-14T18:32:06Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [],
-   "source": "smartrecruiters",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "workday:globalhr:/job/US-IA-CEDAR-RAPIDS-110--400-Collins-Rd-NE--BLDG-110/Industrial-Engineering-Co-Op--Summer-Fall-2027-_01882360",
    "company": "RTX",
    "title": "Industrial Engineering Co-Op (Summer/Fall 2027)",
@@ -19363,31 +19297,6 @@
    ],
    "source": "workday",
    "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:tenstorrentuniversity:5264424007",
-   "company": "Tenstorrent",
-   "title": "Systems Intern - Validation, Software, Design, Architecture & Packaging (USA)",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Software",
-   "location": "Austin, Texas, United States; Santa Clara, California, United States",
-   "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264424007",
-   "posted_at": "2026-10-14T04:51:35-04:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-10-14T13:37:16Z",
-   "sponsorship": "unknown",
-   "salary": "$50/hr",
-   "skills": [
-    "Python",
-    "C++",
-    "Verilog"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 12,
    "program": "Internship",
    "remote": false
   },

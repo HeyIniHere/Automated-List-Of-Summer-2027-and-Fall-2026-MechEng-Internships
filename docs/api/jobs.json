@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T17:35:22Z",
+ "generated_at": "2026-11-29T23:55:29Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1646,
+ "count": 1644,
  "jobs": [
   {
    "id": "workday:tranetechnologies:/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529",
@@ -12434,27 +12434,6 @@
    "remote": false
   },
   {
-   "id": "workday:nordsonhcm:/job/USA---New-Hampshire---Salem/Manufacturing-Engineering-Intern_REQ53029",
-   "company": "Nordson",
-   "title": "Manufacturing Engineering Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Hardware",
-   "location": "USA - New Hampshire - Salem",
-   "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---New-Hampshire---Salem/Manufacturing-Engineering-Intern_REQ53029",
-   "posted_at": "2026-10-29T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-10-29T19:01:36Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [],
-   "source": "workday",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "workday:snc:/job/Lone-Tree-CO/Structural-Engineering-Intern---Summer-2027--For-SNC-Summer-2026-Interns-Only-_R0031291",
    "company": "Sierra Nevada Corporation",
    "title": "Structural Engineering Intern - Summer 2027 (For SNC Summer 2026 Interns Only)",
@@ -13295,30 +13274,6 @@
    "skills": [],
    "source": "greenhouse",
    "h1b_approvals": 2,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "workday:aaaie:/job/Arizona---Home-Teleworkers/Data-Science-Intern_R8002",
-   "company": "CSAA Insurance Group",
-   "title": "Data Science Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Arizona - Home Teleworkers",
-   "url": "https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/Data-Science-Intern_R8002",
-   "posted_at": "2026-10-27T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-10-27T23:51:27Z",
-   "sponsorship": "no-sponsorship",
-   "salary": null,
-   "skills": [
-    "Python",
-    "SQL"
-   ],
-   "source": "workday",
-   "h1b_approvals": null,
    "program": "Internship",
    "remote": false
   },

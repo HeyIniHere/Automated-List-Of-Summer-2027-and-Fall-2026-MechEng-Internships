@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:55:29Z",
+ "generated_at": "2026-11-30T07:29:08Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
  "count": 1644,
@@ -9854,6 +9854,27 @@
    "remote": false
   },
   {
+   "id": "workday:odl:/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251",
+   "company": "ODL",
+   "title": "Corporate Product Management Intern",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Zeeland, MI",
+   "url": "https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251",
+   "posted_at": "2026-11-03T00:00:00Z",
+   "posted_at_source": "relative_derived",
+   "first_seen_at": "2026-11-30T07:29:00Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": null,
+   "source": "workday",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
    "id": "workday:elkay:/job/Downers-Grove-IL/CY27-Intern---Mechanical---HVAC-Refrigeration-Engineer_REQ-020096",
    "company": "Zurn Elkay Water Solutions",
    "title": "Mechanical & HVAC Refrigeration Intern (Summer 2027)",
@@ -18442,33 +18463,6 @@
    ],
    "source": "workday",
    "h1b_approvals": 928,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:aidashinc:4436057009",
-   "company": "Aidashinc",
-   "title": "Software Engineering Intern, Backend",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Software",
-   "location": "Palo Alto, California, United States",
-   "url": "https://job-boards.greenhouse.io/aidashinc/jobs/4436057009",
-   "posted_at": "2026-10-15T20:45:35-04:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-10-17T12:58:11Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "Java",
-    "SQL",
-    "AWS",
-    "Git"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": null,
    "program": "Internship",
    "remote": false
   },

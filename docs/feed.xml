@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-11-29T23:55:29Z</updated>
+  <updated>2026-11-30T07:29:08Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:odl:/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251</id>
+    <title>ODL: Corporate Product Management Intern</title>
+    <link href="https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251"/>
+    <updated>2026-11-30T07:29:00Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Zeeland, MI</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:iconiqhandshake:8386455</id>
     <title>ICONIQ Capital: 2027 AI Engineering Intern 🛂</title>
@@ -798,13 +806,5 @@
     <updated>2026-11-20T02:56:16Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Mountain View, CA, United States · Hadoop · H-1B track record: ~1.6k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:llnl:3743990016984696</id>
-    <title>LLNL: Cybersecurity Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 🇺🇸</title>
-    <link href="https://jobs.smartrecruiters.com/llnl/3743990016984696"/>
-    <updated>2026-11-20T02:56:16Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Livermore, CA, United States · Python, Java, C++, MATLAB, Docker · sponsorship: citizens-only</summary>
   </entry>
 </feed>

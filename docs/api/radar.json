@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:29:08Z",
+ "generated_at": "2026-11-30T21:06:17Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -3546,6 +3546,20 @@
    "note": ""
   },
   {
+   "company": "Intuitive Surgical",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-02",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-02",
+   "days_until": -28,
+   "status": "open",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164381059",
+   "note": ""
+  },
+  {
    "company": "KLA",
    "last_cycle_posted": "",
    "posted_on": "2026-11-02",
@@ -4120,6 +4134,20 @@
    "note": ""
   },
   {
+   "company": "Piper Sandler",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-20",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-20",
+   "days_until": -10,
+   "status": "open",
+   "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805",
+   "note": ""
+  },
+  {
    "company": "Neros Technologies",
    "last_cycle_posted": "",
    "posted_on": "2026-11-21",
@@ -4187,6 +4215,20 @@
    "days_until": -5,
    "status": "open",
    "url": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1",
+   "note": ""
+  },
+  {
+   "company": "Gusto",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-30",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-30",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
    "note": ""
   },
   {
@@ -7046,20 +7088,6 @@
    "note": ""
   },
   {
-   "company": "Intuitive Surgical",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-02",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-02",
-   "days_until": -28,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
    "company": "TIAA",
    "last_cycle_posted": "",
    "posted_on": "2026-11-02",
@@ -7214,5 +7242,5 @@
    "note": ""
   }
  ],
- "count": 515
+ "count": 517
 }

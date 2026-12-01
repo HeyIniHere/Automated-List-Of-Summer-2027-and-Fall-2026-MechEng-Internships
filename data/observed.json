@@ -3191,11 +3191,14 @@
      "role_ids": [
       "workday:gaig:/job/Cincinnati-OH-USA/Claims-Lab-Developer-Intern---Summer-2027_R9803",
       "workday:gaig:/job/Cincinnati-OH-USA/Content-Publishing-Developer-Intern---Summer-2027_R9813",
+      "workday:gaig:/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919",
+      "workday:gaig:/job/Cincinnati-OH-USA/Desktop-AI-Intern---Summer-2027_R9817",
       "workday:gaig:/job/Cincinnati-OH-USA/DevOps-Developer-Intern---Summer-2027_R9826",
       "workday:gaig:/job/Cincinnati-OH-USA/Extreme-Programming-Engineer-Intern---Summer-2027_R9821",
-      "workday:gaig:/job/Cincinnati-OH-USA/Platform-Operations-Developer-Intern---Summer-2027_R9800"
+      "workday:gaig:/job/Cincinnati-OH-USA/Platform-Operations-Developer-Intern---Summer-2027_R9800",
+      "workday:gaig:/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1"
      ],
-     "count": 5
+     "count": 8
     }
    }
   },
@@ -6203,9 +6206,12 @@
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11167",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11231",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11266",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11308",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11320",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11324"
      ],
-     "count": 8
+     "count": 11
     }
    }
   },
@@ -6432,9 +6438,10 @@
       "greenhouse:robinhood:8142959",
       "greenhouse:robinhood:8142961",
       "greenhouse:robinhood:8142963",
-      "greenhouse:robinhood:8241738"
+      "greenhouse:robinhood:8241738",
+      "greenhouse:robinhood:8417735"
      ],
-     "count": 5
+     "count": 6
     }
    }
   },
@@ -7849,6 +7856,13 @@
      "role_ids": [
       "greenhouse:uberfreight:5194491008"
      ]
+    },
+    "Summer 2027": {
+     "first_posted": "2026-11-30",
+     "role_ids": [
+      "greenhouse:uberfreight:5476043008"
+     ],
+     "count": 1
     }
    }
   },
@@ -8659,5 +8673,5 @@
    }
   }
  },
- "updated_at": "2026-11-30T21:06:09Z"
+ "updated_at": "2026-12-01T10:46:09Z"
 }

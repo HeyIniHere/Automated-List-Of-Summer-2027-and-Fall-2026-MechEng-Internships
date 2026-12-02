@@ -1060,9 +1060,10 @@
       "greenhouse:bandwidth:8414440",
       "greenhouse:bandwidth:8414444",
       "greenhouse:bandwidth:8414448",
-      "greenhouse:bandwidth:8414452"
+      "greenhouse:bandwidth:8414452",
+      "greenhouse:bandwidth:8432223"
      ],
-     "count": 7
+     "count": 8
     }
    }
   },
@@ -3135,9 +3136,10 @@
     "Summer 2027": {
      "first_posted": "2026-10-20",
      "role_ids": [
-      "greenhouse:gofundme:8304644"
+      "greenhouse:gofundme:8304644",
+      "greenhouse:gofundme:8380488"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -3478,9 +3480,10 @@
       "oracle:ibqbjb.fa.ocs.oraclecloud.com:155583",
       "oracle:ibqbjb.fa.ocs.oraclecloud.com:155584",
       "oracle:ibqbjb.fa.ocs.oraclecloud.com:157903",
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158088"
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158088",
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158336"
      ],
-     "count": 15
+     "count": 16
     }
    }
   },
@@ -4487,6 +4490,7 @@
     "Summer 2027": {
      "first_posted": "2026-11-19",
      "role_ids": [
+      "greenhouse:lucidmotors:5290758007",
       "greenhouse:lucidmotors:5290800007",
       "greenhouse:lucidmotors:5290904007",
       "greenhouse:lucidmotors:5290911007",
@@ -4496,7 +4500,7 @@
       "greenhouse:lucidmotors:5290925007",
       "greenhouse:lucidmotors:5290947007"
      ],
-     "count": 8
+     "count": 9
     }
    }
   },
@@ -4919,6 +4923,19 @@
       "oracle:hckd.fa.us2.oraclecloud.com:2040172"
      ],
      "count": 1
+    }
+   }
+  },
+  "moloco": {
+   "name": "Moloco",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-01",
+     "role_ids": [
+      "greenhouse:moloco:8220100003",
+      "greenhouse:moloco:8220103003"
+     ],
+     "count": 2
     }
    }
   },
@@ -6201,6 +6218,7 @@
      "role_ids": [
       "oracle:ibwujb.fa.ocs.oraclecloud.com:10680",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:10681",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11150",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11153",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11154",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11167",
@@ -6211,7 +6229,7 @@
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11324"
      ],
-     "count": 11
+     "count": 12
     }
    }
   },
@@ -6234,6 +6252,13 @@
      "first_posted": "2026-09-02",
      "role_ids": [
       "greenhouse:rebuildmanufacturing:4729848005"
+     ],
+     "count": 1
+    },
+    "Summer 2027": {
+     "first_posted": "2026-12-01",
+     "role_ids": [
+      "greenhouse:rebuildmanufacturing:4759158005"
      ],
      "count": 1
     }
@@ -6747,9 +6772,10 @@
      "role_ids": [
       "greenhouse:samsungresearchamericainternship:8926019002",
       "greenhouse:samsungresearchamericainternship:8927216002",
-      "greenhouse:samsungresearchamericainternship:8955802002"
+      "greenhouse:samsungresearchamericainternship:8955802002",
+      "greenhouse:samsungresearchamericainternship:8962812002"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -6976,9 +7002,11 @@
       "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:ebdcc6cf-04da-47a7-971d-17e43f64c37c",
       "ashby:shield:043c739e-ff80-4faa-b2be-5d1e96768dfa",
       "ashby:shield:2d4c1eef-2569-46e1-9924-23588d5c5e86",
+      "ashby:shield:35c4e10c-ec77-46dd-b587-e847c9618a29",
       "ashby:shield:38ba128e-815b-4a14-b4d2-446ffc190a33",
       "ashby:shield:661d7ac4-51df-454d-82c8-2a0d94852036",
       "ashby:shield:a28e047a-ee12-452c-883b-ecd995d1b6b2",
+      "ashby:shield:ae99a34d-b5cc-44de-88ce-2aebe6874d0b",
       "ashby:shield:d5931c9e-b020-46f1-9344-9ea17768fad8",
       "ashby:shield:db04c516-d21a-449c-8bfd-1cf830eafb5a",
       "ashby:shield:ebdcc6cf-04da-47a7-971d-17e43f64c37c",
@@ -6999,7 +7027,7 @@
       "lever:shieldai:da54c482-fe62-4f60-98b1-55ac0b82b3bc",
       "lever:shieldai:db8fc063-8856-4404-991c-f287712de949"
      ],
-     "count": 31
+     "count": 33
     }
    }
   },
@@ -8673,5 +8701,5 @@
    }
   }
  },
- "updated_at": "2026-12-01T10:46:09Z"
+ "updated_at": "2026-12-02T08:41:33Z"
 }

@@ -845,6 +845,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Air",
+    "slug": "air",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Air Liquide",
     "slug": "airliquidehr",
     "ats": "workday",
@@ -8111,6 +8116,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Diamond Foundry",
+    "slug": "diamondfoundry",
+    "ats": "lever"
+  },
+  {
     "name": "Diamondback Energy",
     "slug": "diamondbackenergy",
     "ats": "workday",
@@ -9595,6 +9605,11 @@
     "name": "Eurofins",
     "slug": "Eurofins",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Euromonitor",
+    "slug": "euromonitor",
+    "ats": "workable"
   },
   {
     "name": "Euronext",
@@ -12178,6 +12193,13 @@
     "name": "Groma",
     "slug": "groma",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Groundswell",
+    "slug": "groundswell",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "groundswell"
   },
   {
     "name": "Group 1001",
@@ -15436,6 +15458,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Langan Engineering & Environmental Services",
+    "slug": "langanengineeringandenvironmentalservicesllc",
+    "ats": "greenhouse"
+  },
+  {
     "name": "LangChain",
     "slug": "langchain",
     "ats": "ashby"
@@ -16651,6 +16678,11 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "MPCCareers"
+  },
+  {
+    "name": "Marcus Thomas",
+    "slug": "marcus-thomas-careers",
+    "ats": "rippling"
   },
   {
     "name": "MARGO",
@@ -17896,6 +17928,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Monarch Quantum",
+    "slug": "monarch-quantum",
+    "ats": "workable"
+  },
+  {
     "name": "Mondelez International",
     "slug": "mdlz",
     "ats": "workday",
@@ -18146,6 +18183,11 @@
   {
     "name": "MUBI",
     "slug": "mubi",
+    "ats": "ashby"
+  },
+  {
+    "name": "Mubit",
+    "slug": "mubit",
     "ats": "ashby"
   },
   {
@@ -19555,6 +19597,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Ollama",
+    "slug": "ollama",
+    "ats": "ashby"
+  },
+  {
     "name": "Olo",
     "slug": "olo",
     "ats": "lever"
@@ -20123,6 +20170,13 @@
     "ats": "greenhouse"
   },
   {
+    "name": "OUTFRONT Media",
+    "slug": "outfrontmedia",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "outfrontmedia"
+  },
+  {
     "name": "Outmarket AI",
     "slug": "outmarket",
     "ats": "ashby"
@@ -20290,6 +20344,13 @@
     "name": "Palona AI",
     "slug": "palona",
     "ats": "workable"
+  },
+  {
+    "name": "Panduit",
+    "slug": "panduit",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "international"
   },
   {
     "name": "Panera Bread",
@@ -22100,6 +22161,13 @@
     "name": "Radix Trading",
     "slug": "radixuniversity",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Rady Children's Health",
+    "slug": "rch",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "Careers"
   },
   {
     "name": "Raft",
@@ -25023,6 +25091,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "SpaceX",
+    "slug": "spacexglobal",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Spacial AI",
     "slug": "spacial",
     "ats": "ashby"
@@ -25837,6 +25910,11 @@
   {
     "name": "Sycamore",
     "slug": "sycamore",
+    "ats": "ashby"
+  },
+  {
+    "name": "Sygaldry Technologies",
+    "slug": "sygaldry-technologies",
     "ats": "ashby"
   },
   {
@@ -27739,6 +27817,11 @@
     "name": "Twilio",
     "slug": "twilio",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Twin Labs",
+    "slug": "twin-so",
+    "ats": "ashby"
   },
   {
     "name": "Twist Bioscience",
@@ -29693,6 +29776,13 @@
     "name": "Withum",
     "slug": "withumsmithbrown",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Withum",
+    "slug": "withum",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "CR_Career_Site"
   },
   {
     "name": "Wiz",

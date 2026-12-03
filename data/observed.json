@@ -60,9 +60,10 @@
       "smartrecruiters:AbbVie:3743990015679386",
       "smartrecruiters:AbbVie:3743990015684476",
       "smartrecruiters:AbbVie:3743990015684516",
-      "smartrecruiters:AbbVie:3743990016414086"
+      "smartrecruiters:AbbVie:3743990016414086",
+      "smartrecruiters:AbbVie:3743990017189496"
      ],
-     "count": 11
+     "count": 12
     }
    }
   },
@@ -172,9 +173,10 @@
       "smartrecruiters:AECOM2:744000157611879",
       "smartrecruiters:AECOM2:744000157611929",
       "smartrecruiters:AECOM2:744000158171520",
-      "smartrecruiters:AECOM2:744000160245149"
+      "smartrecruiters:AECOM2:744000160245149",
+      "smartrecruiters:AECOM2:744000164877759"
      ],
-     "count": 22
+     "count": 23
     }
    }
   },
@@ -1554,11 +1556,12 @@
      "count": 1
     },
     "Summer 2027": {
-     "first_posted": "2026-10-27",
+     "first_posted": "2026-09-07",
      "role_ids": [
+      "greenhouse:castelioncorporation:4386047009",
       "greenhouse:castelioncorporation:4468205009"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -3137,9 +3140,10 @@
      "first_posted": "2026-10-20",
      "role_ids": [
       "greenhouse:gofundme:8304644",
-      "greenhouse:gofundme:8380488"
+      "greenhouse:gofundme:8380488",
+      "greenhouse:gofundme:8438752"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -4213,6 +4217,18 @@
       "workday:llbean:/job/Freeport-ME/Software-Developer-Intern--Summer-2027-_JR11274-1"
      ],
      "count": 3
+    }
+   }
+  },
+  "langan engineering environmental services": {
+   "name": "Langan Engineering & Environmental Services",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-10-22",
+     "role_ids": [
+      "greenhouse:langanengineeringandenvironmentalservicesllc:4451342009"
+     ],
+     "count": 1
     }
    }
   },
@@ -6005,6 +6021,18 @@
     }
    }
   },
+  "podium": {
+   "name": "Podium",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-02",
+     "role_ids": [
+      "greenhouse:podium81:8396524"
+     ],
+     "count": 1
+    }
+   }
+  },
   "poet": {
    "name": "POET",
    "cycles": {
@@ -6773,9 +6801,10 @@
       "greenhouse:samsungresearchamericainternship:8926019002",
       "greenhouse:samsungresearchamericainternship:8927216002",
       "greenhouse:samsungresearchamericainternship:8955802002",
-      "greenhouse:samsungresearchamericainternship:8962812002"
+      "greenhouse:samsungresearchamericainternship:8962812002",
+      "greenhouse:samsungresearchamericainternship:8969975002"
      ],
-     "count": 4
+     "count": 5
     }
    }
   },
@@ -8528,9 +8557,10 @@
       "oracle:emit.fa.ca3.oraclecloud.com:98938",
       "oracle:emit.fa.ca3.oraclecloud.com:98940",
       "oracle:emit.fa.ca3.oraclecloud.com:99140",
-      "oracle:emit.fa.ca3.oraclecloud.com:99351"
+      "oracle:emit.fa.ca3.oraclecloud.com:99351",
+      "oracle:emit.fa.ca3.oraclecloud.com:99759"
      ],
-     "count": 61
+     "count": 62
     }
    }
   },
@@ -8701,5 +8731,5 @@
    }
   }
  },
- "updated_at": "2026-12-02T08:41:33Z"
+ "updated_at": "2026-12-03T11:11:33Z"
 }

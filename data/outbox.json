@@ -1,3 +1,13 @@
 {
-  "pending": []
+  "pending": [
+    "lever:chirprobotics:28bb278a-a1f9-4a90-899c-d46c13feff09",
+    "greenhouse:dlhcorporation:5316431007",
+    "greenhouse:gelbergroup:4734092006",
+    "oracle:ibqbjb.fa.ocs.oraclecloud.com:159301",
+    "ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8",
+    "lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb",
+    "ashby:starfish-space-inc:9b4ba138-abe7-44a4-90e9-50fab227bd9d",
+    "greenhouse:tanium:8181019",
+    "greenhouse:usafacts:4532708009"
+  ]
 }

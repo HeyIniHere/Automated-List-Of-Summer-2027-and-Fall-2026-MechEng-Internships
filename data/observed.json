@@ -445,7 +445,7 @@
     },
     "Summer 2027": {
      "first_posted": "2026-05-13",
-     "count": 28,
+     "count": 29,
      "role_ids": [
       "amazon:amazon:10418355",
       "amazon:amazon:10456239",
@@ -474,7 +474,8 @@
       "amazon:amazon:10605132",
       "amazon:amazon:10605141",
       "amazon:amazon:10606968",
-      "amazon:amazon:10609992"
+      "amazon:amazon:10609992",
+      "amazon:amazon:10620592"
      ]
     }
    }
@@ -1558,10 +1559,11 @@
     "Summer 2027": {
      "first_posted": "2026-09-07",
      "role_ids": [
+      "greenhouse:castelioncorporation:4386032009",
       "greenhouse:castelioncorporation:4386047009",
       "greenhouse:castelioncorporation:4468205009"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -2970,10 +2972,12 @@
       "workday:generalmotors:/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474",
       "workday:generalmotors:/job/Lockport-New-York-United-States-of-America/XMLNAME-2027-Manufacturing-Intern---University-of-Buffalo_JR-202623880-1",
       "workday:generalmotors:/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Motorsports-Aero-Thermal-Engineering_JR-202619861",
+      "workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410",
       "workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439",
       "workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508",
       "workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI--Masters-_JR-202622540",
       "workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132",
+      "workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--AV-AI-Platform_JR-202621695",
       "workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--Embodied-AI_JR-202624034",
       "workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655",
       "workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Engineer--Autonomous-Vehicle--Simulation_JR-202621503",
@@ -2996,7 +3000,7 @@
       "workday:generalmotors:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping--Masters-_JR-202622539",
       "workday:generalmotors:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping_JR-202621778"
      ],
-     "count": 29
+     "count": 31
     }
    }
   },
@@ -3140,10 +3144,11 @@
      "first_posted": "2026-10-20",
      "role_ids": [
       "greenhouse:gofundme:8304644",
+      "greenhouse:gofundme:8380406",
       "greenhouse:gofundme:8380488",
       "greenhouse:gofundme:8438752"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -5723,9 +5728,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-17",
      "role_ids": [
-      "oracle:eeho.fa.us2.oraclecloud.com:350821"
+      "oracle:eeho.fa.us2.oraclecloud.com:350821",
+      "oracle:eeho.fa.us2.oraclecloud.com:352642"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -6311,6 +6317,18 @@
      "first_posted": "2026-08-05",
      "role_ids": [
       "workday:regions:/job/Mobile-AL---RSA-Tower/XMLNAME-2027-ETP-Intern---Corporate-Banking-Group--Commercial-Credit-Products--Mobile--AL_R104975"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "rehiko": {
+   "name": "Rehiko",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-19",
+     "role_ids": [
+      "workday:rehlko:/job/SheboyganWI/Manufacturing-Engineering-Co-Op-2027_R05223"
      ],
      "count": 1
     }
@@ -8013,9 +8031,10 @@
      "first_posted": "2026-09-18",
      "role_ids": [
       "smartrecruiters:VeoliaEnvironnementSA:744000150460339",
-      "smartrecruiters:VeoliaEnvironnementSA:744000163377969"
+      "smartrecruiters:VeoliaEnvironnementSA:744000163377969",
+      "smartrecruiters:VeoliaEnvironnementSA:744000165163229"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -8731,5 +8750,5 @@
    }
   }
  },
- "updated_at": "2026-12-03T11:11:33Z"
+ "updated_at": "2026-12-04T07:44:07Z"
 }

@@ -6261,9 +6261,10 @@
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11308",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11320",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11324"
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11324",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11383"
      ],
-     "count": 12
+     "count": 13
     }
    }
   },
@@ -7718,6 +7719,19 @@
     }
    }
   },
+  "thornton tomasetti": {
+   "name": "Thornton Tomasetti",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-20",
+     "role_ids": [
+      "workday:tt:/job/Fort-Lauderdale-FL-USA/Structural-Engineer-Intern_R7623",
+      "workday:tt:/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675"
+     ],
+     "count": 2
+    }
+   }
+  },
   "thrivent": {
    "name": "Thrivent",
    "cycles": {
@@ -8655,12 +8669,13 @@
       "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103638",
       "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103645",
       "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103657",
+      "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----AI_JR103639",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Data-Scientist_JR103610",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103652",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660"
      ],
-     "count": 12
+     "count": 13
     }
    }
   },
@@ -8750,5 +8765,5 @@
    }
   }
  },
- "updated_at": "2026-12-04T07:44:07Z"
+ "updated_at": "2026-12-04T17:00:05Z"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:23:10Z",
+ "generated_at": "2026-12-05T23:01:37Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -4232,6 +4232,20 @@
    "note": ""
   },
   {
+   "company": "Tactile Medical",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-04",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009",
+   "note": ""
+  },
+  {
    "company": "APEX Analytix",
    "last_cycle_posted": "",
    "posted_on": "",
@@ -7424,5 +7438,5 @@
    "note": ""
   }
  ],
- "count": 530
+ "count": 531
 }

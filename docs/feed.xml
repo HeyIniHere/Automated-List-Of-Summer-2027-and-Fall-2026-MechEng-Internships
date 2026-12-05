@@ -5,15 +5,39 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-05T07:02:33Z</updated>
+  <updated>2026-12-05T16:23:10Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:workable:digital-control:2A497E0393</id>
-    <title>Digital Control: Manufacturing Engineering Intern</title>
-    <link href="https://apply.workable.com/digital-control/j/2A497E0393/"/>
-    <updated>2026-12-05T07:02:28Z</updated>
+    <id>urn:intern-engine:workday:conning:/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136</id>
+    <title>Conning: Investment Data Analyst Intern (Summer 2027)</title>
+    <link href="https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136"/>
+    <updated>2026-12-05T16:23:02Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Kent, Washington, United States · $27/hr</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Hartford, CT · $25/hr · SQL, Tableau</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982</id>
+    <title>OCLC: Software Engineer Summer Intern</title>
+    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982"/>
+    <updated>2026-12-05T16:23:02Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Dublin, OH / Hybrid · Java, TypeScript, React, Git · H-1B track record: ~56 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:sevenresearch:5503416008</id>
+    <title>Seven Research: Machine Learning Engineer - Summer Intern</title>
+    <link href="https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"/>
+    <updated>2026-12-05T16:23:02Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · New York</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:swib:/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331</id>
+    <title>State of Wisconsin Investment Board: Data Scientist Intern</title>
+    <link href="https://swib.wd12.myworkdayjobs.com/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331"/>
+    <updated>2026-12-05T16:23:02Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Madison Wisconsin · Python, SQL</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e</id>
@@ -22,6 +46,14 @@
     <updated>2026-12-05T07:02:28Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Tukwila, Washington · $1.2K – $1.4K per week • Multiple Ranges · Python, C++ · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:digital-control:2A497E0393</id>
+    <title>Digital Control: Manufacturing Engineering Intern</title>
+    <link href="https://apply.workable.com/digital-control/j/2A497E0393/"/>
+    <updated>2026-12-05T07:02:28Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Kent, Washington, United States · $27/hr</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:veradigm:/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252</id>
@@ -232,14 +264,6 @@
     <summary>Not stated · Hardware · Del Rio, TX, United States · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:160518</id>
-    <title>Honeywell: Product Management Intern (Richardson, TX) 🇺🇸</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160518"/>
-    <updated>2026-12-04T07:44:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Richardson, TX, United States · $20/hr · sponsorship: citizens-only · H-1B track record: ~229 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:smartrecruiters:Solidigm:744000165085689</id>
     <title>Solidigm: AI Software Engineer Intern</title>
     <link href="https://jobs.smartrecruiters.com/Solidigm/744000165085689"/>
@@ -358,14 +382,6 @@
     <updated>2026-12-03T11:11:33Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · New York, New York, United States · 22 USD/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hdjq.fa.us2.oraclecloud.com:26014893</id>
-    <title>Emerson Electric: Mechanical Engineering Intern</title>
-    <link href="https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014893"/>
-    <updated>2026-12-03T11:11:33Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Pittsburgh, PA, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:AECOM2:744000164877759</id>
@@ -790,21 +806,5 @@
     <updated>2026-11-26T23:40:24Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · San Francisco, CA · $70/hr · Python, Java, C++, Kotlin</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:cssmerge:8963704002</id>
-    <title>Atoms: Software Engineering Intern - 2027 Summer Term</title>
-    <link href="https://job-boards.greenhouse.io/cssmerge/jobs/8963704002"/>
-    <updated>2026-11-26T23:40:24Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, CA · $70/hr · Python, Java, C++, Kotlin</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:queracomputinginc:5495037008</id>
-    <title>QuEra Computing: Internship – Technical Product Management</title>
-    <link href="https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008"/>
-    <updated>2026-11-26T04:51:57Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Boston, MA, USA</summary>
   </entry>
 </feed>

@@ -1904,6 +1904,18 @@
     }
    }
   },
+  "conning": {
+   "name": "Conning",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-30",
+     "role_ids": [
+      "workday:conning:/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136"
+     ],
+     "count": 1
+    }
+   }
+  },
   "continental": {
    "name": "Continental",
    "cycles": {
@@ -5624,6 +5636,18 @@
     }
    }
   },
+  "oclc": {
+   "name": "OCLC",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-04",
+     "role_ids": [
+      "workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982"
+     ],
+     "count": 1
+    }
+   }
+  },
   "old mission": {
    "name": "Old Mission",
    "cycles": {
@@ -8816,5 +8840,5 @@
    }
   }
  },
- "updated_at": "2026-12-05T07:02:28Z"
+ "updated_at": "2026-12-05T16:23:02Z"
 }

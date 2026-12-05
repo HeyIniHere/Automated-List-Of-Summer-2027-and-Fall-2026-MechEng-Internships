@@ -2185,9 +2185,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-25",
      "role_ids": [
+      "workable:digital-control:2A497E0393",
       "workable:digital-control:AB9A181560"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -6351,7 +6352,7 @@
    "name": "Rehiko",
    "cycles": {
     "Summer 2027": {
-     "first_posted": "2026-11-19",
+     "first_posted": "2026-11-18",
      "role_ids": [
       "workday:rehlko:/job/SheboyganWI/Manufacturing-Engineering-Co-Op-2027_R05223"
      ],
@@ -7438,9 +7439,10 @@
     "Summer 2027": {
      "first_posted": "2026-12-03",
      "role_ids": [
-      "ashby:starfish-space-inc:9b4ba138-abe7-44a4-90e9-50fab227bd9d"
+      "ashby:starfish-space-inc:9b4ba138-abe7-44a4-90e9-50fab227bd9d",
+      "ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -8814,5 +8816,5 @@
    }
   }
  },
- "updated_at": "2026-12-04T23:44:55Z"
+ "updated_at": "2026-12-05T07:02:28Z"
 }

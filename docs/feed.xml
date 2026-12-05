@@ -5,15 +5,47 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-04T23:45:03Z</updated>
+  <updated>2026-12-05T07:02:33Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:lever:chirprobotics:28bb278a-a1f9-4a90-899c-d46c13feff09</id>
-    <title>CHIRP Robotics: Hardware Intern – Electrical / Embedded Systems 🇺🇸</title>
-    <link href="https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09"/>
-    <updated>2026-12-04T23:44:55Z</updated>
+    <id>urn:intern-engine:workable:digital-control:2A497E0393</id>
+    <title>Digital Control: Manufacturing Engineering Intern</title>
+    <link href="https://apply.workable.com/digital-control/j/2A497E0393/"/>
+    <updated>2026-12-05T07:02:28Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Kent, Washington, United States · $27/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e</id>
+    <title>Starfish Space: Software Engineering Intern 🇺🇸</title>
+    <link href="https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e"/>
+    <updated>2026-12-05T07:02:28Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Tukwila, Washington · $1.2K – $1.4K per week • Multiple Ranges · Python, C++ · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:veradigm:/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252</id>
+    <title>Veradigm: Product Management Intern - Payerpath 🛂</title>
+    <link href="https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252"/>
+    <updated>2026-12-05T07:02:28Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Hardware · Torrance, CA · 30,000–60,000 USD/yr · Python, C++, Git · sponsorship: citizens-only</summary>
+    <summary>Not stated · Software · Raleigh, NC · Python, SQL, Tableau · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8</id>
+    <title>Podium Automation: Software Engineer Intern (Summer 2027)</title>
+    <link href="https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8"/>
+    <updated>2026-12-04T23:44:55Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York City · TypeScript, SQL, AWS, Docker, Terraform</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:starfish-space-inc:9b4ba138-abe7-44a4-90e9-50fab227bd9d</id>
+    <title>Starfish Space: Mechanical Engineering Intern</title>
+    <link href="https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d"/>
+    <updated>2026-12-04T23:44:55Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Tukwila, Washington · $1.2K – $1.4K per week • Multiple Ranges</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:dlhcorporation:5316431007</id>
@@ -32,38 +64,6 @@
     <summary>Summer 2027 · Software · Chicago, IL · $25/hr · Linux</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159301</id>
-    <title>Honeywell: Full Stack Data Engineer (Masters Coop)</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301"/>
-    <updated>2026-12-04T23:44:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Atlanta, GA, United States · Python, Java, C++ · H-1B track record: ~229 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8</id>
-    <title>Podium Automation: Software Engineer Intern (Summer 2027)</title>
-    <link href="https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8"/>
-    <updated>2026-12-04T23:44:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York City · TypeScript, SQL, AWS, Docker, Terraform</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb</id>
-    <title>Sonatype: Software Engineer Intern - 2027 Summer 🛂</title>
-    <link href="https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"/>
-    <updated>2026-12-04T23:44:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Atlanta, GA - Hybrid · Python, Java, JavaScript, SQL, Linux · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:starfish-space-inc:9b4ba138-abe7-44a4-90e9-50fab227bd9d</id>
-    <title>Starfish Space: Mechanical Engineering Intern</title>
-    <link href="https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d"/>
-    <updated>2026-12-04T23:44:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Tukwila, Washington</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:tanium:8181019</id>
     <title>Tanium: Product Management Intern – Summer 2027</title>
     <link href="https://job-boards.greenhouse.io/tanium/jobs/8181019"/>
@@ -78,6 +78,30 @@
     <updated>2026-12-04T23:44:55Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · $33/hr · Python, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:chirprobotics:28bb278a-a1f9-4a90-899c-d46c13feff09</id>
+    <title>CHIRP Robotics: Hardware Intern – Electrical / Embedded Systems 🇺🇸</title>
+    <link href="https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09"/>
+    <updated>2026-12-04T23:44:55Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Torrance, CA · 30,000–60,000 USD/yr · Python, C++, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb</id>
+    <title>Sonatype: Software Engineer Intern - 2027 Summer 🛂</title>
+    <link href="https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"/>
+    <updated>2026-12-04T23:44:55Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Atlanta, GA - Hybrid · Python, Java, JavaScript, SQL, Linux · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159301</id>
+    <title>Honeywell: Full Stack Data Engineer (Masters Coop)</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301"/>
+    <updated>2026-12-04T23:44:55Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Atlanta, GA, United States · Python, Java, C++ · H-1B track record: ~229 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11383</id>
@@ -782,29 +806,5 @@
     <updated>2026-11-26T04:51:57Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Boston, MA, USA</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:veeva:4738ae75-9f7b-4082-b129-69fb82f6d7b2</id>
-    <title>Veeva Systems: Intern Software Engineer (Summer 2027) 🛂</title>
-    <link href="https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2"/>
-    <updated>2026-11-26T04:51:57Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Massachusetts - Boston · $35/hr · Python, Java, Rust, TypeScript, JavaScript · sponsorship: no-sponsorship · H-1B track record: ~86 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:veeva:f277bc52-1dd6-4447-ac3b-a6127e625ec7</id>
-    <title>Veeva Systems: Intern Software Engineer (Summer 2027) 🛂</title>
-    <link href="https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7"/>
-    <updated>2026-11-26T04:51:57Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · California - Pleasanton · $40/hr · Python, Java, Rust, TypeScript, JavaScript · sponsorship: no-sponsorship · H-1B track record: ~86 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:coinbase:8415869</id>
-    <title>Coinbase: Security Engineer Intern</title>
-    <link href="https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869"/>
-    <updated>2026-11-25T22:21:37Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Hybrid - New York, NY · Python, LLMs, AWS, Git · H-1B track record: ~291 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

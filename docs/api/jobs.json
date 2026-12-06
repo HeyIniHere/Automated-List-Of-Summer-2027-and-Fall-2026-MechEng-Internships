@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T13:09:29Z",
+ "generated_at": "2026-12-06T21:43:56Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1647,
+ "count": 1646,
  "jobs": [
   {
    "id": "ashby:clera:ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc",
@@ -2602,27 +2602,6 @@
    "skills": [],
    "source": "greenhouse",
    "h1b_approvals": 42,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "oracle:iadugs.fa.ocs.oraclecloud.com:1903",
-   "company": "Legrand",
-   "title": "Manufacturing Engineering Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Hardware",
-   "location": "Canonsburg, PA, United States",
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1903",
-   "posted_at": "2026-11-24",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-11-24T17:21:58Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [],
-   "source": "oracle",
-   "h1b_approvals": 2,
    "program": "Internship",
    "remote": false
   },

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T03:53:34Z",
- "duration_seconds": 104.5,
+ "generated_at": "2026-12-06T13:09:23Z",
+ "duration_seconds": 245.2,
  "companies_total": 5361,
  "companies_by_source": {
   "greenhouse": 1253,
@@ -16,23 +16,25 @@
   "breezy": 20,
   "eightfold": 1
  },
- "quarantined": 1975,
- "fetched_ok": 3344,
- "fetch_errors": 42,
+ "quarantined": 1543,
+ "fetched_ok": 3357,
+ "fetch_errors": 461,
  "errors_by_source": {
-  "ashby": 2,
-  "workday": 38,
-  "workable": 1,
-  "greenhouse": 1
+  "ashby": 55,
+  "workday": 281,
+  "greenhouse": 55,
+  "rippling": 3,
+  "lever": 38,
+  "workable": 29
  },
- "fetch_success_rate": 0.988,
- "fetch_success_rate_registry": 0.624,
- "snapshots_complete": 3314,
+ "fetch_success_rate": 0.879,
+ "fetch_success_rate_registry": 0.626,
+ "snapshots_complete": 3327,
  "snapshots_partial": 30,
- "roles_matched": 637,
- "dropped_no_year_in_title": 494,
- "dropped_offcycle_by_text": 112,
- "roles_cycle_inferred": 474,
+ "roles_matched": 631,
+ "dropped_no_year_in_title": 498,
+ "dropped_offcycle_by_text": 114,
+ "roles_cycle_inferred": 472,
  "roles_by_source": {
   "amazon": 23,
   "ashby": 96,
@@ -44,28 +46,28 @@
   "rippling": 12,
   "smartrecruiters": 153,
   "workable": 18,
-  "workday": 940
+  "workday": 936
  },
  "roles_by_cycle": {
-  "Summer 2027": 1143,
+  "Summer 2027": 1141,
   "Fall 2026": 35,
-  "Not stated": 474
+  "Not stated": 472
  },
  "roles_by_region": {
-  "US": 1651
+  "US": 1647
  },
  "sponsorship_counts": {
-  "unknown": 1056,
+  "unknown": 1053,
   "citizens-only": 442,
-  "no-sponsorship": 142,
+  "no-sponsorship": 141,
   "offers": 11
  },
  "posted_date_coverage": 0.991,
- "enriched_this_run": 0,
- "enrichment_detail_fetches": 0,
- "purged_this_run": 3,
+ "enriched_this_run": 2,
+ "enrichment_detail_fetches": 2,
+ "purged_this_run": 1,
  "new_this_run": 0,
- "open_total": 1651,
+ "open_total": 1647,
  "detection_latency": {
   "median_minutes": 710.0,
   "p95_minutes": 1979.8,
@@ -74,7 +76,7 @@
   "basis": "roles published in the window with an exact source timestamp"
  },
  "posting_lifetime": {
-  "median_days": 20,
-  "sample_size": 2443
+  "median_days": 20.0,
+  "sample_size": 2446
  }
 }

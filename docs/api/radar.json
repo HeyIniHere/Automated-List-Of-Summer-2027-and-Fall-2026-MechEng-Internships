@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T03:53:40Z",
+ "generated_at": "2026-12-06T13:09:29Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -3630,20 +3630,6 @@
    "note": ""
   },
   {
-   "company": "Marmon Holdings",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-06",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-06",
-   "days_until": -30,
-   "status": "open",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Mt-Juliet-TN/Mechanical-Engineer-Co-op--Summer-2027-_JR0000047210-1",
-   "note": ""
-  },
-  {
    "company": "Match Group",
    "last_cycle_posted": "",
    "posted_on": "2026-11-06",
@@ -4075,20 +4061,6 @@
    "days_until": -11,
    "status": "open",
    "url": "https://apply.workable.com/digital-control/j/2A497E0393/",
-   "note": ""
-  },
-  {
-   "company": "Vertex Pharmaceuticals",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-25",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-25",
-   "days_until": -11,
-   "status": "open",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1",
    "note": ""
   },
   {
@@ -7256,6 +7228,20 @@
    "note": ""
   },
   {
+   "company": "Marmon Holdings",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-06",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-06",
+   "days_until": -30,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
    "company": "Ryder System",
    "last_cycle_posted": "",
    "posted_on": "2026-11-06",
@@ -7419,6 +7405,20 @@
    "source": "engine",
    "expected": "2026-11-21",
    "days_until": -15,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Vertex Pharmaceuticals",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-25",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-25",
+   "days_until": -11,
    "status": "dropped",
    "url": "",
    "note": ""

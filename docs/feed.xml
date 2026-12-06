@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-05T23:01:37Z</updated>
+  <updated>2026-12-06T03:53:40Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:ashby:clera:ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc</id>
@@ -16,22 +16,6 @@
     <summary>Not stated · Software · United States · TypeScript, Swift, Kotlin</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:marmon:/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1</id>
-    <title>Marmon Holdings: Mechanical Engineering Intern</title>
-    <link href="https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Amherst, NH</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3</id>
-    <title>Rescale: Intern - Agentic AI Solutions</title>
-    <link href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $41.73 per hour · H-1B track record: ~13 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912</id>
     <title>Rescale: Intern - Software Engineer, AI</title>
     <link href="https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912"/>
@@ -40,12 +24,12 @@
     <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $48.45 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:tactilemedical:4533268009</id>
-    <title>Tactile Medical: Digital Firmware Engineer Intern</title>
-    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"/>
+    <id>urn:intern-engine:ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3</id>
+    <title>Rescale: Intern - Agentic AI Solutions</title>
+    <link href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"/>
     <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Minneapolis, Minnesota · $24/hr · Python, C++</summary>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $41.73 per hour · H-1B track record: ~13 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:tactilemedical:4523831009</id>
@@ -64,17 +48,25 @@
     <summary>Summer 2027 · Software · Minneapolis, Minnesota · $24/hr · Python, Java, C#, JavaScript, SQL</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:terrapowerllc:4535287009</id>
-    <title>TerraPower: AI Developer Intern - Finance</title>
-    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"/>
+    <id>urn:intern-engine:greenhouse:tactilemedical:4533268009</id>
+    <title>Tactile Medical: Digital Firmware Engineer Intern</title>
+    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"/>
     <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Minneapolis, Minnesota · $24/hr · Python, C++</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:terrapowerllc:4535157009</id>
     <title>TerraPower: AI Developer Intern - HR Technology &amp; Workforce Intelligence</title>
     <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"/>
+    <updated>2026-12-05T23:01:30Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535287009</id>
+    <title>TerraPower: AI Developer Intern - Finance</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"/>
     <updated>2026-12-05T23:01:30Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
@@ -94,6 +86,14 @@
     <updated>2026-12-05T23:01:30Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · Bellevue, WA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:marmon:/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1</id>
+    <title>Marmon Holdings: Mechanical Engineering Intern</title>
+    <link href="https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1"/>
+    <updated>2026-12-05T23:01:30Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Amherst, NH</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:sevenresearch:5503416008</id>

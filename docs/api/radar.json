@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:12:57Z",
+ "generated_at": "2026-12-07T15:00:22Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -379,20 +379,6 @@
    "days_until": -126,
    "status": "open",
    "url": "https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667",
-   "note": ""
-  },
-  {
-   "company": "Pentair",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-04",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-04",
-   "days_until": -125,
-   "status": "open",
-   "url": "https://pentair.wd5.myworkdayjobs.com/pentair_careers/job/Golden-Valley-MN/IT---Cybersecurity-Leadership-Development-Internship-Program----Summer-2027_R23700",
    "note": ""
   },
   {
@@ -1317,20 +1303,6 @@
    "days_until": -95,
    "status": "open",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-   "note": ""
-  },
-  {
-   "company": "AMCA",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-04",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-04",
-   "days_until": -94,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/amca/jobs/4396629009",
    "note": ""
   },
   {
@@ -4834,6 +4806,20 @@
    "note": ""
   },
   {
+   "company": "Pentair",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-04",
+   "days_until": -125,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
    "company": "Regions Bank",
    "last_cycle_posted": "",
    "posted_on": "2026-08-05",
@@ -5571,6 +5557,20 @@
    "source": "engine",
    "expected": "2026-09-03",
    "days_until": -95,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "AMCA",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-04",
+   "days_until": -94,
    "status": "dropped",
    "url": "",
    "note": ""

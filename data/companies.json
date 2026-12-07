@@ -7739,6 +7739,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Data Systems Analysts",
+    "slug": "dsa-coop",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Databricks",
     "slug": "databricks",
     "ats": "greenhouse"
@@ -14986,6 +14991,13 @@
     "name": "KAYAK",
     "slug": "kayak",
     "ats": "ashby"
+  },
+  {
+    "name": "KBP Brands",
+    "slug": "kbpbrands",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "Careers"
   },
   {
     "name": "KBR",
@@ -27071,6 +27083,11 @@
     "name": "Thinkingbox",
     "slug": "thinkingbox",
     "ats": "lever"
+  },
+  {
+    "name": "Third Wave Systems",
+    "slug": "third-wave-systems",
+    "ats": "workable"
   },
   {
     "name": "Thomas & Hutton",

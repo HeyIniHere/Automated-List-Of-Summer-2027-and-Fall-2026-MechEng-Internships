@@ -1,27 +1,3 @@
 {
-  "pending": [
-    "smartrecruiters:AECOM2:744000165832033",
-    "workday:globalfoundries:/job/USA---Vermont---Essex-Junction/Manufacturing-Quality-Intern--Summer-2026-_JR-2604947",
-    "greenhouse:grvty:4538647009",
-    "greenhouse:heartflowinc:6279609004",
-    "greenhouse:heartflowinc:6282222004",
-    "greenhouse:icapitalnetwork:8958678002",
-    "smartrecruiters:Intuitive:744000165830379",
-    "workday:kla:/job/Milpitas-CA/Research-Scientist-Intern_2643516-1",
-    "workday:kla:/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
-    "workday:kla:/job/Milpitas-CA/Mechanical-Engineering-Internship_2643486-1",
-    "workday:kla:/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
-    "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619",
-    "workday:oceanspray:/job/Middleboro-MA/Manufacturing-Operations-Intern_R5542",
-    "greenhouse:pinterest:8443043",
-    "smartrecruiters:BoschGroup:744000165828909",
-    "greenhouse:trace3:8460690",
-    "workday:transunion:/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450",
-    "smartrecruiters:VeoliaEnvironnementSA:744000165849499",
-    "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1",
-    "lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-    "oracle:emit.fa.ca3.oraclecloud.com:100518",
-    "greenhouse:xpengmotors:8975276002",
-    "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265"
-  ]
+  "pending": []
 }

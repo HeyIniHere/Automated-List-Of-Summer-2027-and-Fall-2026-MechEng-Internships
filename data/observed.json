@@ -5024,9 +5024,10 @@
      "first_posted": "2026-10-23",
      "role_ids": [
       "greenhouse:mongodb:8209134",
-      "greenhouse:mongodb:8346138"
+      "greenhouse:mongodb:8346138",
+      "greenhouse:mongodb:8462940"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -5193,9 +5194,10 @@
      "first_posted": "2026-09-29",
      "role_ids": [
       "greenhouse:nationallifeinsurancecompany:4403876009",
-      "greenhouse:nationallifeinsurancecompany:4449670009"
+      "greenhouse:nationallifeinsurancecompany:4449670009",
+      "greenhouse:nationallifeinsurancecompany:4489020009"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -7456,9 +7458,10 @@
       "oracle:hdhl.fa.us6.oraclecloud.com:1008822",
       "oracle:hdhl.fa.us6.oraclecloud.com:1008995",
       "oracle:hdhl.fa.us6.oraclecloud.com:1009005",
-      "oracle:hdhl.fa.us6.oraclecloud.com:1009026"
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009026",
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009203"
      ],
-     "count": 54
+     "count": 55
     }
    }
   },
@@ -8078,6 +8081,18 @@
       "workday:hcmportal:/job/US---UTAH-REGIONAL-HUB-UTLKE/XMLNAME-2027-Industrial-Engineering-Summer-Intern---Salt-Lake-City--UT_R26030699"
      ],
      "count": 10
+    }
+   }
+  },
+  "university corporation for atmospheric research": {
+   "name": "University Corporation for Atmospheric Research",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-03",
+     "role_ids": [
+      "workday:ucar:/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2"
+     ],
+     "count": 1
     }
    }
   },
@@ -8874,5 +8889,5 @@
    }
   }
  },
- "updated_at": "2026-12-08T04:21:21Z"
+ "updated_at": "2026-12-08T16:31:56Z"
 }

@@ -3137,10 +3137,11 @@
       "workday:globalfoundries:/job/USA---Vermont---Essex-Junction/Advanced-Manufacturing-Process-Engineering-Intern--Summer-2027-_JR-2604659",
       "workday:globalfoundries:/job/USA---Vermont---Essex-Junction/Industrial-Engineering-Intern--Summer-2027-_JR-2604569",
       "workday:globalfoundries:/job/USA---Vermont---Essex-Junction/Industrial-Engineering-Intern--Summer-2027-_JR-2604630",
+      "workday:globalfoundries:/job/USA---Vermont---Essex-Junction/Manufacturing-Quality-Intern--Summer-2026-_JR-2604947",
       "workday:globalfoundries:/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656",
       "workday:globalfoundries:/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604666"
      ],
-     "count": 13
+     "count": 14
     }
    }
   },
@@ -3347,9 +3348,11 @@
     "Summer 2027": {
      "first_posted": "2026-11-19",
      "role_ids": [
-      "greenhouse:heartflowinc:6263395004"
+      "greenhouse:heartflowinc:6263395004",
+      "greenhouse:heartflowinc:6279609004",
+      "greenhouse:heartflowinc:6282222004"
      ],
-     "count": 1
+     "count": 3
     }
    }
   },
@@ -3676,9 +3679,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-20",
      "role_ids": [
-      "greenhouse:icapitalnetwork:8944694002"
+      "greenhouse:icapitalnetwork:8944694002",
+      "greenhouse:icapitalnetwork:8958678002"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -5378,9 +5382,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-16",
      "role_ids": [
-      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:41816"
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:41816",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -7959,6 +7964,18 @@
     }
    }
   },
+  "transunion": {
+   "name": "TransUnion",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-20",
+     "role_ids": [
+      "workday:transunion:/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450"
+     ],
+     "count": 1
+    }
+   }
+  },
   "trek": {
    "name": "TREK",
    "cycles": {
@@ -8134,9 +8151,10 @@
      "role_ids": [
       "smartrecruiters:VeoliaEnvironnementSA:744000150460339",
       "smartrecruiters:VeoliaEnvironnementSA:744000163377969",
-      "smartrecruiters:VeoliaEnvironnementSA:744000165163229"
+      "smartrecruiters:VeoliaEnvironnementSA:744000165163229",
+      "smartrecruiters:VeoliaEnvironnementSA:744000165849499"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -8235,9 +8253,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-25",
      "role_ids": [
+      "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1",
       "workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -8618,6 +8637,7 @@
     "Summer 2027": {
      "first_posted": "2026-08-20",
      "role_ids": [
+      "oracle:emit.fa.ca3.oraclecloud.com:100518",
       "oracle:emit.fa.ca3.oraclecloud.com:93468",
       "oracle:emit.fa.ca3.oraclecloud.com:93910",
       "oracle:emit.fa.ca3.oraclecloud.com:94283",
@@ -8681,7 +8701,7 @@
       "oracle:emit.fa.ca3.oraclecloud.com:99351",
       "oracle:emit.fa.ca3.oraclecloud.com:99759"
      ],
-     "count": 62
+     "count": 63
     }
    }
   },
@@ -8760,10 +8780,11 @@
       "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----AI_JR103639",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Data-Scientist_JR103610",
+      "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103652",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660"
      ],
-     "count": 13
+     "count": 14
     }
    }
   },
@@ -8853,5 +8874,5 @@
    }
   }
  },
- "updated_at": "2026-12-07T15:00:14Z"
+ "updated_at": "2026-12-08T04:21:21Z"
 }

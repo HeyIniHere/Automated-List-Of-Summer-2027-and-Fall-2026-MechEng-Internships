@@ -2677,6 +2677,24 @@
     }
    }
   },
+  "firefly aerospace": {
+   "name": "Firefly Aerospace",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-07",
+     "role_ids": [
+      "workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498",
+      "workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497",
+      "workday:fireflyspace:/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500",
+      "workday:fireflyspace:/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499",
+      "workday:fireflyspace:/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501",
+      "workday:fireflyspace:/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507",
+      "workday:fireflyspace:/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491"
+     ],
+     "count": 7
+    }
+   }
+  },
   "first national bank": {
    "name": "First National Bank",
    "cycles": {
@@ -8927,5 +8945,5 @@
    }
   }
  },
- "updated_at": "2026-12-09T02:26:07Z"
+ "updated_at": "2026-12-09T16:16:34Z"
 }

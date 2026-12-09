@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T02:26:14Z",
+ "generated_at": "2026-12-09T16:16:39Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -170,20 +170,6 @@
    "status": "open",
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Manufacturing-Operations-and-Planning-Intern---Huntsville-AL_R10253263",
    "note": ""
-  },
-  {
-   "company": "Akuna Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-07-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-07-13",
-   "days_until": -149,
-   "status": "open",
-   "url": "https://www.akunacapital.com/careers/job/8018853/?gh_jid=8018853",
-   "note": "opens ~Aug-Sep"
   },
   {
    "company": "Hudson River Trading",
@@ -648,20 +634,6 @@
    "note": ""
   },
   {
-   "company": "WSP",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-20",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-20",
-   "days_until": -111,
-   "status": "open",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518",
-   "note": ""
-  },
-  {
    "company": "C3.ai",
    "last_cycle_posted": "",
    "posted_on": "2026-08-21",
@@ -813,20 +785,6 @@
    "days_until": -105,
    "status": "open",
    "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/Irving-TX/Summer-2027-Internship--Internal-Data-Center-Infrastructure-Projects_R2026-1906",
-   "note": ""
-  },
-  {
-   "company": "WhiteWater Midstream",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-26",
-   "days_until": -105,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/whitewatermidstream/jobs/5217853007",
    "note": ""
   },
   {
@@ -3038,7 +2996,7 @@
    "expected": "2026-10-20",
    "days_until": -50,
    "status": "open",
-   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000161930950",
+   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000162628808",
    "note": ""
   },
   {
@@ -4190,6 +4148,20 @@
    "note": ""
   },
   {
+   "company": "Firefly Aerospace",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-07",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-07",
+   "days_until": -2,
+   "status": "open",
+   "url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
+   "note": ""
+  },
+  {
    "company": "Smartsheet",
    "last_cycle_posted": "",
    "posted_on": "2026-12-07",
@@ -4200,7 +4172,7 @@
    "expected": "2026-12-07",
    "days_until": -2,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
    "note": ""
   },
   {
@@ -4257,20 +4229,6 @@
    "days_until": null,
    "status": "open",
    "url": "https://ats.rippling.com/forterra/jobs/74bf4d28-aea6-4323-aee2-c5bded201e9d",
-   "note": ""
-  },
-  {
-   "company": "Omnis",
-   "last_cycle_posted": "",
-   "posted_on": "",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "",
-   "days_until": null,
-   "status": "open",
-   "url": "https://ats.rippling.com/omnis-corporation/jobs/c6a2ae56-59aa-4493-bc4b-5d555b21b9c9",
    "note": ""
   },
   {
@@ -4650,6 +4608,20 @@
    "status": "dropped",
    "url": "",
    "note": ""
+  },
+  {
+   "company": "Akuna Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-13",
+   "days_until": -149,
+   "status": "dropped",
+   "url": "",
+   "note": "opens ~Aug-Sep"
   },
   {
    "company": "Old Mission",
@@ -5086,6 +5058,20 @@
    "note": ""
   },
   {
+   "company": "WSP",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-20",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-20",
+   "days_until": -111,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
    "company": "Airbus",
    "last_cycle_posted": "",
    "posted_on": "2026-08-21",
@@ -5241,6 +5227,20 @@
   },
   {
    "company": "Wavetronix",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-26",
+   "days_until": -105,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "WhiteWater Midstream",
    "last_cycle_posted": "",
    "posted_on": "2026-08-26",
    "precision": "day",

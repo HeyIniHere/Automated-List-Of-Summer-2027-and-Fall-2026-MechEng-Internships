@@ -5,23 +5,95 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-09T02:26:13Z</updated>
+  <updated>2026-12-09T16:16:39Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017319524</id>
-    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017319524"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States · Python · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+    <id>urn:intern-engine:oracle:hdjq.fa.us2.oraclecloud.com:26008995</id>
+    <title>Emerson Electric: Cloud Software Engineering Intern 🛂</title>
+    <link href="https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995"/>
+    <updated>2026-12-09T16:16:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Austin, TX, United States · Python, Azure, Kubernetes, Git · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017319561</id>
-    <title>AbbVie: 2027 RDQA AI Tools Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017319561"/>
-    <updated>2026-12-09T02:26:07Z</updated>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491</id>
+    <title>Firefly Aerospace: Internship - Software Engineering - Summer 2027</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491"/>
+    <updated>2026-12-09T16:16:34Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States · LLMs · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Cedar Park, TX</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507</id>
+    <title>Firefly Aerospace: Internship - Mechanical Engineering - Summer 2027</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507"/>
+    <updated>2026-12-09T16:16:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Cedar Park, TX</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500</id>
+    <title>Firefly Aerospace: Internship - Propulsion Manufacturing - Summer 2027</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500"/>
+    <updated>2026-12-09T16:16:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Briggs, TX</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497</id>
+    <title>Firefly Aerospace: Internship - Manufacturing (Tooling Design) - Summer 2027</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497"/>
+    <updated>2026-12-09T16:16:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Briggs, TX</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501</id>
+    <title>Firefly Aerospace: Internship - Electrical Components Manufacturing - Summer 2027 🇺🇸</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501"/>
+    <updated>2026-12-09T16:16:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Cedar Park, TX · Python, MATLAB · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499</id>
+    <title>Firefly Aerospace: Internship - Structures Manufacturing (Composites) - Summer 2027</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499"/>
+    <updated>2026-12-09T16:16:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Briggs, TX</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498</id>
+    <title>Firefly Aerospace: Internship - Manufacturing - (Machine Shop) - Summer 2027</title>
+    <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498"/>
+    <updated>2026-12-09T16:16:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Briggs, TX</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:pacific-defense:C5EDC22A89</id>
+    <title>Pacific Defense: Software Engineering Intern- Mukilteo, WA</title>
+    <link href="https://apply.workable.com/pacific-defense/j/C5EDC22A89/"/>
+    <updated>2026-12-09T16:16:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Mukilteo, Washington, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000166268159</id>
+    <title>Bosch: Scalable Firmware Update Systems Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166268159"/>
+    <updated>2026-12-09T16:16:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Pittsburgh, PA, United States · C++</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:sigmadefense:C0B0281611</id>
+    <title>Sigma Defense: 1801 - Mechanical Engineering Technician Internship 🇺🇸</title>
+    <link href="https://apply.workable.com/sigmadefense/j/C0B0281611/"/>
+    <updated>2026-12-09T16:16:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Huntsville, Alabama, United States · $26–$30/hr · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10623992</id>
@@ -32,6 +104,14 @@
     <summary>Not stated · Data &amp; ML/AI · Seattle, Washington, USA · Python, C++, MATLAB · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:ashby:austinsensing:98c75a0c-6e91-4149-98cb-35ae653ce2b2</id>
+    <title>Austin Sensing Company: Mechanical Engineering Intern</title>
+    <link href="https://jobs.ashbyhq.com/austinsensing/98c75a0c-6e91-4149-98cb-35ae653ce2b2"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Austin, TX</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:ashby:austinsensing:d22b37f7-0d13-406b-a7aa-527f824d036d</id>
     <title>Austin Sensing Company: Software Test Engineer Intern</title>
     <link href="https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d"/>
@@ -40,12 +120,12 @@
     <summary>Not stated · Software · Austin, TX · Python, JavaScript, Linux, Git</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:ashby:austinsensing:98c75a0c-6e91-4149-98cb-35ae653ce2b2</id>
-    <title>Austin Sensing Company: Mechanical Engineering Intern</title>
-    <link href="https://jobs.ashbyhq.com/austinsensing/98c75a0c-6e91-4149-98cb-35ae653ce2b2"/>
+    <id>urn:intern-engine:ashby:scout-ai:58cb9e6d-c026-4318-8f0f-4f34ca159292</id>
+    <title>Scout AI: Embedded Software Engineer Intern (Summer 2027) 🇺🇸</title>
+    <link href="https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292"/>
     <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Austin, TX</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Sunnyvale, CA · $40 – $60 per hour · C++, Linux · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:crypticvector:4529162009</id>
@@ -56,68 +136,12 @@
     <summary>Not stated · Security · Boston, MA; Cincinnati, OH; Dayton, OH; Fredericksburg, VA · Python, C++ · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:161427</id>
-    <title>Honeywell: Global Cyber Security Software Intern (Masters) 🇺🇸</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161427"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Atlanta, GA, United States · Python, Java, LLMs, Angular, AWS · sponsorship: citizens-only · H-1B track record: ~229 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:158455</id>
-    <title>Honeywell: Cyber Security Intern – Identity &amp; Access Management (IAM) 🇺🇸</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158455"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Phoenix, AZ, United States · $23/hr · Azure · sponsorship: citizens-only · H-1B track record: ~229 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:dodmg:c83a4640-9804-4c03-9964-f148665318c4</id>
-    <title>HRL Laboratories: GNC Embedded Software Engineer Co-Op/Intern 🇺🇸</title>
-    <link href="https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Malibu, CA · $43–$48/hr · Python, C++, Rust, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000166040699</id>
-    <title>Intuitive Surgical: Mechanical Engineering Intern – Intuitive Foundation</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000166040699"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Sunnyvale, CA, United States · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1</id>
-    <title>JBT Marel: Mechanical Engineering Intern</title>
-    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · US - Sandusky, OH</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1</id>
-    <title>JBT Marel: Manufacturing Engineering Intern</title>
-    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · US - Sandusky, OH</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1</id>
-    <title>JBT Marel: Software/Controls Engineering Intern</title>
-    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · US - Sandusky, OH · Python, C++, C#, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:LinkedIn3:744000166069249</id>
-    <title>LinkedIn: Information Security Engineering Intern (Detection &amp; Response), Summer 2027</title>
-    <link href="https://jobs.smartrecruiters.com/LinkedIn3/744000166069249"/>
+    <id>urn:intern-engine:greenhouse:lucidmotors:5290776007</id>
+    <title>Lucid Motors: Intern, IT AI Engineering, Summer 2027</title>
+    <link href="https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007"/>
     <updated>2026-12-09T02:26:07Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Sunnyvale, CA, United States · $45/hr · Python, Java, SQL, AWS, GCP · H-1B track record: ~1.6k approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, Java, TypeScript, SQL, LLMs</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:lucidmotors:5290803007</id>
@@ -136,28 +160,12 @@
     <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, LLMs</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290776007</id>
-    <title>Lucid Motors: Intern, IT AI Engineering, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, Java, TypeScript, SQL, LLMs</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:mercury:6284031004</id>
     <title>Mercury: Software Engineering Intern - Summer 2027</title>
     <link href="https://job-boards.greenhouse.io/mercury/jobs/6284031004"/>
     <updated>2026-12-09T02:26:07Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · New York, NY or San Francisco, CA · TypeScript, SQL, React</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000166047202</id>
-    <title>Bosch: Mechanical Design Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166047202"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Fort Lauderdale, FL, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8971522002</id>
@@ -168,20 +176,12 @@
     <summary>Summer 2027 · Data &amp; ML/AI · 665 Clyde Avenue, Mountain View,  CA, USA · Python, PyTorch, LLMs · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:ashby:scout-ai:58cb9e6d-c026-4318-8f0f-4f34ca159292</id>
-    <title>Scout AI: Embedded Software Engineer Intern (Summer 2027) 🇺🇸</title>
-    <link href="https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292"/>
+    <id>urn:intern-engine:greenhouse:smartsheetjobads:8443526</id>
+    <title>Smartsheet: Software Engineering Internship, Table Team</title>
+    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526"/>
     <updated>2026-12-09T02:26:07Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Sunnyvale, CA · $40 – $60 per hour · C++, Linux · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetur:8457811</id>
-    <title>Smartsheet: Software Engineering Internship - Subscriptions Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA USA · Python, Java, AWS, Terraform · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8457673</id>
@@ -200,22 +200,6 @@
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8464329</id>
-    <title>Smartsheet: Software Engineering Internship, Knowledge Graph Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, LLMs, Terraform · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8443526</id>
-    <title>Smartsheet: Software Engineering Internship, Table Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8460760</id>
     <title>Smartsheet: Software Engineering Internship, vsActual</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"/>
@@ -224,12 +208,116 @@
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:greenhouse:smartsheetjobads:8464329</id>
+    <title>Smartsheet: Software Engineering Internship, Knowledge Graph Team</title>
+    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, LLMs, Terraform · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:smartsheetur:8457811</id>
+    <title>Smartsheet: Software Engineering Internship - Subscriptions Team</title>
+    <link href="https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Bellevue, WA USA · Python, Java, AWS, Terraform · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:greenhouse:waymo:8464008</id>
     <title>Waymo: 2027 Summer Intern, BS/MS, Machine Learning Engineer</title>
     <link href="https://careers.withwaymo.com/jobs?gh_jid=8464008"/>
     <updated>2026-12-09T02:26:07Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Mountain View, California · Python, C++ · H-1B track record: ~284 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:dodmg:c83a4640-9804-4c03-9964-f148665318c4</id>
+    <title>HRL Laboratories: GNC Embedded Software Engineer Co-Op/Intern 🇺🇸</title>
+    <link href="https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Malibu, CA · $43–$48/hr · Python, C++, Rust, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:158455</id>
+    <title>Honeywell: Cyber Security Intern – Identity &amp; Access Management (IAM) 🇺🇸</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158455"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Phoenix, AZ, United States · $23/hr · Azure · sponsorship: citizens-only · H-1B track record: ~229 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:161427</id>
+    <title>Honeywell: Global Cyber Security Software Intern (Masters) 🇺🇸</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161427"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Atlanta, GA, United States · Python, Java, LLMs, Angular, AWS · sponsorship: citizens-only · H-1B track record: ~229 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017319524</id>
+    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017319524"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States · Python · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017319561</id>
+    <title>AbbVie: 2027 RDQA AI Tools Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017319561"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States · LLMs · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000166047202</id>
+    <title>Bosch: Mechanical Design Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166047202"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Fort Lauderdale, FL, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000166040699</id>
+    <title>Intuitive Surgical: Mechanical Engineering Intern – Intuitive Foundation</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000166040699"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Sunnyvale, CA, United States · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:LinkedIn3:744000166069249</id>
+    <title>LinkedIn: Information Security Engineering Intern (Detection &amp; Response), Summer 2027</title>
+    <link href="https://jobs.smartrecruiters.com/LinkedIn3/744000166069249"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Sunnyvale, CA, United States · $45/hr · Python, Java, SQL, AWS, GCP · H-1B track record: ~1.6k approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1</id>
+    <title>JBT Marel: Manufacturing Engineering Intern</title>
+    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Manufacturing-Engineering-Intern_25669-1"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · US - Sandusky, OH</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1</id>
+    <title>JBT Marel: Mechanical Engineering Intern</title>
+    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Mechanical-Engineering-Intern_25671-1"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · US - Sandusky, OH</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:jbtm:/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1</id>
+    <title>JBT Marel: Software/Controls Engineering Intern</title>
+    <link href="https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1"/>
+    <updated>2026-12-09T02:26:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · US - Sandusky, OH · Python, C++, C#, Git</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:mongodb:8462940</id>
@@ -390,14 +478,6 @@
     <updated>2026-12-08T04:21:21Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Palo Alto, CA · $30–$55/hr · Python, PyTorch, Computer Vision · H-1B track record: ~47 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100518</id>
-    <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518"/>
-    <updated>2026-12-08T04:21:21Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Washington, DC, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619</id>
@@ -704,14 +784,6 @@
     <summary>Summer 2027 · Hardware · Tukwila, Washington · $1.2K – $1.4K per week • Multiple Ranges</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:dlhcorporation:5316431007</id>
-    <title>DLH: AI &amp; Technology Support Intern (Job 1552)</title>
-    <link href="https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007"/>
-    <updated>2026-12-04T23:44:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · United States - Remote · $25–$38/hr · Python, Java, JavaScript, LLMs, Flask</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:gelbergroup:4734092006</id>
     <title>Gelber Group: Infrastructure Internship (Part-Time School Year / 2027 Graduation)</title>
     <link href="https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006"/>
@@ -734,77 +806,5 @@
     <updated>2026-12-04T23:44:55Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · $33/hr · Python, SQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:chirprobotics:28bb278a-a1f9-4a90-899c-d46c13feff09</id>
-    <title>CHIRP Robotics: Hardware Intern – Electrical / Embedded Systems 🇺🇸</title>
-    <link href="https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09"/>
-    <updated>2026-12-04T23:44:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Torrance, CA · 30,000–60,000 USD/yr · Python, C++, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb</id>
-    <title>Sonatype: Software Engineer Intern - 2027 Summer 🛂</title>
-    <link href="https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"/>
-    <updated>2026-12-04T23:44:55Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Atlanta, GA - Hybrid · Python, Java, JavaScript, SQL, Linux · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159301</id>
-    <title>Honeywell: Full Stack Data Engineer (Masters Coop)</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301"/>
-    <updated>2026-12-04T23:44:55Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Atlanta, GA, United States · Python, Java, C++ · H-1B track record: ~229 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11383</id>
-    <title>Ralliant: Software Engineering Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383"/>
-    <updated>2026-12-04T17:00:05Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Beaverton, OR, United States · Python, C++, Linux, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:rockwellautomation:/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671-1</id>
-    <title>Rockwell Automation: Intern, Mechanical Design Engineer</title>
-    <link href="https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671-1"/>
-    <updated>2026-12-04T17:00:05Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · East Setauket, New York, United States · H-1B track record: ~90 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:rockwellautomation:/job/Mequon-Wisconsin-United-States/Intern--Mechatronics---Electromagnetics_R26-8372-2</id>
-    <title>Rockwell Automation: Intern, Mechatronics &amp; Electromagnetics 🛂</title>
-    <link href="https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Mechatronics---Electromagnetics_R26-8372-2"/>
-    <updated>2026-12-04T17:00:05Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Mequon, Wisconsin, United States · $22/hr · MATLAB · sponsorship: no-sponsorship · H-1B track record: ~90 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:rockwellautomation:/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2</id>
-    <title>Rockwell Automation: Intern, Software Engineer</title>
-    <link href="https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2"/>
-    <updated>2026-12-04T17:00:05Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Milwaukee, Wisconsin, United States · H-1B track record: ~90 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:tt:/job/Fort-Lauderdale-FL-USA/Structural-Engineer-Intern_R7623</id>
-    <title>Thornton Tomasetti: Structural Engineer Intern</title>
-    <link href="https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Fort-Lauderdale-FL-USA/Structural-Engineer-Intern_R7623"/>
-    <updated>2026-12-04T17:00:05Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Fort Lauderdale, FL, USA · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:tt:/job/Los-Angeles-CA-USA/Structural-Engineer-Intern_R7489</id>
-    <title>Thornton Tomasetti: Structural Engineer Intern</title>
-    <link href="https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Los-Angeles-CA-USA/Structural-Engineer-Intern_R7489"/>
-    <updated>2026-12-04T17:00:05Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Los Angeles, CA, USA · H-1B track record: ~60 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

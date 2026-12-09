@@ -61,9 +61,11 @@
       "smartrecruiters:AbbVie:3743990015684476",
       "smartrecruiters:AbbVie:3743990015684516",
       "smartrecruiters:AbbVie:3743990016414086",
-      "smartrecruiters:AbbVie:3743990017189496"
+      "smartrecruiters:AbbVie:3743990017189496",
+      "smartrecruiters:AbbVie:3743990017319524",
+      "smartrecruiters:AbbVie:3743990017319561"
      ],
-     "count": 12
+     "count": 14
     }
    }
   },
@@ -4418,9 +4420,10 @@
       "smartrecruiters:LinkedIn3:744000156616169",
       "smartrecruiters:LinkedIn3:744000158394370",
       "smartrecruiters:LinkedIn3:744000161930950",
-      "smartrecruiters:LinkedIn3:744000162628808"
+      "smartrecruiters:LinkedIn3:744000162628808",
+      "smartrecruiters:LinkedIn3:744000166069249"
      ],
-     "count": 4
+     "count": 5
     }
    }
   },
@@ -4541,7 +4544,10 @@
      "first_posted": "2026-11-19",
      "role_ids": [
       "greenhouse:lucidmotors:5290758007",
+      "greenhouse:lucidmotors:5290776007",
       "greenhouse:lucidmotors:5290800007",
+      "greenhouse:lucidmotors:5290803007",
+      "greenhouse:lucidmotors:5290807007",
       "greenhouse:lucidmotors:5290904007",
       "greenhouse:lucidmotors:5290911007",
       "greenhouse:lucidmotors:5290919007",
@@ -4550,7 +4556,7 @@
       "greenhouse:lucidmotors:5290925007",
       "greenhouse:lucidmotors:5290947007"
      ],
-     "count": 9
+     "count": 12
     }
    }
   },
@@ -4830,6 +4836,18 @@
       "workday:msd:/job/USA---Virginia---Elkton/XMLNAME-2027-Future-Talent-Program---Elkton-Manufacturing-Intern_R412907"
      ],
      "count": 18
+    }
+   }
+  },
+  "mercury": {
+   "name": "Mercury",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-08",
+     "role_ids": [
+      "greenhouse:mercury:6284031004"
+     ],
+     "count": 1
     }
    }
   },
@@ -6877,9 +6895,10 @@
       "greenhouse:samsungresearchamericainternship:8927216002",
       "greenhouse:samsungresearchamericainternship:8955802002",
       "greenhouse:samsungresearchamericainternship:8962812002",
-      "greenhouse:samsungresearchamericainternship:8969975002"
+      "greenhouse:samsungresearchamericainternship:8969975002",
+      "greenhouse:samsungresearchamericainternship:8971522002"
      ],
-     "count": 5
+     "count": 6
     }
    }
   },
@@ -6967,9 +6986,10 @@
      "first_posted": "2026-10-23",
      "role_ids": [
       "ashby:scout-ai:3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
+      "ashby:scout-ai:58cb9e6d-c026-4318-8f0f-4f34ca159292",
       "ashby:scout-ai:fba467c4-30e8-4ee1-8ac9-20b48e132076"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -7285,6 +7305,23 @@
       "smartrecruiters:Skyward1:744000147320799"
      ],
      "count": 1
+    }
+   }
+  },
+  "smartsheet": {
+   "name": "Smartsheet",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-07",
+     "role_ids": [
+      "greenhouse:smartsheetjobads:8443526",
+      "greenhouse:smartsheetjobads:8457673",
+      "greenhouse:smartsheetjobads:8460665",
+      "greenhouse:smartsheetjobads:8460760",
+      "greenhouse:smartsheetjobads:8464329",
+      "greenhouse:smartsheetur:8457811"
+     ],
+     "count": 6
     }
    }
   },
@@ -8522,9 +8559,10 @@
       "greenhouse:waymo:8238525",
       "greenhouse:waymo:8257237",
       "greenhouse:waymo:8257660",
-      "greenhouse:waymo:8350832"
+      "greenhouse:waymo:8350832",
+      "greenhouse:waymo:8464008"
      ],
-     "count": 11
+     "count": 12
     }
    }
   },
@@ -8889,5 +8927,5 @@
    }
   }
  },
- "updated_at": "2026-12-08T16:31:56Z"
+ "updated_at": "2026-12-09T02:26:07Z"
 }

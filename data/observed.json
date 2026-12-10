@@ -1316,9 +1316,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-04",
      "role_ids": [
+      "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
       "workday:boseallaboutme:/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -3183,6 +3184,18 @@
     }
    }
   },
+  "goaly": {
+   "name": "Goaly",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-09",
+     "role_ids": [
+      "ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db"
+     ],
+     "count": 1
+    }
+   }
+  },
   "gofundme": {
    "name": "GoFundMe",
    "cycles": {
@@ -3700,9 +3713,10 @@
      "first_posted": "2026-11-20",
      "role_ids": [
       "greenhouse:icapitalnetwork:8944694002",
-      "greenhouse:icapitalnetwork:8958678002"
+      "greenhouse:icapitalnetwork:8958678002",
+      "greenhouse:icapitalnetwork:8958792002"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -6914,9 +6928,10 @@
       "greenhouse:samsungresearchamericainternship:8955802002",
       "greenhouse:samsungresearchamericainternship:8962812002",
       "greenhouse:samsungresearchamericainternship:8969975002",
-      "greenhouse:samsungresearchamericainternship:8971522002"
+      "greenhouse:samsungresearchamericainternship:8971522002",
+      "greenhouse:samsungresearchamericainternship:8971836002"
      ],
-     "count": 6
+     "count": 7
     }
    }
   },
@@ -7337,9 +7352,10 @@
       "greenhouse:smartsheetjobads:8460665",
       "greenhouse:smartsheetjobads:8460760",
       "greenhouse:smartsheetjobads:8464329",
+      "greenhouse:smartsheetjobads:8469895",
       "greenhouse:smartsheetur:8457811"
      ],
-     "count": 6
+     "count": 7
     }
    }
   },
@@ -8026,7 +8042,7 @@
    "name": "TransUnion",
    "cycles": {
     "Summer 2027": {
-     "first_posted": "2026-11-20",
+     "first_posted": "2026-11-19",
      "role_ids": [
       "workday:transunion:/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450"
      ],
@@ -8578,9 +8594,10 @@
       "greenhouse:waymo:8257237",
       "greenhouse:waymo:8257660",
       "greenhouse:waymo:8350832",
-      "greenhouse:waymo:8464008"
+      "greenhouse:waymo:8464008",
+      "greenhouse:waymo:8465430"
      ],
-     "count": 12
+     "count": 13
     }
    }
   },
@@ -8945,5 +8962,5 @@
    }
   }
  },
- "updated_at": "2026-12-09T16:16:34Z"
+ "updated_at": "2026-12-10T06:44:34Z"
 }

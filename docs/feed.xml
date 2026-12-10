@@ -5,23 +5,119 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-10T06:44:42Z</updated>
+  <updated>2026-12-10T23:59:25Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446</id>
-    <title>Bose: Audio Machine Learning Research Intern | Summer 2027</title>
-    <link href="https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446"/>
-    <updated>2026-12-10T06:44:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · US, MA - Framingham · $40–$51.25/hr · Python, C++, MATLAB, PyTorch, TensorFlow · H-1B track record: ~61 approvals (FY2022–2023)</summary>
+    <id>urn:intern-engine:smartrecruiters:AECOM2:744000166486219</id>
+    <title>AECOM: Structural Dam Safety Engineer Intern 🇺🇸</title>
+    <link href="https://jobs.smartrecruiters.com/AECOM2/744000166486219"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Germantown, MD, United States · sponsorship: citizens-only · H-1B track record: ~246 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workable:geoprobe:C17B5D6E69</id>
-    <title>Geoprobe Systems: Software Development Intern</title>
-    <link href="https://apply.workable.com/geoprobe/j/C17B5D6E69/"/>
-    <updated>2026-12-10T06:44:34Z</updated>
+    <id>urn:intern-engine:oracle:ebcs.fa.em2.oraclecloud.com:46598</id>
+    <title>Arcadis: Structural BIM Design Intern</title>
+    <link href="https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46598"/>
+    <updated>2026-12-10T23:59:20Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Salina, Kansas, United States · C#, JavaScript, SQL, Vue, Git</summary>
+    <summary>Not stated · Hardware · White Plains, NY, United States · $22.47–$40.44/hr · H-1B track record: ~100 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:celonis:8225282003</id>
+    <title>Celonis: Summernaut Program - AI &amp; Management Consulting (Value Engineering) Summer Intern 🛂</title>
+    <link href="https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · New York, US, New York · Python, SQL, Tableau · sponsorship: no-sponsorship · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:contoro:64b2ecb3-4136-47a1-af89-5a3b984d6645</id>
+    <title>Contoro: Robotics Engineer Intern, Mechanical</title>
+    <link href="https://jobs.ashbyhq.com/contoro/64b2ecb3-4136-47a1-af89-5a3b984d6645"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Austin, TX · Python, C++</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:legendcareers:4762567005</id>
+    <title>Legend Biotech: Data Science, Omics Intern</title>
+    <link href="https://job-boards.greenhouse.io/legendcareers/jobs/4762567005"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:legendcareers:4762662005</id>
+    <title>Legend Biotech: Process Data Analyst Intern</title>
+    <link href="https://job-boards.greenhouse.io/legendcareers/jobs/4762662005"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:legendcareers:4762580005</id>
+    <title>Legend Biotech: Translational Data Science Intern</title>
+    <link href="https://job-boards.greenhouse.io/legendcareers/jobs/4762580005"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States · Python, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:lexingtonmedical:5507864008</id>
+    <title>Lexington Medical: Manufacturing Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/lexingtonmedical/jobs/5507864008"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Bedford, MA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:lexingtonmedical:5508320008</id>
+    <title>Lexington Medical: Mechanical Engineering Co-Op</title>
+    <link href="https://job-boards.greenhouse.io/lexingtonmedical/jobs/5508320008"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Bedford, MA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:menasha:/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684</id>
+    <title>Menasha Corporation: Industrial Engineering Intern</title>
+    <link href="https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Neenah, Wisconsin</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:menasha:/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500</id>
+    <title>Menasha Corporation: Data Analyst Intern</title>
+    <link href="https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Neenah, Wisconsin · LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8976875002</id>
+    <title>Samsung Research America: 2027 Summer Intern, Software Engineer, Knox Security</title>
+    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · 665 Clyde Avenue, Mountain View,  CA, USA · Java, C++, Kotlin, Linux · H-1B track record: ~98 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:smartsheetjobads:8473930</id>
+    <title>Smartsheet: Software Engineering Internship, Resource Management Team</title>
+    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:nc:/job/Wake-County-NC/Historical-Resources-Internship_JR-129736</id>
+    <title>State of North Carolina: From Pixels to Populations: Using Computer Vision and Camera Traps to Track Mammal Reproduction Internship</title>
+    <link href="https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736"/>
+    <updated>2026-12-10T23:59:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Wake County, NC · Computer Vision</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db</id>
@@ -56,20 +152,36 @@
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, TypeScript, SQL, LLMs · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:tranetechnologies:/job/La-Crosse-Wisconsin/Mechanical-Design-Intern_JR-14126</id>
-    <title>Tranetechnologies: Mechanical Design Intern</title>
-    <link href="https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Mechanical-Design-Intern_JR-14126"/>
-    <updated>2026-12-10T06:44:34Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · La Crosse, Wisconsin</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:waymo:8465430</id>
     <title>Waymo: 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation</title>
     <link href="https://careers.withwaymo.com/jobs?gh_jid=8465430"/>
     <updated>2026-12-10T06:44:34Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Mountain View, California, United States · Python, C++, LLMs · H-1B track record: ~284 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:geoprobe:C17B5D6E69</id>
+    <title>Geoprobe Systems: Software Development Intern</title>
+    <link href="https://apply.workable.com/geoprobe/j/C17B5D6E69/"/>
+    <updated>2026-12-10T06:44:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Salina, Kansas, United States · C#, JavaScript, SQL, Vue, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446</id>
+    <title>Bose: Audio Machine Learning Research Intern | Summer 2027</title>
+    <link href="https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446"/>
+    <updated>2026-12-10T06:44:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · US, MA - Framingham · $40–$51.25/hr · Python, C++, MATLAB, PyTorch, TensorFlow · H-1B track record: ~61 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:tranetechnologies:/job/La-Crosse-Wisconsin/Mechanical-Design-Intern_JR-14126</id>
+    <title>Tranetechnologies: Mechanical Design Intern</title>
+    <link href="https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Mechanical-Design-Intern_JR-14126"/>
+    <updated>2026-12-10T06:44:34Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · La Crosse, Wisconsin</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:hdjq.fa.us2.oraclecloud.com:26008995</id>
@@ -105,35 +217,35 @@
   </entry>
   <entry>
     <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498</id>
-    <title>Firefly Aerospace: Internship - Manufacturing - (Machine Shop) - Summer 2027</title>
+    <title>Firefly Aerospace: Internship - Manufacturing - (Machine Shop) - Summer 2027 🇺🇸</title>
     <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498"/>
     <updated>2026-12-09T16:16:34Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Briggs, TX</summary>
+    <summary>Summer 2027 · Hardware · Briggs, TX · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497</id>
-    <title>Firefly Aerospace: Internship - Manufacturing (Tooling Design) - Summer 2027</title>
+    <title>Firefly Aerospace: Internship - Manufacturing (Tooling Design) - Summer 2027 🇺🇸</title>
     <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497"/>
     <updated>2026-12-09T16:16:34Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Briggs, TX</summary>
+    <summary>Summer 2027 · Hardware · Briggs, TX · Python, MATLAB · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500</id>
-    <title>Firefly Aerospace: Internship - Propulsion Manufacturing - Summer 2027</title>
+    <title>Firefly Aerospace: Internship - Propulsion Manufacturing - Summer 2027 🇺🇸</title>
     <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500"/>
     <updated>2026-12-09T16:16:34Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Briggs, TX</summary>
+    <summary>Summer 2027 · Hardware · Briggs, TX · Python, MATLAB · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:fireflyspace:/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499</id>
-    <title>Firefly Aerospace: Internship - Structures Manufacturing (Composites) - Summer 2027</title>
+    <title>Firefly Aerospace: Internship - Structures Manufacturing (Composites) - Summer 2027 🇺🇸</title>
     <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499"/>
     <updated>2026-12-09T16:16:34Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Briggs, TX</summary>
+    <summary>Summer 2027 · Hardware · Briggs, TX · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501</id>
@@ -145,19 +257,19 @@
   </entry>
   <entry>
     <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507</id>
-    <title>Firefly Aerospace: Internship - Mechanical Engineering - Summer 2027</title>
+    <title>Firefly Aerospace: Internship - Mechanical Engineering - Summer 2027 🇺🇸</title>
     <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507"/>
     <updated>2026-12-09T16:16:34Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Cedar Park, TX</summary>
+    <summary>Summer 2027 · Hardware · Cedar Park, TX · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:fireflyspace:/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491</id>
-    <title>Firefly Aerospace: Internship - Software Engineering - Summer 2027</title>
+    <title>Firefly Aerospace: Internship - Software Engineering - Summer 2027 🇺🇸</title>
     <link href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491"/>
     <updated>2026-12-09T16:16:34Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Cedar Park, TX</summary>
+    <summary>Summer 2027 · Software · Cedar Park, TX · Python, C++ · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10623992</id>
@@ -256,14 +368,6 @@
     <summary>Summer 2027 · Data &amp; ML/AI · Bellevue, WA, USA · SQL · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8460665</id>
-    <title>Smartsheet: Software Engineering Internship, Find Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8460760</id>
     <title>Smartsheet: Software Engineering Internship, vsActual</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"/>
@@ -302,14 +406,6 @@
     <updated>2026-12-09T02:26:07Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Malibu, CA · $43–$48/hr · Python, C++, Rust, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:158455</id>
-    <title>Honeywell: Cyber Security Intern – Identity &amp; Access Management (IAM) 🇺🇸</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158455"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Phoenix, AZ, United States · $23/hr · Azure · sponsorship: citizens-only · H-1B track record: ~229 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:161427</id>
@@ -710,101 +806,5 @@
     <updated>2026-12-05T23:01:30Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $48.45 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3</id>
-    <title>Rescale: Intern - Agentic AI Solutions</title>
-    <link href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $41.73 per hour · H-1B track record: ~13 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:tactilemedical:4523831009</id>
-    <title>Tactile Medical: Industrial Engineer Intern</title>
-    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · New Brighton, Minnesota</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:tactilemedical:4530529009</id>
-    <title>Tactile Medical: Salesforce Software Engineer Intern</title>
-    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Minneapolis, Minnesota · $24/hr · Python, Java, C#, JavaScript, SQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:tactilemedical:4533268009</id>
-    <title>Tactile Medical: Digital Firmware Engineer Intern</title>
-    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Minneapolis, Minnesota · $24/hr · Python, C++</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:terrapowerllc:4535157009</id>
-    <title>TerraPower: AI Developer Intern - HR Technology &amp; Workforce Intelligence</title>
-    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:terrapowerllc:4535287009</id>
-    <title>TerraPower: AI Developer Intern - Finance</title>
-    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:terrapowerllc:4535321009</id>
-    <title>TerraPower: Digital Twin Developer Intern</title>
-    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Bellevue, WA · Python, React</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:terrapowerllc:4535607009</id>
-    <title>TerraPower: Reactor Computational Fluid Dynamics Intern</title>
-    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535607009"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Bellevue, WA</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:marmon:/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1</id>
-    <title>Marmon Holdings: Mechanical Engineering Intern</title>
-    <link href="https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1"/>
-    <updated>2026-12-05T23:01:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Amherst, NH · $23–$27/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:sevenresearch:5503416008</id>
-    <title>Seven Research: Machine Learning Engineer - Summer Intern</title>
-    <link href="https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"/>
-    <updated>2026-12-05T16:23:02Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · New York</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:conning:/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136</id>
-    <title>Conning: Investment Data Analyst Intern (Summer 2027)</title>
-    <link href="https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136"/>
-    <updated>2026-12-05T16:23:02Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Hartford, CT · $25/hr · SQL, Tableau</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:oclc:/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982</id>
-    <title>OCLC: Software Engineer Summer Intern</title>
-    <link href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982"/>
-    <updated>2026-12-05T16:23:02Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Dublin, OH / Hybrid · Java, TypeScript, React, Git · H-1B track record: ~56 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

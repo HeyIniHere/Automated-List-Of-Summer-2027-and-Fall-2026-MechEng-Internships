@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:44:42Z",
+ "generated_at": "2026-12-10T23:59:25Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -956,6 +956,20 @@
    "note": ""
   },
   {
+   "company": "Lexington Medical",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-31",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-31",
+   "days_until": -101,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/lexingtonmedical/jobs/5507864008",
+   "note": ""
+  },
+  {
    "company": "Olsson",
    "last_cycle_posted": "",
    "posted_on": "2026-08-31",
@@ -1558,20 +1572,6 @@
    "note": ""
   },
   {
-   "company": "Viam",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-08",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-08",
-   "days_until": -93,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/viamrobotics/jobs/6185046004",
-   "note": ""
-  },
-  {
    "company": "Bosch",
    "last_cycle_posted": "",
    "posted_on": "2026-09-09",
@@ -2100,7 +2100,7 @@
    "expected": "2026-09-16",
    "days_until": -85,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408588009",
+   "url": "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408601009",
    "note": ""
   },
   {
@@ -3444,7 +3444,7 @@
    "expected": "2026-11-04",
    "days_until": -36,
    "status": "open",
-   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371",
+   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
    "note": ""
   },
   {
@@ -4201,6 +4201,20 @@
    "days_until": -1,
    "status": "open",
    "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db",
+   "note": ""
+  },
+  {
+   "company": "State of North Carolina",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-10",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736",
    "note": ""
   },
   {
@@ -5380,20 +5394,6 @@
    "note": ""
   },
   {
-   "company": "Lexington Medical",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-31",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-31",
-   "days_until": -101,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
    "company": "Michelin",
    "last_cycle_posted": "",
    "posted_on": "2026-08-31",
@@ -5731,6 +5731,20 @@
   },
   {
    "company": "U.S. Bank",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-08",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-08",
+   "days_until": -93,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Viam",
    "last_cycle_posted": "",
    "posted_on": "2026-09-08",
    "precision": "day",
@@ -7508,5 +7522,5 @@
    "note": ""
   }
  ],
- "count": 536
+ "count": 537
 }

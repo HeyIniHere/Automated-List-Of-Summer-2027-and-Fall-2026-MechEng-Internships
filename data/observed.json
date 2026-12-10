@@ -4395,9 +4395,10 @@
      "role_ids": [
       "greenhouse:lexingtonmedical:5400185008",
       "greenhouse:lexingtonmedical:5400236008",
-      "greenhouse:lexingtonmedical:5404584008"
+      "greenhouse:lexingtonmedical:5404584008",
+      "greenhouse:lexingtonmedical:5507864008"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -6929,9 +6930,10 @@
       "greenhouse:samsungresearchamericainternship:8962812002",
       "greenhouse:samsungresearchamericainternship:8969975002",
       "greenhouse:samsungresearchamericainternship:8971522002",
-      "greenhouse:samsungresearchamericainternship:8971836002"
+      "greenhouse:samsungresearchamericainternship:8971836002",
+      "greenhouse:samsungresearchamericainternship:8976875002"
      ],
-     "count": 7
+     "count": 8
     }
    }
   },
@@ -7353,9 +7355,10 @@
       "greenhouse:smartsheetjobads:8460760",
       "greenhouse:smartsheetjobads:8464329",
       "greenhouse:smartsheetjobads:8469895",
+      "greenhouse:smartsheetjobads:8473930",
       "greenhouse:smartsheetur:8457811"
      ],
-     "count": 7
+     "count": 8
     }
    }
   },
@@ -7556,6 +7559,18 @@
      "first_posted": "2026-10-07",
      "role_ids": [
       "greenhouse:stateaffairs:4437430009"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "state of north carolina": {
+   "name": "State of North Carolina",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-10",
+     "role_ids": [
+      "workday:nc:/job/Wake-County-NC/Historical-Resources-Internship_JR-129736"
      ],
      "count": 1
     }
@@ -8962,5 +8977,5 @@
    }
   }
  },
- "updated_at": "2026-12-10T06:44:34Z"
+ "updated_at": "2026-12-10T23:59:20Z"
 }

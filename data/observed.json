@@ -674,6 +674,18 @@
     }
    }
   },
+  "andersons": {
+   "name": "The Andersons",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-03",
+     "role_ids": [
+      "workday:andersonsinc:/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475"
+     ],
+     "count": 1
+    }
+   }
+  },
   "anduril": {
    "name": "Anduril",
    "cycles": {
@@ -2446,6 +2458,20 @@
     }
    }
   },
+  "emerson collective": {
+   "name": "Emerson Collective",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-19",
+     "role_ids": [
+      "lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27",
+      "lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
+      "lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9"
+     ],
+     "count": 3
+    }
+   }
+  },
   "emerson electric": {
    "name": "Emerson Electric",
    "cycles": {
@@ -2966,12 +2992,16 @@
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ229141",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ229142",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ229143",
+      "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-Network-Engineering-Internship_RQ228934-2",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Cybersecurity-Associate-Internship_RQ228929-2",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Generative-AI-Software-Development-Internship_RQ228933-1",
       "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship_RQ228931-2",
       "workday:gdit:/job/USA-NJ-Egg-Harbor-Township/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ230643",
+      "workday:gdit:/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859",
+      "workday:gdit:/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852",
       "workday:gdit:/job/USA-VA-Falls-Church/Financial-Data-Analyst-Intern--Seasonal-_RQ230761",
+      "workday:gdit:/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3",
       "workday:gdit:/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ226237",
       "workday:gdit:/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228404-1",
       "workday:gdit:/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228405-2",
@@ -2981,7 +3011,7 @@
       "workday:gdit:/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275",
       "workday:gdit:/job/USA-VA-Sterling/AI-and-Data-Analytics-Intern_RQ230269"
      ],
-     "count": 23
+     "count": 27
     }
    }
   },
@@ -6107,6 +6137,18 @@
     }
    }
   },
+  "planet": {
+   "name": "Planet",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-10",
+     "role_ids": [
+      "greenhouse:planetlabs:8448489"
+     ],
+     "count": 1
+    }
+   }
+  },
   "plastipak": {
    "name": "Plastipak",
    "cycles": {
@@ -7533,9 +7575,10 @@
       "oracle:hdhl.fa.us6.oraclecloud.com:1008995",
       "oracle:hdhl.fa.us6.oraclecloud.com:1009005",
       "oracle:hdhl.fa.us6.oraclecloud.com:1009026",
-      "oracle:hdhl.fa.us6.oraclecloud.com:1009203"
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009203",
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009204"
      ],
-     "count": 55
+     "count": 56
     }
    }
   },
@@ -8672,6 +8715,18 @@
     }
    }
   },
+  "winklevoss capital": {
+   "name": "Winklevoss Capital",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-10",
+     "role_ids": [
+      "ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28"
+     ],
+     "count": 1
+    }
+   }
+  },
   "woodward governor": {
    "name": "Woodward Governor",
    "cycles": {
@@ -8874,6 +8929,7 @@
      "role_ids": [
       "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Mechanical-Engineer--EMC-Handheld-BU_JR103631",
       "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Mechanical-Engineer_JR103627",
+      "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
       "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-AI-Engineer--Handheld-Mobile-Computers-_JR103632",
       "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103625",
       "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626",
@@ -8887,7 +8943,7 @@
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103652",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660"
      ],
-     "count": 14
+     "count": 15
     }
    }
   },
@@ -8977,5 +9033,5 @@
    }
   }
  },
- "updated_at": "2026-12-10T23:59:20Z"
+ "updated_at": "2026-12-11T14:41:35Z"
 }

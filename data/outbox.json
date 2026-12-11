@@ -1,3 +1,18 @@
 {
-  "pending": []
+  "pending": [
+    "lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
+    "lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27",
+    "lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
+    "workday:gdit:/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3",
+    "workday:gdit:/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859",
+    "workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
+    "workday:gdit:/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852",
+    "oracle:eeho.fa.us2.oraclecloud.com:353626",
+    "greenhouse:planetlabs:8448489",
+    "greenhouse:redapt:5507059008",
+    "oracle:hdhl.fa.us6.oraclecloud.com:1009204",
+    "workday:andersonsinc:/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475",
+    "ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28",
+    "workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648"
+  ]
 }

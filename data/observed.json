@@ -1329,9 +1329,10 @@
      "first_posted": "2026-11-04",
      "role_ids": [
       "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
+      "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455",
       "workday:boseallaboutme:/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -4934,9 +4935,10 @@
      "role_ids": [
       "greenhouse:metoxinternationalinc:5405775008",
       "greenhouse:metoxinternationalinc:5427064008",
-      "greenhouse:metoxinternationalinc:5471476008"
+      "greenhouse:metoxinternationalinc:5471476008",
+      "greenhouse:metoxinternationalinc:5508849008"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -5466,9 +5468,10 @@
      "first_posted": "2026-11-16",
      "role_ids": [
       "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:41816",
-      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619"
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42689"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -6730,9 +6733,10 @@
       "greenhouse:rocketlab:7990365003",
       "greenhouse:rocketlab:7991448003",
       "greenhouse:rocketlab:7996623003",
-      "greenhouse:rocketlab:8000958003"
+      "greenhouse:rocketlab:8000958003",
+      "greenhouse:rocketlab:8232634003"
      ],
-     "count": 11
+     "count": 12
     }
    }
   },
@@ -7398,9 +7402,10 @@
       "greenhouse:smartsheetjobads:8464329",
       "greenhouse:smartsheetjobads:8469895",
       "greenhouse:smartsheetjobads:8473930",
+      "greenhouse:smartsheetjobads:8477285",
       "greenhouse:smartsheetur:8457811"
      ],
-     "count": 8
+     "count": 9
     }
    }
   },
@@ -9033,5 +9038,5 @@
    }
   }
  },
- "updated_at": "2026-12-11T14:41:35Z"
+ "updated_at": "2026-12-12T07:38:10Z"
 }

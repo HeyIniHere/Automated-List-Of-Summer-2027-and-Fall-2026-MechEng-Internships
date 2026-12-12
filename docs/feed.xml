@@ -5,15 +5,55 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-12T07:38:17Z</updated>
+  <updated>2026-12-12T23:57:40Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:greenhouse:cssmerge:8982023002</id>
-    <title>Atoms: AI Research Intern  (BS/MS)</title>
-    <link href="https://job-boards.greenhouse.io/cssmerge/jobs/8982023002"/>
+    <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632</id>
+    <title>Intuitivemachines: Intern, 300 Flight Software Engineering 🇺🇸</title>
+    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632"/>
+    <updated>2026-12-12T23:57:32Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Palo Alto, CA · Python, Java, C++, JavaScript, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631</id>
+    <title>Intuitivemachines: Intern, Flight Software Integrated Computer Unit (ICU) 🇺🇸</title>
+    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631"/>
+    <updated>2026-12-12T23:57:32Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Palo Alto, CA · Python, Java, C++, JavaScript, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353768</id>
+    <title>Oracle: Intern Conversion - Platform Software Engineer</title>
+    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353768"/>
+    <updated>2026-12-12T23:57:32Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · United States · $70.1k–$148.3k/yr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353769</id>
+    <title>Oracle: Intern Conversion - Application Software Engineer</title>
+    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353769"/>
+    <updated>2026-12-12T23:57:32Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · United States · $61k–$132.4k/yr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:clera:29296ec4-3893-49b5-890f-1b774fa0b4b6</id>
+    <title>Clera: Product Engineer Intern, Mobile</title>
+    <link href="https://jobs.ashbyhq.com/Clera/29296ec4-3893-49b5-890f-1b774fa0b4b6"/>
     <updated>2026-12-12T07:38:10Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Mountain View, CA · $70/hr · Python, C++, PyTorch</summary>
+    <summary>Not stated · Software · United States · TypeScript, Swift, Kotlin</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f</id>
+    <title>Rescale: Intern - Software Engineer, Agent Platform</title>
+    <link href="https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f"/>
+    <updated>2026-12-12T07:38:10Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Remote (United States) · $48.35 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:atoms:8980560002</id>
@@ -22,14 +62,6 @@
     <updated>2026-12-12T07:38:10Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Mountain View, CA · $70/hr · Python, C++, PyTorch</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:cssmerge:8980571002</id>
-    <title>Atoms: Manufacturing Intern</title>
-    <link href="https://job-boards.greenhouse.io/cssmerge/jobs/8980571002"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · San Francisco, CA · $50/hr · Python</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:atoms:8980570002</id>
@@ -48,20 +80,20 @@
     <summary>Not stated · Security · Reston, VA · LLMs · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455</id>
-    <title>Bose: Audio Machine Learning Research Intern | Summer 2027</title>
-    <link href="https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · US, MA - Framingham · $40–$51.25/hr · Python, C++, MATLAB, PyTorch, TensorFlow · H-1B track record: ~61 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:clera:29296ec4-3893-49b5-890f-1b774fa0b4b6</id>
-    <title>Clera: Product Engineer Intern, Mobile</title>
-    <link href="https://jobs.ashbyhq.com/Clera/29296ec4-3893-49b5-890f-1b774fa0b4b6"/>
+    <id>urn:intern-engine:greenhouse:cssmerge:8980571002</id>
+    <title>Atoms: Manufacturing Intern</title>
+    <link href="https://job-boards.greenhouse.io/cssmerge/jobs/8980571002"/>
     <updated>2026-12-12T07:38:10Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · United States · TypeScript, Swift, Kotlin</summary>
+    <summary>Not stated · Hardware · San Francisco, CA · $50/hr · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:cssmerge:8982023002</id>
+    <title>Atoms: AI Research Intern  (BS/MS)</title>
+    <link href="https://job-boards.greenhouse.io/cssmerge/jobs/8982023002"/>
+    <updated>2026-12-12T07:38:10Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Mountain View, CA · $70/hr · Python, C++, PyTorch</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:echodyneinternships:4734264006</id>
@@ -80,22 +112,6 @@
     <summary>Summer 2027 · Hardware · Houston, TX</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42689</id>
-    <title>Nokia: Mobile Network System Intern</title>
-    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · United States · Python, C++, ROS · H-1B track record: ~321 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f</id>
-    <title>Rescale: Intern - Software Engineer, Agent Platform</title>
-    <link href="https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Remote (United States) · $48.35 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:rocketlab:8232634003</id>
     <title>Rocket Lab: Flight Software Intern Summer 2027 🇺🇸</title>
     <link href="https://job-boards.greenhouse.io/rocketlab/jobs/8232634003"/>
@@ -112,6 +128,30 @@
     <summary>Summer 2027 · Data &amp; ML/AI · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:lever:tri:84e8a9b2-9835-4e89-ab1a-f7915341237e</id>
+    <title>Toyota Research Institute: Human-Centered AI Research Intern, Human Computer Interaction</title>
+    <link href="https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e"/>
+    <updated>2026-12-12T07:38:10Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Los Altos, CA · $70/hr · Git · H-1B track record: ~10 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42689</id>
+    <title>Nokia: Mobile Network System Intern</title>
+    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689"/>
+    <updated>2026-12-12T07:38:10Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · United States · Python, C++, ROS · H-1B track record: ~321 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455</id>
+    <title>Bose: Audio Machine Learning Research Intern | Summer 2027</title>
+    <link href="https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455"/>
+    <updated>2026-12-12T07:38:10Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · US, MA - Framingham · $40–$51.25/hr · Python, C++, MATLAB, PyTorch, TensorFlow · H-1B track record: ~61 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:workday:theclearinghouse:/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251</id>
     <title>The Clearing House: Intern, Data &amp; AI</title>
     <link href="https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251"/>
@@ -126,14 +166,6 @@
     <updated>2026-12-12T07:38:10Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Security · North Carolina - Winston-Salem Office · Python, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:tri:84e8a9b2-9835-4e89-ab1a-f7915341237e</id>
-    <title>Toyota Research Institute: Human-Centered AI Research Intern, Human Computer Interaction</title>
-    <link href="https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Los Altos, CA · $70/hr · Git · H-1B track record: ~10 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28</id>
@@ -774,37 +806,5 @@
     <updated>2026-12-08T16:31:56Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Support Center - Akron, OH</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:signetjewelers:/job/Support-Center---Akron-OH/Information-Security-Compliance-Intern--Akron-Hybrid--_REQ_84701</id>
-    <title>Signet Jewelers: Information Security Compliance Intern (Akron/Hybrid )</title>
-    <link href="https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Information-Security-Compliance-Intern--Akron-Hybrid--_REQ_84701"/>
-    <updated>2026-12-08T16:31:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Support Center - Akron, OH</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:signetjewelers:/job/Support-Center---Akron-OH/Information-Security-Intern_REQ_84772</id>
-    <title>Signet Jewelers: Information Security Intern</title>
-    <link href="https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Information-Security-Intern_REQ_84772"/>
-    <updated>2026-12-08T16:31:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Support Center - Akron, OH</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:ucar:/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2</id>
-    <title>University Corporation for Atmospheric Research: 2027 EOL Summer Undergraduate Program for Engineering Research (SUPER) Internship - Benchmark  Application Programming Interface (API) for weather radar products 🛂</title>
-    <link href="https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2"/>
-    <updated>2026-12-08T16:31:56Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Boulder, CO · Python · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:grvty:4538647009</id>
-    <title>GRVTY: AI Scientist Intern</title>
-    <link href="https://job-boards.greenhouse.io/grvty/jobs/4538647009"/>
-    <updated>2026-12-08T04:21:21Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Cambridge, Massachusetts, United States · Python</summary>
   </entry>
 </feed>

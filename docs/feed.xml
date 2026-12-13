@@ -5,24 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-12T23:57:40Z</updated>
+  <updated>2026-12-13T12:48:44Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
-  <entry>
-    <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632</id>
-    <title>Intuitivemachines: Intern, 300 Flight Software Engineering 🇺🇸</title>
-    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632"/>
-    <updated>2026-12-12T23:57:32Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Palo Alto, CA · Python, Java, C++, JavaScript, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631</id>
-    <title>Intuitivemachines: Intern, Flight Software Integrated Computer Unit (ICU) 🇺🇸</title>
-    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631"/>
-    <updated>2026-12-12T23:57:32Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Palo Alto, CA · Python, Java, C++, JavaScript, Git · sponsorship: citizens-only</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353768</id>
     <title>Oracle: Intern Conversion - Platform Software Engineer</title>
@@ -38,6 +22,22 @@
     <updated>2026-12-12T23:57:32Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · United States · $61k–$132.4k/yr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632</id>
+    <title>Intuitivemachines: Intern, 300 Flight Software Engineering 🇺🇸</title>
+    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632"/>
+    <updated>2026-12-12T23:57:32Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Palo Alto, CA · Python, Java, C++, JavaScript, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631</id>
+    <title>Intuitivemachines: Intern, Flight Software Integrated Computer Unit (ICU) 🇺🇸</title>
+    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631"/>
+    <updated>2026-12-12T23:57:32Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Palo Alto, CA · Python, Java, C++, JavaScript, Git · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:clera:29296ec4-3893-49b5-890f-1b774fa0b4b6</id>
@@ -174,14 +174,6 @@
     <updated>2026-12-11T14:41:35Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · New York City · $50 per hour</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8448489</id>
-    <title>Planet: Intern, Software Engineer - Enterprise AI 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8448489"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, SQL, LLMs, AWS, GCP · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:redapt:5507059008</id>
@@ -806,5 +798,13 @@
     <updated>2026-12-08T16:31:56Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Support Center - Akron, OH</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:signetjewelers:/job/Support-Center---Akron-OH/Information-Security-Compliance-Intern--Akron-Hybrid--_REQ_84701</id>
+    <title>Signet Jewelers: Information Security Compliance Intern (Akron/Hybrid )</title>
+    <link href="https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Information-Security-Compliance-Intern--Akron-Hybrid--_REQ_84701"/>
+    <updated>2026-12-08T16:31:56Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Support Center - Akron, OH</summary>
   </entry>
 </feed>

@@ -3553,6 +3553,11 @@
     "ats": "lever"
   },
   {
+    "name": "Beli",
+    "slug": "beli",
+    "ats": "breezy"
+  },
+  {
     "name": "Belk",
     "slug": "belk",
     "ats": "workday",

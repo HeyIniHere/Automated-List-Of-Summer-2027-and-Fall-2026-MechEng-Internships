@@ -5,8 +5,24 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-13T12:48:44Z</updated>
+  <updated>2026-12-14T04:22:23Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:breezy:beli:7faefc00059e</id>
+    <title>Beli: Data Science Intern - Summer 2027</title>
+    <link href="https://beli.breezy.hr/p/7faefc00059e-data-science-intern-summer-2027"/>
+    <updated>2026-12-14T04:22:15Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:breezy:beli:2fc40eefdc15</id>
+    <title>Beli: Software Engineer Intern - Summer 2027</title>
+    <link href="https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027"/>
+    <updated>2026-12-14T04:22:15Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York, NY</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353768</id>
     <title>Oracle: Intern Conversion - Platform Software Engineer</title>
@@ -790,21 +806,5 @@
     <updated>2026-12-08T16:31:56Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Support Center - Akron, OH</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:signetjewelers:/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731</id>
-    <title>Signet Jewelers: Developer Intern</title>
-    <link href="https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731"/>
-    <updated>2026-12-08T16:31:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Support Center - Akron, OH</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:signetjewelers:/job/Support-Center---Akron-OH/Information-Security-Compliance-Intern--Akron-Hybrid--_REQ_84701</id>
-    <title>Signet Jewelers: Information Security Compliance Intern (Akron/Hybrid )</title>
-    <link href="https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Information-Security-Compliance-Intern--Akron-Hybrid--_REQ_84701"/>
-    <updated>2026-12-08T16:31:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Support Center - Akron, OH</summary>
   </entry>
 </feed>

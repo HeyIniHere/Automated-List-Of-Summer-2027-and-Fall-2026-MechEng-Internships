@@ -1149,6 +1149,19 @@
     }
    }
   },
+  "beli": {
+   "name": "Beli",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-10",
+     "role_ids": [
+      "breezy:beli:2fc40eefdc15",
+      "breezy:beli:7faefc00059e"
+     ],
+     "count": 2
+    }
+   }
+  },
   "belvedere trading": {
    "name": "Belvedere Trading",
    "cycles": {
@@ -9038,5 +9051,5 @@
    }
   }
  },
- "updated_at": "2026-12-13T12:48:37Z"
+ "updated_at": "2026-12-14T04:22:15Z"
 }

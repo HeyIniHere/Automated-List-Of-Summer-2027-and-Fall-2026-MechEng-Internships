@@ -1,3 +1,18 @@
 {
-  "pending": []
+  "pending": [
+    "workday:3m:/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026",
+    "workday:3m:/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Industrial-Engineer-Intern_R01174377",
+    "workday:3m:/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449",
+    "amazon:amazon:10628679",
+    "amazon:amazon:10628401",
+    "oracle:elvp.fa.us2.oraclecloud.com:2857",
+    "workday:salesforce:/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300",
+    "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
+    "workday:statestreet:/job/Princeton-New-Jersey/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235",
+    "workday:statestreet:/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504",
+    "workday:statestreet:/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732",
+    "workday:statestreet:/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---AI-Risk-Governance---Summer-Internship-2027_R-802324",
+    "lever:xcimer:5b1bad22-07c6-423e-9fe5-33926f05fe44",
+    "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651"
+  ]
 }

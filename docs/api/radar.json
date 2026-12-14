@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T04:22:23Z",
+ "generated_at": "2026-12-14T22:20:04Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -1904,7 +1904,7 @@
    "expected": "2026-09-14",
    "days_until": -91,
    "status": "open",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
    "note": "opens fall"
   },
   {
@@ -3598,7 +3598,7 @@
    "expected": "2026-11-10",
    "days_until": -34,
    "status": "open",
-   "url": "https://beli.breezy.hr/p/7faefc00059e-data-science-intern-summer-2027",
+   "url": "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027",
    "note": ""
   },
   {
@@ -3907,6 +3907,20 @@
    "days_until": -24,
    "status": "open",
    "url": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Fort-Lauderdale-FL-USA/Structural-Engineer-Intern_R7623",
+   "note": ""
+  },
+  {
+   "company": "3M",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-23",
+   "days_until": -21,
+   "status": "open",
+   "url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Industrial-Engineer-Intern_R01174377",
    "note": ""
   },
   {
@@ -7592,5 +7606,5 @@
    "note": ""
   }
  ],
- "count": 542
+ "count": 543
 }

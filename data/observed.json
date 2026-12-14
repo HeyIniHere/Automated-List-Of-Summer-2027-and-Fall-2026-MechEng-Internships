@@ -13,6 +13,19 @@
     }
    }
   },
+  "3m": {
+   "name": "3M",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-23",
+     "role_ids": [
+      "workday:3m:/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Industrial-Engineer-Intern_R01174377",
+      "workday:3m:/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449"
+     ],
+     "count": 2
+    }
+   }
+  },
   "abb": {
    "name": "ABB",
    "cycles": {
@@ -447,7 +460,7 @@
     },
     "Summer 2027": {
      "first_posted": "2026-05-13",
-     "count": 29,
+     "count": 31,
      "role_ids": [
       "amazon:amazon:10418355",
       "amazon:amazon:10456239",
@@ -477,7 +490,9 @@
       "amazon:amazon:10605141",
       "amazon:amazon:10606968",
       "amazon:amazon:10609992",
-      "amazon:amazon:10620592"
+      "amazon:amazon:10620592",
+      "amazon:amazon:10628401",
+      "amazon:amazon:10628679"
      ]
     }
    }
@@ -6963,9 +6978,10 @@
     "Summer 2027": {
      "first_posted": "2026-10-20",
      "role_ids": [
-      "workday:salesforce:/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111"
+      "workday:salesforce:/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111",
+      "workday:salesforce:/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -7375,6 +7391,7 @@
     "Summer 2027": {
      "first_posted": "2026-09-03",
      "role_ids": [
+      "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
       "ashby:skydio:370da6a5-5ae6-48fe-8e08-9b1dcc63bf34",
       "ashby:skydio:6f5caf41-fa1d-4208-9bdc-82c72e5d3f17",
       "ashby:skydio:79fdda46-4ff5-42c7-b208-55f2084cdb8c",
@@ -7386,7 +7403,7 @@
       "ashby:skydio:c85af510-9fe4-4167-a914-c3ab344bef03",
       "ashby:skydio:ec82eb16-a5b4-46e7-827a-326b33d7d2cb"
      ],
-     "count": 10
+     "count": 11
     }
    }
   },
@@ -7650,9 +7667,13 @@
     "Summer 2027": {
      "first_posted": "2026-11-13",
      "role_ids": [
-      "workday:statestreet:/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091"
+      "workday:statestreet:/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504",
+      "workday:statestreet:/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---AI-Risk-Governance---Summer-Internship-2027_R-802324",
+      "workday:statestreet:/job/Princeton-New-Jersey/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235",
+      "workday:statestreet:/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091",
+      "workday:statestreet:/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732"
      ],
-     "count": 1
+     "count": 5
     }
    }
   },
@@ -8932,10 +8953,11 @@
     "Summer 2027": {
      "first_posted": "2026-09-11",
      "role_ids": [
+      "lever:xcimer:5b1bad22-07c6-423e-9fe5-33926f05fe44",
       "lever:xcimer:c672a37e-007d-45ee-a4f9-b5d4dd25a2e3",
       "lever:xcimer:fee9965c-8040-4614-8fd1-10bddfe3b911"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -8959,9 +8981,10 @@
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Data-Scientist_JR103610",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265",
       "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103652",
-      "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660"
+      "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660",
+      "workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651"
      ],
-     "count": 15
+     "count": 16
     }
    }
   },
@@ -9051,5 +9074,5 @@
    }
   }
  },
- "updated_at": "2026-12-14T04:22:15Z"
+ "updated_at": "2026-12-14T22:19:59Z"
 }

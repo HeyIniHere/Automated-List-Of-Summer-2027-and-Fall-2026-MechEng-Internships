@@ -2264,6 +2264,7 @@
       "greenhouse:dlrgroup:5441778008",
       "greenhouse:dlrgroup:5441805008",
       "greenhouse:dlrgroup:5441813008",
+      "greenhouse:dlrgroup:5441863008",
       "greenhouse:dlrgroup:5441865008",
       "greenhouse:dlrgroup:5441869008",
       "greenhouse:dlrgroup:5441876008",
@@ -2272,7 +2273,7 @@
       "greenhouse:dlrgroup:5486592008",
       "greenhouse:dlrgroup:5486642008"
      ],
-     "count": 17
+     "count": 18
     }
    }
   },
@@ -6392,9 +6393,10 @@
     "Summer 2027": {
      "first_posted": "2026-10-15",
      "role_ids": [
+      "lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
       "lever:questanalytics:8e5758b7-6945-4c22-9f89-3d029ca9716f"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -7202,9 +7204,10 @@
       "greenhouse:sharkninjaoperatingllc:4719580006",
       "greenhouse:sharkninjaoperatingllc:4721682006",
       "greenhouse:sharkninjaoperatingllc:4725867006",
-      "greenhouse:sharkninjaoperatingllc:4727539006"
+      "greenhouse:sharkninjaoperatingllc:4727539006",
+      "greenhouse:sharkninjaoperatingllc:4730382006"
      ],
-     "count": 7
+     "count": 8
     }
    }
   },
@@ -9074,5 +9077,5 @@
    }
   }
  },
- "updated_at": "2026-12-14T22:19:59Z"
+ "updated_at": "2026-12-15T16:40:17Z"
 }

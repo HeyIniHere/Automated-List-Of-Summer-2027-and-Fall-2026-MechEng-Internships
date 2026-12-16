@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:00:36Z",
+ "generated_at": "2026-12-16T18:50:08Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -2408,7 +2408,7 @@
    "expected": "2026-10-01",
    "days_until": -76,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003?gh_jid=8005821003",
    "note": ""
   },
   {
@@ -2436,7 +2436,7 @@
    "expected": "2026-10-02",
    "days_until": -75,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442881008",
+   "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442958008",
    "note": ""
   },
   {
@@ -2815,20 +2815,6 @@
    "days_until": -61,
    "status": "open",
    "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Summer-2027-Intern--Software-Development_R0020822-1",
-   "note": ""
-  },
-  {
-   "company": "Amplify",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-19",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-19",
-   "days_until": -58,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/amplify/855d22a3-f15e-49f6-854c-29e505653efa",
    "note": ""
   },
   {
@@ -3700,20 +3686,6 @@
    "note": ""
   },
   {
-   "company": "Rocket Companies",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-13",
-   "days_until": -33,
-   "status": "open",
-   "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Data-Analyst-Intern---Summer-2027_R-083832",
-   "note": ""
-  },
-  {
    "company": "State Street",
    "last_cycle_posted": "",
    "posted_on": "2026-11-13",
@@ -3752,7 +3724,7 @@
    "expected": "2026-11-16",
    "days_until": -30,
    "status": "open",
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821",
    "note": ""
   },
   {
@@ -4159,6 +4131,34 @@
    "days_until": -6,
    "status": "open",
    "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
+   "note": ""
+  },
+  {
+   "company": "Nightwing Intelligence Solutions",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-16",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
+   "note": ""
+  },
+  {
+   "company": "Quantum Space",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-16",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4551277009",
    "note": ""
   },
   {
@@ -6962,6 +6962,20 @@
    "note": ""
   },
   {
+   "company": "Amplify",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-19",
+   "days_until": -58,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
    "company": "Patreon",
    "last_cycle_posted": "",
    "posted_on": "2026-10-19",
@@ -7424,6 +7438,20 @@
    "note": ""
   },
   {
+   "company": "Rocket Companies",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-13",
+   "days_until": -33,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
    "company": "Oracle",
    "last_cycle_posted": "",
    "posted_on": "2026-11-17",
@@ -7606,5 +7634,5 @@
    "note": ""
   }
  ],
- "count": 543
+ "count": 545
 }

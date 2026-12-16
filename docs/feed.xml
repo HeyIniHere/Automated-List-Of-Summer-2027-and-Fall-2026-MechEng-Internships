@@ -5,39 +5,55 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-16T08:00:36Z</updated>
+  <updated>2026-12-16T18:50:08Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017463056</id>
-    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017463056"/>
+    <id>urn:intern-engine:workday:nwis:/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348</id>
+    <title>Nightwing Intelligence Solutions: Software Developer Intern/Coop 🇺🇸</title>
+    <link href="https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"/>
+    <updated>2026-12-16T18:50:02Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · AL600: 600 Boulevard South, Huntsville, AL · Python, C++, Linux, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42821</id>
+    <title>Nokia: Nokia Bell Labs Thermal Research Intern</title>
+    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821"/>
+    <updated>2026-12-16T18:50:02Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · United States · H-1B track record: ~321 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732</id>
+    <title>Nokia: Bell Labs Machine Learning &amp; AI Intern</title>
+    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732"/>
+    <updated>2026-12-16T18:50:02Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · United States · H-1B track record: ~321 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:quantumspacellc:4551277009</id>
+    <title>Quantum Space: Mechanical Engineering Intern (Summer 2027) 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/quantumspacellc/jobs/4551277009"/>
+    <updated>2026-12-16T18:50:02Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Tulsa, OK · $25/hr · Python, C++, MATLAB · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2</id>
+    <title>Vertex Pharmaceuticals: Summer Intern 2027, Structural and Physical Characterization 🛂</title>
+    <link href="https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2"/>
+    <updated>2026-12-16T18:50:02Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Boston, MA · Python · sponsorship: no-sponsorship · H-1B track record: ~171 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:shield:489116f1-7611-4c12-949e-b03bfc36b333</id>
+    <title>Shield AI: June 2027 Co-Op Software Engineer - Hardware Test - 6381</title>
+    <link href="https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333"/>
     <updated>2026-12-16T08:00:29Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States · Python · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-extu-saasfaprod1.fa.ocs.oraclecloud.com:4888</id>
-    <title>Akamai Technologies: Intern - Product Management</title>
-    <link href="https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888"/>
-    <updated>2026-12-16T08:00:29Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · United States · H-1B track record: ~261 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com:10006217</id>
-    <title>Berkshire Hathaway Energy: Intern - Manufacturing Technician (Clifton, KS)</title>
-    <link href="https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006217"/>
-    <updated>2026-12-16T08:00:29Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Clifton, KS, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:brightmachines:0e8e9262-0597-4068-ac9d-42d06664fff9</id>
-    <title>Bright Machines: Robotics Engineering Intern</title>
-    <link href="https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9"/>
-    <updated>2026-12-16T08:00:29Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Burlingame, California · 40–45 USD/hr · Python, C++, MATLAB, PyTorch, ROS</summary>
+    <summary>Summer 2027 · Hardware · Seattle, WA, US · $35 – $75 · Python, SQL, Linux, Git</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:corcepttherapeutics:6290310004</id>
@@ -56,52 +72,28 @@
     <summary>Not stated · Data &amp; ML/AI · Redwood City, California, United States · $27/hr · SQL</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:lever:esrtreit:86ac6ccc-33d8-4130-8cf2-969a9a78c18d</id>
-    <title>Empire State Realty Trust: AI Intern</title>
-    <link href="https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d"/>
-    <updated>2026-12-16T08:00:29Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · New York, New York, United States · 22 USD/hr · Python, Java, JavaScript, LLMs, GraphQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000167342199</id>
-    <title>Intuitive Surgical: Manufacturing Software Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000167342199"/>
-    <updated>2026-12-16T08:00:29Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Sunnyvale, CA, United States · Python, C# · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11333</id>
-    <title>Ralliant: AI Product Quality &amp; Innovation Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"/>
-    <updated>2026-12-16T08:00:29Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:shield:489116f1-7611-4c12-949e-b03bfc36b333</id>
-    <title>Shield AI: June 2027 Co-Op Software Engineer - Hardware Test - 6381</title>
-    <link href="https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333"/>
-    <updated>2026-12-16T08:00:29Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Seattle, WA, US · $35 – $75 · Python, SQL, Linux, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009205</id>
-    <title>Stantec: Structural Engineering Intern - Mining (Summer 2027)</title>
-    <link href="https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009205"/>
-    <updated>2026-12-16T08:00:29Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Bakersfield, CA, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:trovebrands:4555596009</id>
     <title>Trove Brands: Mechanical Engineering Intern</title>
     <link href="https://job-boards.greenhouse.io/trovebrands/jobs/4555596009"/>
     <updated>2026-12-16T08:00:29Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · Lehi, UT</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:brightmachines:0e8e9262-0597-4068-ac9d-42d06664fff9</id>
+    <title>Bright Machines: Robotics Engineering Intern</title>
+    <link href="https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9"/>
+    <updated>2026-12-16T08:00:29Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Burlingame, California · 40–45 USD/hr · Python, C++, MATLAB, PyTorch, ROS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:esrtreit:86ac6ccc-33d8-4130-8cf2-969a9a78c18d</id>
+    <title>Empire State Realty Trust: AI Intern</title>
+    <link href="https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d"/>
+    <updated>2026-12-16T08:00:29Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · New York, New York, United States · 22 USD/hr · Python, Java, JavaScript, LLMs, GraphQL</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c</id>
@@ -118,6 +110,54 @@
     <updated>2026-12-16T08:00:29Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Hardware · New York, NY, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com:10006217</id>
+    <title>Berkshire Hathaway Energy: Intern - Manufacturing Technician (Clifton, KS)</title>
+    <link href="https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006217"/>
+    <updated>2026-12-16T08:00:29Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Clifton, KS, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-extu-saasfaprod1.fa.ocs.oraclecloud.com:4888</id>
+    <title>Akamai Technologies: Intern - Product Management</title>
+    <link href="https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888"/>
+    <updated>2026-12-16T08:00:29Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · United States · H-1B track record: ~261 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009205</id>
+    <title>Stantec: Structural Engineering Intern - Mining (Summer 2027)</title>
+    <link href="https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009205"/>
+    <updated>2026-12-16T08:00:29Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Bakersfield, CA, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11333</id>
+    <title>Ralliant: AI Product Quality &amp; Innovation Intern (Summer 2027)</title>
+    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"/>
+    <updated>2026-12-16T08:00:29Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017463056</id>
+    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017463056"/>
+    <updated>2026-12-16T08:00:29Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States · Python · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000167342199</id>
+    <title>Intuitive Surgical: Manufacturing Software Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000167342199"/>
+    <updated>2026-12-16T08:00:29Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Sunnyvale, CA, United States · Python, C# · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:windborne-systems:c75120d7-ff69-4492-9666-58365d6d083a</id>
@@ -392,14 +432,6 @@
     <summary>Not stated · Data &amp; ML/AI · Los Altos, CA · $70/hr · Git · H-1B track record: ~10 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42689</id>
-    <title>Nokia: Mobile Network System Intern</title>
-    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · United States · Python, C++, ROS · H-1B track record: ~321 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455</id>
     <title>Bose: Audio Machine Learning Research Intern | Summer 2027</title>
     <link href="https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455"/>
@@ -438,14 +470,6 @@
     <updated>2026-12-11T14:41:35Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, SQL, LLMs, AWS, GCP · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:redapt:5507059008</id>
-    <title>Redapt: Artificial Intelligence (AI) Intern</title>
-    <link href="https://job-boards.greenhouse.io/redapt/jobs/5507059008"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Las Vegas, Nevada, United States · Python, SQL, Pandas, Azure, Linux</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27</id>
@@ -782,29 +806,5 @@
     <updated>2026-12-09T02:26:07Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Seattle, Washington, USA · Python, C++, MATLAB · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:austinsensing:98c75a0c-6e91-4149-98cb-35ae653ce2b2</id>
-    <title>Austin Sensing Company: Mechanical Engineering Intern</title>
-    <link href="https://jobs.ashbyhq.com/austinsensing/98c75a0c-6e91-4149-98cb-35ae653ce2b2"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Austin, TX</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:austinsensing:d22b37f7-0d13-406b-a7aa-527f824d036d</id>
-    <title>Austin Sensing Company: Software Test Engineer Intern</title>
-    <link href="https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Austin, TX · Python, JavaScript, Linux, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:scout-ai:58cb9e6d-c026-4318-8f0f-4f34ca159292</id>
-    <title>Scout AI: Embedded Software Engineer Intern (Summer 2027) 🇺🇸</title>
-    <link href="https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292"/>
-    <updated>2026-12-09T02:26:07Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Sunnyvale, CA · $40 – $60 per hour · C++, Linux · sponsorship: citizens-only</summary>
   </entry>
 </feed>

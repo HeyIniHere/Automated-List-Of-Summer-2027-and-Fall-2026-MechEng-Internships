@@ -5467,6 +5467,18 @@
     }
    }
   },
+  "nightwing intelligence solutions": {
+   "name": "Nightwing Intelligence Solutions",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "workday:nwis:/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"
+     ],
+     "count": 1
+    }
+   }
+  },
   "nissan": {
    "name": "Nissan",
    "cycles": {
@@ -5499,9 +5511,10 @@
      "role_ids": [
       "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:41816",
       "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619",
-      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42689"
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42689",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42821"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -6358,6 +6371,18 @@
      "first_posted": "2026-06-17",
      "role_ids": [
       "greenhouse:quantiq:4287936009"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "quantum space": {
+   "name": "Quantum Space",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "greenhouse:quantumspacellc:4551277009"
      ],
      "count": 1
     }
@@ -8444,9 +8469,10 @@
      "first_posted": "2026-11-25",
      "role_ids": [
       "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1",
-      "workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1"
+      "workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1",
+      "workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -9082,5 +9108,5 @@
    }
   }
  },
- "updated_at": "2026-12-16T08:00:29Z"
+ "updated_at": "2026-12-16T18:50:02Z"
 }

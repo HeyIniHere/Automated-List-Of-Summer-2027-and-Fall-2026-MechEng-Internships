@@ -1,9 +1,3 @@
 {
-  "pending": [
-    "workday:nwis:/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
-    "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42821",
-    "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732",
-    "greenhouse:quantumspacellc:4551277009",
-    "workday:vrtx:/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2"
-  ]
+  "pending": []
 }

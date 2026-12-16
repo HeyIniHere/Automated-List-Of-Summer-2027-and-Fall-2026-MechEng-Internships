@@ -1,3 +1,18 @@
 {
-  "pending": []
+  "pending": [
+    "smartrecruiters:AbbVie:3743990017463056",
+    "oracle:fa-extu-saasfaprod1.fa.ocs.oraclecloud.com:4888",
+    "oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com:10006217",
+    "lever:brightmachines:0e8e9262-0597-4068-ac9d-42d06664fff9",
+    "greenhouse:corcepttherapeutics:6290310004",
+    "greenhouse:corcepttherapeutics:6290315004",
+    "lever:esrtreit:86ac6ccc-33d8-4130-8cf2-969a9a78c18d",
+    "smartrecruiters:Intuitive:744000167342199",
+    "oracle:ibwujb.fa.ocs.oraclecloud.com:11333",
+    "ashby:shield:489116f1-7611-4c12-949e-b03bfc36b333",
+    "oracle:hdhl.fa.us6.oraclecloud.com:1009205",
+    "greenhouse:trovebrands:4555596009",
+    "lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c",
+    "oracle:emit.fa.ca3.oraclecloud.com:101249"
+  ]
 }

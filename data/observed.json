@@ -76,9 +76,10 @@
       "smartrecruiters:AbbVie:3743990016414086",
       "smartrecruiters:AbbVie:3743990017189496",
       "smartrecruiters:AbbVie:3743990017319524",
-      "smartrecruiters:AbbVie:3743990017319561"
+      "smartrecruiters:AbbVie:3743990017319561",
+      "smartrecruiters:AbbVie:3743990017463056"
      ],
-     "count": 14
+     "count": 15
     }
    }
   },
@@ -6444,9 +6445,10 @@
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11320",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11324",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11333",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11383"
      ],
-     "count": 13
+     "count": 14
     }
    }
   },
@@ -7241,6 +7243,7 @@
       "ashby:shield:2d4c1eef-2569-46e1-9924-23588d5c5e86",
       "ashby:shield:35c4e10c-ec77-46dd-b587-e847c9618a29",
       "ashby:shield:38ba128e-815b-4a14-b4d2-446ffc190a33",
+      "ashby:shield:489116f1-7611-4c12-949e-b03bfc36b333",
       "ashby:shield:661d7ac4-51df-454d-82c8-2a0d94852036",
       "ashby:shield:a28e047a-ee12-452c-883b-ecd995d1b6b2",
       "ashby:shield:ae99a34d-b5cc-44de-88ce-2aebe6874d0b",
@@ -7264,7 +7267,7 @@
       "lever:shieldai:da54c482-fe62-4f60-98b1-55ac0b82b3bc",
       "lever:shieldai:db8fc063-8856-4404-991c-f287712de949"
      ],
-     "count": 33
+     "count": 34
     }
    }
   },
@@ -7614,9 +7617,10 @@
       "oracle:hdhl.fa.us6.oraclecloud.com:1009005",
       "oracle:hdhl.fa.us6.oraclecloud.com:1009026",
       "oracle:hdhl.fa.us6.oraclecloud.com:1009203",
-      "oracle:hdhl.fa.us6.oraclecloud.com:1009204"
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009204",
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009205"
      ],
-     "count": 56
+     "count": 57
     }
    }
   },
@@ -8838,6 +8842,7 @@
      "first_posted": "2026-08-20",
      "role_ids": [
       "oracle:emit.fa.ca3.oraclecloud.com:100518",
+      "oracle:emit.fa.ca3.oraclecloud.com:101249",
       "oracle:emit.fa.ca3.oraclecloud.com:93468",
       "oracle:emit.fa.ca3.oraclecloud.com:93910",
       "oracle:emit.fa.ca3.oraclecloud.com:94283",
@@ -8901,7 +8906,7 @@
       "oracle:emit.fa.ca3.oraclecloud.com:99351",
       "oracle:emit.fa.ca3.oraclecloud.com:99759"
      ],
-     "count": 63
+     "count": 64
     }
    }
   },
@@ -9077,5 +9082,5 @@
    }
   }
  },
- "updated_at": "2026-12-15T16:40:17Z"
+ "updated_at": "2026-12-16T08:00:29Z"
 }

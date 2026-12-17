@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-17T00:51:17Z</updated>
+  <updated>2026-12-17T07:03:38Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774</id>
+    <title>Handshake: Software Engineer Intern</title>
+    <link href="https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774"/>
+    <updated>2026-12-17T07:03:31Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Francisco, CA · $49 per hour · Python, TypeScript, JavaScript, React</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10631376</id>
     <title>Amazon: NLP Engineer Intern - Summer 2027, Artificial General Intelligence</title>
@@ -22,14 +30,6 @@
     <updated>2026-12-17T00:51:10Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Washington, District of Columbia, United States · Python, Java, C++, Rust, Computer Vision</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247</id>
-    <title>Copart: AI Engineer Intern</title>
-    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247"/>
-    <updated>2026-12-17T00:51:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Dallas, TX - Headquarters · Python, Java, SQL, PyTorch, TensorFlow · H-1B track record: ~83 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:figureai:4736955006</id>
@@ -64,14 +64,6 @@
     <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, PyTorch, TensorFlow, LLMs, Computer Vision · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:rlicorp:/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935</id>
-    <title>RLI: Data Scientist Intern - Peoria, IL (Summer 2027)</title>
-    <link href="https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935"/>
-    <updated>2026-12-17T00:51:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Peoria, IL · $20/hr · Python, SQL, scikit-learn, Pandas, LLMs</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8497149</id>
     <title>Smartsheet: Software Engineering Internship - Create, Onboarding &amp; Learning Team</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"/>
@@ -94,6 +86,22 @@
     <updated>2026-12-17T00:51:10Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · Cambridge, MA · $63/hr · Python, PyTorch · H-1B track record: ~10 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247</id>
+    <title>Copart: AI Engineer Intern</title>
+    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247"/>
+    <updated>2026-12-17T00:51:10Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Dallas, TX - Headquarters · Python, Java, SQL, PyTorch, TensorFlow · H-1B track record: ~83 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:rlicorp:/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935</id>
+    <title>RLI: Data Scientist Intern - Peoria, IL (Summer 2027)</title>
+    <link href="https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935"/>
+    <updated>2026-12-17T00:51:10Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Peoria, IL · $20/hr · Python, SQL, scikit-learn, Pandas, LLMs</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732</id>
@@ -270,14 +278,6 @@
     <updated>2026-12-15T16:40:17Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Aiken, SC, United States · Python, C#, SQL, Linux · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:tapestry:/job/Jacksonville-Florida-USA-Jacksonville/Engineering-Intern_JR23820</id>
-    <title>Tapestry: Industrial Engineering Intern</title>
-    <link href="https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Engineering-Intern_JR23820"/>
-    <updated>2026-12-15T16:40:17Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Jacksonville, Florida, USA (Jacksonville) · Python, SQL · H-1B track record: ~52 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10628401</id>

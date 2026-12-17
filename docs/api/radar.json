@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:51:17Z",
+ "generated_at": "2026-12-17T07:03:39Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -198,20 +198,6 @@
    "status": "open",
    "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008",
    "note": "opens ~Aug, very early"
-  },
-  {
-   "company": "Chevron Corporation",
-   "last_cycle_posted": "",
-   "posted_on": "2026-07-16",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-07-16",
-   "days_until": -154,
-   "status": "open",
-   "url": "https://chevron.wd5.myworkdayjobs.com/University/job/Houston-Texas-United-States-of-America/XMLNAME-2026-2027-Information-Technology---Software-Engineer---Intern_R000072398-1",
-   "note": ""
   },
   {
    "company": "Chicago Trading Company",
@@ -2930,20 +2916,6 @@
    "note": ""
   },
   {
-   "company": "Analytic Partners",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-21",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-21",
-   "days_until": -57,
-   "status": "open",
-   "url": "https://jobs.lever.co/analyticpartners/006928a3-9a6d-49a3-be4f-46d77f0bb302",
-   "note": ""
-  },
-  {
    "company": "Metalenz",
    "last_cycle_posted": "",
    "posted_on": "2026-10-21",
@@ -4134,6 +4106,20 @@
    "note": ""
   },
   {
+   "company": "Handshake",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-17",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-17",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774",
+   "note": ""
+  },
+  {
    "company": "APEX Analytix",
    "last_cycle_posted": "",
    "posted_on": "",
@@ -4591,6 +4577,20 @@
    "source": "engine",
    "expected": "2026-07-15",
    "days_until": -155,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Chevron Corporation",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-16",
+   "days_until": -154,
    "status": "dropped",
    "url": "",
    "note": ""
@@ -7032,6 +7032,20 @@
    "note": "opens late summer, rolling"
   },
   {
+   "company": "Analytic Partners",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-21",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-21",
+   "days_until": -57,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
    "company": "Crusoe",
    "last_cycle_posted": "",
    "posted_on": "2026-10-21",
@@ -7662,5 +7676,5 @@
    "note": ""
   }
  ],
- "count": 547
+ "count": 548
 }

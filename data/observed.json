@@ -461,7 +461,7 @@
     },
     "Summer 2027": {
      "first_posted": "2026-05-13",
-     "count": 31,
+     "count": 32,
      "role_ids": [
       "amazon:amazon:10418355",
       "amazon:amazon:10456239",
@@ -493,7 +493,8 @@
       "amazon:amazon:10609992",
       "amazon:amazon:10620592",
       "amazon:amazon:10628401",
-      "amazon:amazon:10628679"
+      "amazon:amazon:10628679",
+      "amazon:amazon:10631376"
      ]
     }
    }
@@ -707,7 +708,7 @@
    "cycles": {
     "Summer 2027": {
      "first_posted": "2026-06-10",
-     "count": 9,
+     "count": 10,
      "role_ids": [
       "greenhouse:andurilindustries:5148079007",
       "greenhouse:andurilindustries:5153187007",
@@ -717,7 +718,8 @@
       "greenhouse:andurilindustries:5255593007",
       "greenhouse:andurilindustries:5265158007",
       "greenhouse:andurilindustries:5269977007",
-      "greenhouse:andurilindustries:5274037007"
+      "greenhouse:andurilindustries:5274037007",
+      "greenhouse:andurilindustries:5275839007"
      ]
     }
    }
@@ -2732,6 +2734,14 @@
       "greenhouse:figureai:4303098006",
       "greenhouse:figureai:4691070006"
      ]
+    },
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "greenhouse:figureai:4736955006",
+      "greenhouse:figureai:4736969006"
+     ],
+     "count": 2
     }
    }
   },
@@ -6189,9 +6199,10 @@
     "Summer 2027": {
      "first_posted": "2026-12-10",
      "role_ids": [
-      "greenhouse:planetlabs:8448489"
+      "greenhouse:planetlabs:8448489",
+      "greenhouse:planetlabs:8458657"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -6704,6 +6715,18 @@
      "first_posted": "2026-10-06",
      "role_ids": [
       "ashby:rivet:03fcb078-7371-4cfd-89a9-368e5b60d914"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "rli": {
+   "name": "RLI",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "workday:rlicorp:/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935"
      ],
      "count": 1
     }
@@ -7464,9 +7487,10 @@
       "greenhouse:smartsheetjobads:8469895",
       "greenhouse:smartsheetjobads:8473930",
       "greenhouse:smartsheetjobads:8477285",
+      "greenhouse:smartsheetjobads:8497149",
       "greenhouse:smartsheetur:8457811"
      ],
-     "count": 9
+     "count": 10
     }
    }
   },
@@ -9108,5 +9132,5 @@
    }
   }
  },
- "updated_at": "2026-12-16T18:50:02Z"
+ "updated_at": "2026-12-17T00:51:11Z"
 }

@@ -1,15 +1,3 @@
 {
-  "pending": [
-    "amazon:amazon:10631376",
-    "greenhouse:andurilindustries:5275839007",
-    "workday:copart:/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247",
-    "greenhouse:figureai:4736955006",
-    "greenhouse:figureai:4736969006",
-    "greenhouse:keyfactorinccampusrecruiting:6290647004",
-    "greenhouse:planetlabs:8458657",
-    "workday:rlicorp:/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935",
-    "greenhouse:smartsheetjobads:8497149",
-    "greenhouse:terrapowerllc:4557005009",
-    "lever:tri:4a6abfed-56c9-49ea-9e06-27b0bdddd0ab"
-  ]
+  "pending": []
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:39:18Z",
+ "generated_at": "2026-12-17T23:37:24Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -1264,6 +1264,20 @@
    "note": ""
   },
   {
+   "company": "CIBC",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-04",
+   "days_until": -104,
+   "status": "open",
+   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1",
+   "note": ""
+  },
+  {
    "company": "Cox",
    "last_cycle_posted": "",
    "posted_on": "2026-09-04",
@@ -1527,6 +1541,20 @@
    "days_until": -99,
    "status": "open",
    "url": "https://hmhw.wd12.myworkdayjobs.com/hmh_careers/job/Houston-TX/Mechanical-Engineering-Intern_JR102383",
+   "note": ""
+  },
+  {
+   "company": "Immuta",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-09",
+   "days_until": -99,
+   "status": "open",
+   "url": "https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e",
    "note": ""
   },
   {
@@ -2818,20 +2846,6 @@
    "note": ""
   },
   {
-   "company": "Zebra Technologies",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-19",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-19",
-   "days_until": -59,
-   "status": "open",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651",
-   "note": ""
-  },
-  {
    "company": "GoFundMe",
    "last_cycle_posted": "",
    "posted_on": "2026-10-20",
@@ -4032,7 +4046,7 @@
    "expected": "2026-12-07",
    "days_until": -10,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
    "note": ""
   },
   {
@@ -5576,20 +5590,6 @@
    "note": ""
   },
   {
-   "company": "CIBC",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-04",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-04",
-   "days_until": -104,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
    "company": "ENFOS",
    "last_cycle_posted": "",
    "posted_on": "2026-09-04",
@@ -5773,20 +5773,6 @@
   },
   {
    "company": "Emerson Electric",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-09",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-09",
-   "days_until": -99,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
-   "company": "Immuta",
    "last_cycle_posted": "",
    "posted_on": "2026-09-09",
    "precision": "day",
@@ -6977,6 +6963,20 @@
   },
   {
    "company": "Patreon",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-19",
+   "days_until": -59,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Zebra Technologies",
    "last_cycle_posted": "",
    "posted_on": "2026-10-19",
    "precision": "day",

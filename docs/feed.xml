@@ -5,47 +5,183 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-17T19:39:18Z</updated>
+  <updated>2026-12-17T23:37:23Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:workday:amainc:/job/Hampton-VA/Cyber-Security-Intern_R-100892</id>
-    <title>Analytical Mechanics Associates: Cyber Security Intern</title>
-    <link href="https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/Cyber-Security-Intern_R-100892"/>
-    <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Hampton, VA · Python, Linux, Git, PostgreSQL</summary>
+    <id>urn:intern-engine:workday:cibc:/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1</id>
+    <title>CIBC: 2027 Summer Intern  Data Science and Reporting</title>
+    <link href="https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL · H-1B track record: ~17 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc</id>
-    <title>GreenLancer: Software Engineer Intern - Summer 2027 Internship</title>
-    <link href="https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"/>
+    <id>urn:intern-engine:smartrecruiters:Eurofins:744000167759530</id>
+    <title>Eurofins: Facilities Intern (Mechanical Systems &amp; Preventive Maintenance)</title>
+    <link href="https://jobs.smartrecruiters.com/Eurofins/744000167759530"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Lancaster, PA, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:156200</id>
+    <title>Honeywell: Cybersecurity Data Engineering &amp; AI/Analytics Intern 🇺🇸</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Charlotte, NC, United States · Python, SQL, LLMs, Azure, Git · sponsorship: citizens-only · H-1B track record: ~229 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:motorolasolutions:/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446</id>
+    <title>Motorola: Software Development Intern - Summer 2027 Internship</title>
+    <link href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Utah Remote Work · Java, C#, AWS, Azure · H-1B track record: ~191 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:motorolasolutions:/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839</id>
+    <title>Motorola: Software System Technologist Intern (Summer 2027 Internship) 🇺🇸</title>
+    <link href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Chicago, IL · sponsorship: citizens-only · H-1B track record: ~191 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:motorolasolutions:/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024</id>
+    <title>Motorola: Data Scientist Intern (Summer 2027 Internship Program) 🛂</title>
+    <link href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Schaumburg, IL · sponsorship: no-sponsorship · H-1B track record: ~191 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:planetlabs:8458821</id>
+    <title>Planet: Intern, Edge AI 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458821"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, LLMs, Computer Vision, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:prophet:4765482005</id>
+    <title>Prophet: Software Engineer Intern — AI Foundry &amp; Digital Growth</title>
+    <link href="https://job-boards.greenhouse.io/prophet/jobs/4765482005"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · New York · Python, TypeScript, SQL, LLMs, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:schonfeld:8498389</id>
+    <title>Schonfeld: 2027 Software Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/schonfeld/jobs/8498389"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Greenwich, Connecticut, United States · C#, SQL · H-1B track record: ~41 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621</id>
+    <title>SPS Commerce: Software Engineer Intern</title>
+    <link href="https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · US MN Minneapolis Office · Python, Java, JavaScript, React, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:thenewyorktimes:4765079005</id>
+    <title>The New York Times: Cybersecurity Intern</title>
+    <link href="https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · New York, NY · LLMs · H-1B track record: ~52 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163</id>
+    <title>Trimble: Firmware Engineering Intern</title>
+    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · US - OH, Dayton · Python, C++, Git · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trimble:/job/US---CO-Westminster/Product-Management-Intern_R58296</id>
+    <title>Trimble: Product Management Intern</title>
+    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · US - CO, Westminster · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trimble:/job/US---CO-Westminster/Product-Management-Intern_R58295</id>
+    <title>Trimble: Product Management Intern 🛂</title>
+    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · US - CO, Westminster · sponsorship: no-sponsorship · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trimble:/job/US---CO-Westminster/Product-Management-Intern_R58192-1</id>
+    <title>Trimble: Product Management Intern 🛂</title>
+    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · US - CO, Westminster · sponsorship: no-sponsorship · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158</id>
+    <title>Trimble: Mechanical Engineering Intern</title>
+    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · US - OH, Dayton · Python, MATLAB · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trimble:/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077</id>
+    <title>Trimble: Software Testing Engineer Intern 🛂</title>
+    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · US - CO, Westminster · Python, SQL · sponsorship: no-sponsorship · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763</id>
+    <title>Trimble: Hardware/Software Test Engineer Intern 🛂</title>
+    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · US - OH, Dayton · Python, MATLAB · sponsorship: no-sponsorship · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910</id>
+    <title>Trimble: Mechanical Engineering Co-Op</title>
+    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · US - OH, Dayton · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1</id>
+    <title>Vertex Pharmaceuticals: Summer 2027 Intern, Statistical Programming (Remote) 🛂</title>
+    <link href="https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Boston, MA · sponsorship: no-sponsorship · H-1B track record: ~171 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:planetlabs:8458485</id>
+    <title>Planet: Intern, Geometric Software Engineer 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458485"/>
     <updated>2026-12-17T19:39:13Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Detroit, MI</summary>
+    <summary>Summer 2027 · Software · San Francisco, CA · Python, LLMs, AWS, GCP, Linux · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159306</id>
-    <title>Honeywell: Full Stack Software Engineer Co-op - Masters (Atlanta, GA)</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306"/>
+    <id>urn:intern-engine:greenhouse:planetlabs:8496900</id>
+    <title>Planet: Intern, Radiometry Software Engineering - Calibration &amp; Validation 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8496900"/>
     <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Atlanta, GA, United States · $20/hr · Python, Java, C++ · H-1B track record: ~229 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000167742699</id>
-    <title>Intuitive Surgical: Software Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000167742699"/>
-    <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Kubernetes, Docker, Linux · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:monolithicpower:/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190</id>
-    <title>Monolithic Power Systems: iOS / iPadOS Engineering Intern</title>
-    <link href="https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190"/>
-    <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · San Jose - California · Swift, LLMs, Git · H-1B track record: ~20 approvals (FY2022–2023)</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Francisco, CA · Python, Rust, Pandas, LLMs · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891</id>
@@ -64,20 +200,44 @@
     <summary>Not stated · Data &amp; ML/AI · United States · Python, PyTorch · H-1B track record: ~321 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8458485</id>
-    <title>Planet: Intern, Geometric Software Engineer 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458485"/>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159306</id>
+    <title>Honeywell: Full Stack Software Engineer Co-op - Masters (Atlanta, GA)</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306"/>
     <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, CA · Python, LLMs, AWS, GCP, Linux · sponsorship: citizens-only</summary>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Atlanta, GA, United States · $20/hr · Python, Java, C++ · H-1B track record: ~229 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8496900</id>
-    <title>Planet: Intern, Radiometry Software Engineering - Calibration &amp; Validation 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8496900"/>
+    <id>urn:intern-engine:rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc</id>
+    <title>GreenLancer: Software Engineer Intern - Summer 2027 Internship</title>
+    <link href="https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"/>
     <updated>2026-12-17T19:39:13Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, CA · Python, Rust, Pandas, LLMs · sponsorship: citizens-only</summary>
+    <summary>Summer 2027 · Software · Detroit, MI</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000167742699</id>
+    <title>Intuitive Surgical: Software Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000167742699"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Kubernetes, Docker, Linux · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:amainc:/job/Hampton-VA/Cyber-Security-Intern_R-100892</id>
+    <title>Analytical Mechanics Associates: Cyber Security Intern</title>
+    <link href="https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/Cyber-Security-Intern_R-100892"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Hampton, VA · Python, Linux, Git, PostgreSQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:monolithicpower:/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190</id>
+    <title>Monolithic Power Systems: iOS / iPadOS Engineering Intern</title>
+    <link href="https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · San Jose - California · Swift, LLMs, Git · H-1B track record: ~20 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774</id>
@@ -456,14 +616,6 @@
     <summary>Summer 2027 · Software · Quincy, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651</id>
-    <title>Zebra Technologies: 2027 Summer Internship (US) - Software Engineer</title>
-    <link href="https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651"/>
-    <updated>2026-12-14T22:19:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Lincolnshire, Illinois · H-1B track record: ~126 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:breezy:beli:2fc40eefdc15</id>
     <title>Beli: Software Engineer Intern - Summer 2027</title>
     <link href="https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027"/>
@@ -654,157 +806,5 @@
     <updated>2026-12-11T14:41:35Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Maumee, OH</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:gdit:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023</id>
-    <title>General Dynamics Information Technology: GDIT Summer Internship Program - Summer 2027 AI/ML Software Development and Engineering Internship</title>
-    <link href="https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · USA LA Bossier City · H-1B track record: ~28 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:gdit:/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859</id>
-    <title>General Dynamics Information Technology: GDIT Summer Internship Program - Summer 2027 Software Development Internship</title>
-    <link href="https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · USA VA Chantilly · H-1B track record: ~28 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:gdit:/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852</id>
-    <title>General Dynamics Information Technology: Summer 2027 Artificial Intelligence/Machine Learning Associate Internship</title>
-    <link href="https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · USA VA Chantilly · H-1B track record: ~28 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:gdit:/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3</id>
-    <title>General Dynamics Information Technology: Summer 2027 Cloud Developer Intern</title>
-    <link href="https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · USA VA Falls Church · H-1B track record: ~28 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:contoro:64b2ecb3-4136-47a1-af89-5a3b984d6645</id>
-    <title>Contoro: Robotics Engineer Intern, Mechanical</title>
-    <link href="https://jobs.ashbyhq.com/contoro/64b2ecb3-4136-47a1-af89-5a3b984d6645"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Austin, TX · Python, C++</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:celonis:8225282003</id>
-    <title>Celonis: Summernaut Program - AI &amp; Management Consulting (Value Engineering) Summer Intern 🛂</title>
-    <link href="https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · New York, US, New York · Python, SQL, Tableau · sponsorship: no-sponsorship · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:legendcareers:4762567005</id>
-    <title>Legend Biotech: Data Science, Omics Intern</title>
-    <link href="https://job-boards.greenhouse.io/legendcareers/jobs/4762567005"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:legendcareers:4762580005</id>
-    <title>Legend Biotech: Translational Data Science Intern</title>
-    <link href="https://job-boards.greenhouse.io/legendcareers/jobs/4762580005"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States · Python, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:legendcareers:4762662005</id>
-    <title>Legend Biotech: Process Data Analyst Intern</title>
-    <link href="https://job-boards.greenhouse.io/legendcareers/jobs/4762662005"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lexingtonmedical:5507864008</id>
-    <title>Lexington Medical: Manufacturing Engineering Intern</title>
-    <link href="https://job-boards.greenhouse.io/lexingtonmedical/jobs/5507864008"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Bedford, MA</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lexingtonmedical:5508320008</id>
-    <title>Lexington Medical: Mechanical Engineering Co-Op</title>
-    <link href="https://job-boards.greenhouse.io/lexingtonmedical/jobs/5508320008"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Bedford, MA</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8976875002</id>
-    <title>Samsung Research America: 2027 Summer Intern, Software Engineer, Knox Security</title>
-    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · 665 Clyde Avenue, Mountain View,  CA, USA · Java, C++, Kotlin, Linux · H-1B track record: ~98 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8473930</id>
-    <title>Smartsheet: Software Engineering Internship, Resource Management Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:AECOM2:744000166486219</id>
-    <title>AECOM: Structural Dam Safety Engineer Intern 🇺🇸</title>
-    <link href="https://jobs.smartrecruiters.com/AECOM2/744000166486219"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Germantown, MD, United States · sponsorship: citizens-only · H-1B track record: ~246 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:menasha:/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500</id>
-    <title>Menasha Corporation: Data Analyst Intern</title>
-    <link href="https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Neenah, Wisconsin · LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:menasha:/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684</id>
-    <title>Menasha Corporation: Industrial Engineering Intern</title>
-    <link href="https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684"/>
-    <updated>2026-12-10T23:59:20Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Neenah, Wisconsin</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db</id>
-    <title>Goaly: Applied AI Engineer Intern — Summer 2027</title>
-    <link href="https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db"/>
-    <updated>2026-12-10T06:44:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Palo Alto, CA, USA · LLMs · sponsorship: offers</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:icapitalnetwork:8958792002</id>
-    <title>iCapital Network: AI - Summer 2027 Intern 🛂</title>
-    <link href="https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002"/>
-    <updated>2026-12-10T06:44:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York, New York, United States · $55/hr · Python, LLMs · sponsorship: no-sponsorship · H-1B track record: ~11 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8971836002</id>
-    <title>Samsung Research America: 2027 Summer Intern, Wireless Connectivity &amp; AI Incubation Research</title>
-    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002"/>
-    <updated>2026-12-10T06:44:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 · Python, Java, C++, Rust, Kotlin · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

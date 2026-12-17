@@ -1,3 +1,24 @@
 {
-  "pending": []
+  "pending": [
+    "workday:cibc:/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1",
+    "smartrecruiters:Eurofins:744000167759530",
+    "oracle:ibqbjb.fa.ocs.oraclecloud.com:156200",
+    "workday:motorolasolutions:/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446",
+    "workday:motorolasolutions:/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839",
+    "workday:motorolasolutions:/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+    "greenhouse:planetlabs:8458821",
+    "greenhouse:prophet:4765482005",
+    "greenhouse:schonfeld:8498389",
+    "workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
+    "greenhouse:thenewyorktimes:4765079005",
+    "workday:trimble:/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163",
+    "workday:trimble:/job/US---CO-Westminster/Product-Management-Intern_R58296",
+    "workday:trimble:/job/US---CO-Westminster/Product-Management-Intern_R58295",
+    "workday:trimble:/job/US---CO-Westminster/Product-Management-Intern_R58192-1",
+    "workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158",
+    "workday:trimble:/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077",
+    "workday:trimble:/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763",
+    "workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910",
+    "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1"
+  ]
 }

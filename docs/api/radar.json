@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:14:26Z",
+ "generated_at": "2026-12-17T19:39:18Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -1516,6 +1516,20 @@
    "note": ""
   },
   {
+   "company": "HMH",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-09",
+   "days_until": -99,
+   "status": "open",
+   "url": "https://hmhw.wd12.myworkdayjobs.com/hmh_careers/job/Houston-TX/Mechanical-Engineering-Intern_JR102383",
+   "note": ""
+  },
+  {
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "last_cycle_posted": "",
    "posted_on": "2026-09-09",
@@ -2814,7 +2828,7 @@
    "expected": "2026-10-19",
    "days_until": -59,
    "status": "open",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651",
    "note": ""
   },
   {
@@ -4159,6 +4173,20 @@
    "days_until": null,
    "status": "open",
    "url": "https://ats.rippling.com/forterra/jobs/74bf4d28-aea6-4323-aee2-c5bded201e9d",
+   "note": ""
+  },
+  {
+   "company": "GreenLancer",
+   "last_cycle_posted": "",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "",
+   "days_until": null,
+   "status": "open",
+   "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
    "note": ""
   },
   {
@@ -5745,20 +5773,6 @@
   },
   {
    "company": "Emerson Electric",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-09",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-09",
-   "days_until": -99,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
-   "company": "HMH",
    "last_cycle_posted": "",
    "posted_on": "2026-09-09",
    "precision": "day",
@@ -7676,5 +7690,5 @@
    "note": ""
   }
  ],
- "count": 548
+ "count": 549
 }

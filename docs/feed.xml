@@ -5,8 +5,80 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-17T14:14:26Z</updated>
+  <updated>2026-12-17T19:39:18Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:amainc:/job/Hampton-VA/Cyber-Security-Intern_R-100892</id>
+    <title>Analytical Mechanics Associates: Cyber Security Intern</title>
+    <link href="https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/Cyber-Security-Intern_R-100892"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Hampton, VA · Python, Linux, Git, PostgreSQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc</id>
+    <title>GreenLancer: Software Engineer Intern - Summer 2027 Internship</title>
+    <link href="https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Detroit, MI</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159306</id>
+    <title>Honeywell: Full Stack Software Engineer Co-op - Masters (Atlanta, GA)</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Atlanta, GA, United States · $20/hr · Python, Java, C++ · H-1B track record: ~229 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000167742699</id>
+    <title>Intuitive Surgical: Software Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000167742699"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Kubernetes, Docker, Linux · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:monolithicpower:/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190</id>
+    <title>Monolithic Power Systems: iOS / iPadOS Engineering Intern</title>
+    <link href="https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · San Jose - California · Swift, LLMs, Git · H-1B track record: ~20 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891</id>
+    <title>Nokia: Bell Labs AI-RAN Systems Intern</title>
+    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · United States · Python, C++, MATLAB, PyTorch, LLMs · H-1B track record: ~321 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42941</id>
+    <title>Nokia: Bell Labs Applied AI/ML Research Solutions Intern</title>
+    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · United States · Python, PyTorch · H-1B track record: ~321 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:planetlabs:8458485</id>
+    <title>Planet: Intern, Geometric Software Engineer 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458485"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Francisco, CA · Python, LLMs, AWS, GCP, Linux · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:planetlabs:8496900</id>
+    <title>Planet: Intern, Radiometry Software Engineering - Calibration &amp; Validation 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8496900"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Francisco, CA · Python, Rust, Pandas, LLMs · sponsorship: citizens-only</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774</id>
     <title>Handshake: Software Engineer Intern</title>
@@ -616,14 +688,6 @@
     <summary>Summer 2027 · Software · USA VA Falls Church · H-1B track record: ~28 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648</id>
-    <title>Zebra Technologies: 2027 Summer Internship (US) - Product Management, Advanced Data Capture 🛂</title>
-    <link href="https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Holtsville, New York · sponsorship: no-sponsorship · H-1B track record: ~126 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:ashby:contoro:64b2ecb3-4136-47a1-af89-5a3b984d6645</id>
     <title>Contoro: Robotics Engineer Intern, Mechanical</title>
     <link href="https://jobs.ashbyhq.com/contoro/64b2ecb3-4136-47a1-af89-5a3b984d6645"/>
@@ -742,69 +806,5 @@
     <updated>2026-12-10T06:44:34Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 · Python, Java, C++, Rust, Kotlin · H-1B track record: ~98 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8469895</id>
-    <title>Smartsheet: Software Engineering Internship - Agent Engineering</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895"/>
-    <updated>2026-12-10T06:44:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, TypeScript, SQL, LLMs · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:waymo:8465430</id>
-    <title>Waymo: 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation</title>
-    <link href="https://careers.withwaymo.com/jobs?gh_jid=8465430"/>
-    <updated>2026-12-10T06:44:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Mountain View, California, United States · Python, C++, LLMs · H-1B track record: ~284 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:geoprobe:C17B5D6E69</id>
-    <title>Geoprobe Systems: Software Development Intern</title>
-    <link href="https://apply.workable.com/geoprobe/j/C17B5D6E69/"/>
-    <updated>2026-12-10T06:44:34Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Salina, Kansas, United States · C#, JavaScript, SQL, Vue, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446</id>
-    <title>Bose: Audio Machine Learning Research Intern | Summer 2027</title>
-    <link href="https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446"/>
-    <updated>2026-12-10T06:44:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · US, MA - Framingham · $40–$51.25/hr · Python, C++, MATLAB, PyTorch, TensorFlow · H-1B track record: ~61 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:tranetechnologies:/job/La-Crosse-Wisconsin/Mechanical-Design-Intern_JR-14126</id>
-    <title>Tranetechnologies: Mechanical Design Intern</title>
-    <link href="https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Mechanical-Design-Intern_JR-14126"/>
-    <updated>2026-12-10T06:44:34Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · La Crosse, Wisconsin</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hdjq.fa.us2.oraclecloud.com:26008995</id>
-    <title>Emerson Electric: Cloud Software Engineering Intern 🛂</title>
-    <link href="https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995"/>
-    <updated>2026-12-09T16:16:34Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Austin, TX, United States · Python, Azure, Kubernetes, Git · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000166268159</id>
-    <title>Bosch: Scalable Firmware Update Systems Intern</title>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166268159"/>
-    <updated>2026-12-09T16:16:34Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Pittsburgh, PA, United States · C++</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:pacific-defense:C5EDC22A89</id>
-    <title>Pacific Defense: Software Engineering Intern- Mukilteo, WA</title>
-    <link href="https://apply.workable.com/pacific-defense/j/C5EDC22A89/"/>
-    <updated>2026-12-09T16:16:34Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Mukilteo, Washington, United States</summary>
   </entry>
 </feed>

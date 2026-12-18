@@ -5,15 +5,71 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-18T11:05:12Z</updated>
+  <updated>2026-12-18T17:40:18Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9068</id>
-    <title>Corsair: AI &amp; Automation Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068"/>
+    <id>urn:intern-engine:greenhouse:braze:8494675</id>
+    <title>Braze: Application Security Intern</title>
+    <link href="https://job-boards.greenhouse.io/braze/jobs/8494675"/>
+    <updated>2026-12-18T17:40:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · New York City · $60/hr · Python, Java, TypeScript, JavaScript, Kotlin · H-1B track record: ~21 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397</id>
+    <title>Copart: Software Engineer Intern</title>
+    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397"/>
+    <updated>2026-12-18T17:40:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Dallas, TX - Headquarters · Java, JavaScript, SQL, Angular, Spring · H-1B track record: ~83 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488</id>
+    <title>GM financial: Intern - Data Engineer</title>
+    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488"/>
+    <updated>2026-12-18T17:40:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Fort Worth, TX, United States · Python, Java, C++, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496</id>
+    <title>GM financial: Intern - Software Development Engineer</title>
+    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496"/>
+    <updated>2026-12-18T17:40:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Irving, TX, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:gofundme:8380612</id>
+    <title>GoFundMe: Infrastructure Security Intern (2027)</title>
+    <link href="https://job-boards.greenhouse.io/gofundme/jobs/8380612"/>
+    <updated>2026-12-18T17:40:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · San Francisco, CA · Python, AWS, GCP, Azure, Linux · H-1B track record: ~11 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:umb:/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1</id>
+    <title>UMB: Data Product Management Intern</title>
+    <link href="https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1"/>
+    <updated>2026-12-18T17:40:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Kansas City MO</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Veolia:744000167701749</id>
+    <title>Veolia: Manufacturing Software Engineer Intern 🛂</title>
+    <link href="https://jobs.smartrecruiters.com/Veolia/744000167701749"/>
+    <updated>2026-12-18T17:40:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Boulder, CO, United States · Python, Java, C#, SQL, Git · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9043</id>
+    <title>Corsair: AI Innovation Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"/>
     <updated>2026-12-18T11:05:04Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9045</id>
@@ -22,6 +78,14 @@
     <updated>2026-12-18T11:05:04Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9068</id>
+    <title>Corsair: AI &amp; Automation Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068"/>
+    <updated>2026-12-18T11:05:04Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9069</id>
@@ -40,28 +104,12 @@
     <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL, PyTorch, TensorFlow, LLMs</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9043</id>
-    <title>Corsair: AI Innovation Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"/>
-    <updated>2026-12-18T11:05:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:trinzic:/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124</id>
     <title>Trinzic: Mechanical Engineer Summer Intern</title>
     <link href="https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124"/>
     <updated>2026-12-18T11:05:04Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · Greenbelt, Maryland</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9061</id>
-    <title>Corsair: Data Scientist Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061"/>
-    <updated>2026-12-18T04:49:24Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL, Pandas, AWS, Azure</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:planetlabs:8458821</id>
@@ -758,53 +806,5 @@
     <updated>2026-12-12T07:38:10Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Hardware · Houston, TX</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:rocketlab:8232634003</id>
-    <title>Rocket Lab: Flight Software Intern Summer 2027 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/rocketlab/jobs/8232634003"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Long Beach, CA · Python, C++, Rust, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8477285</id>
-    <title>Smartsheet: Software Engineering Internship - AI Experience Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:tri:84e8a9b2-9835-4e89-ab1a-f7915341237e</id>
-    <title>Toyota Research Institute: Human-Centered AI Research Intern, Human Computer Interaction</title>
-    <link href="https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Los Altos, CA · $70/hr · Git · H-1B track record: ~10 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455</id>
-    <title>Bose: Audio Machine Learning Research Intern | Summer 2027</title>
-    <link href="https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · US, MA - Framingham · $40–$51.25/hr · Python, C++, MATLAB, PyTorch, TensorFlow · H-1B track record: ~61 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:theclearinghouse:/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251</id>
-    <title>The Clearing House: Intern, Data &amp; AI</title>
-    <link href="https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · New York - Lower Manhattan · LLMs, AWS</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:theclearinghouse:/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254</id>
-    <title>The Clearing House: Intern – Infrastructure, Windows &amp; Unix Security Vulnerability Management</title>
-    <link href="https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · North Carolina - Winston-Salem Office · Python, Linux</summary>
   </entry>
 </feed>

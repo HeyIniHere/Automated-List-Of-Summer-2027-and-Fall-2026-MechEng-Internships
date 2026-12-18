@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:05:12Z",
+ "generated_at": "2026-12-18T17:40:18Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -2020,6 +2020,20 @@
    "note": ""
   },
   {
+   "company": "GM financial",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-16",
+   "days_until": -93,
+   "status": "open",
+   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
+   "note": ""
+  },
+  {
    "company": "Plastipak",
    "last_cycle_posted": "",
    "posted_on": "2026-09-16",
@@ -2143,6 +2157,20 @@
    "days_until": -91,
    "status": "open",
    "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Minnesota/Associate-Software-Engineer---Junior-Intern-Summer-2027_REQ-48334",
+   "note": ""
+  },
+  {
+   "company": "Veolia",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-18",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-18",
+   "days_until": -91,
+   "status": "open",
+   "url": "https://jobs.smartrecruiters.com/Veolia/744000167701749",
    "note": ""
   },
   {
@@ -4148,6 +4176,20 @@
    "note": ""
   },
   {
+   "company": "Braze",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-18",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-18",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8494675",
+   "note": ""
+  },
+  {
    "company": "Corsair",
    "last_cycle_posted": "",
    "posted_on": "2026-12-18",
@@ -4158,7 +4200,7 @@
    "expected": "2026-12-18",
    "days_until": 0,
    "status": "open",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
    "note": ""
   },
   {
@@ -6122,20 +6164,6 @@
    "note": ""
   },
   {
-   "company": "GM financial",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-16",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-16",
-   "days_until": -93,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
    "company": "Live Oak Bank",
    "last_cycle_posted": "",
    "posted_on": "2026-09-16",
@@ -6235,20 +6263,6 @@
   },
   {
    "company": "Centene",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-18",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-18",
-   "days_until": -91,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
-   "company": "Veolia",
    "last_cycle_posted": "",
    "posted_on": "2026-09-18",
    "precision": "day",
@@ -7704,5 +7718,5 @@
    "note": ""
   }
  ],
- "count": 550
+ "count": 551
 }

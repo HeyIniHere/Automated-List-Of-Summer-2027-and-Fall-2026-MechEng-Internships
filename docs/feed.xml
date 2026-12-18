@@ -5,8 +5,56 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-18T04:49:32Z</updated>
+  <updated>2026-12-18T11:05:12Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9068</id>
+    <title>Corsair: AI &amp; Automation Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068"/>
+    <updated>2026-12-18T11:05:04Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9045</id>
+    <title>Corsair: AI &amp; Automation Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9045"/>
+    <updated>2026-12-18T11:05:04Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9069</id>
+    <title>Corsair: Software Engineering Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069"/>
+    <updated>2026-12-18T11:05:04Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · C++, TypeScript</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9079</id>
+    <title>Corsair: Data Scientist Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079"/>
+    <updated>2026-12-18T11:05:04Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL, PyTorch, TensorFlow, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9043</id>
+    <title>Corsair: AI Innovation Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"/>
+    <updated>2026-12-18T11:05:04Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:trinzic:/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124</id>
+    <title>Trinzic: Mechanical Engineer Summer Intern</title>
+    <link href="https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124"/>
+    <updated>2026-12-18T11:05:04Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Greenbelt, Maryland</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9061</id>
     <title>Corsair: Data Scientist Intern</title>
@@ -758,53 +806,5 @@
     <updated>2026-12-12T07:38:10Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Security · North Carolina - Winston-Salem Office · Python, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28</id>
-    <title>Winklevoss Capital: Software Engineering Intern</title>
-    <link href="https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York City · $50 per hour</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8448489</id>
-    <title>Planet: Intern, Software Engineer - Enterprise AI 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8448489"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, SQL, LLMs, AWS, GCP · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27</id>
-    <title>Emerson Collective: Summer Intern, Technology: Cyber Operations</title>
-    <link href="https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Washington, D.C. · $25/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e</id>
-    <title>Emerson Collective: Summer Intern, XQ Institute: Education Programming</title>
-    <link href="https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Oakland, CA · $25/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9</id>
-    <title>Emerson Collective: Summer Intern, Technology: CRM AI Enablement</title>
-    <link href="https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY · $25/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009204</id>
-    <title>Stantec: Structural Engineering Intern - Mining (Summer 2027)</title>
-    <link href="https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009204"/>
-    <updated>2026-12-11T14:41:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Chandler, AZ, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

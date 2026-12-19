@@ -8,7 +8,7 @@
 
 ### 1667 open roles (622 listed below) · 100 new this week
 
-5,272 employers tracked · updated Dec 19, 2026 at 18:16 UTC
+5,272 employers tracked · updated Dec 19, 2026 at 21:59 UTC
 
 _1194 have a cycle the employer stated · 473 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -88,9 +88,9 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Planet | Intern, Edge AI 🇺🇸 🆕 | Data & ML/AI | San Francisco, CA | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) |
 | Schonfeld ✓ | 2027 Software Engineering Intern 🆕 | Software | Greenwich, Connecticut, United States | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) |
 | Vertex Pharmaceuticals ✓ | Summer 2027 Intern, Statistical Programming (Remote) 🛂 🏠 🆕 | Software | Boston, MA | Dec 17, 2026 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1) |
-| Planet | Intern, Geometric Software Engineer 🇺🇸 🆕 | Software | San Francisco, CA | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) |
-| Planet | Intern, Radiometry Software Engineering - Calibration & Validation 🇺🇸 🆕 | Software | San Francisco, CA | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
-| Nokia ✓ | Bell Labs AI-RAN Systems Intern 🆕 | Data & ML/AI | United States | Dec 17, 2026 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) |
+| Planet | Intern, Geometric Software Engineer 🇺🇸 | Software | San Francisco, CA | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) |
+| Planet | Intern, Radiometry Software Engineering - Calibration & Validation 🇺🇸 | Software | San Francisco, CA | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
+| Nokia ✓ | Bell Labs AI-RAN Systems Intern | Data & ML/AI | United States | Dec 17, 2026 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) |
 | Handshake | Software Engineer Intern | Software | San Francisco, CA | Dec 17, 2026 | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) |
 | Amazon ✓ | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | Data & ML/AI | Boston, Massachusetts, USA | Dec 16, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
 | Anduril | 2027 Software Engineer Intern - Connected Warfare | Software | Washington +2 more | Dec 16, 2026 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
@@ -427,10 +427,10 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Eurofins | Facilities Intern (Mechanical Systems & Preventive Maintenance) 🆕 | Hardware | Lancaster, PA, United States | Dec 17, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167759530) |
 | SPS Commerce | Software Engineer Intern 🆕 | Software | US MN Minneapolis Office | Dec 17, 2026 | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) |
 | Trimble ✓ | Product Management Intern 🛂 🆕 | Software | US - CO, Westminster | Dec 17, 2026 | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1) |
-| Honeywell ✓ | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) 🆕 | Software | Atlanta, GA, United States | Dec 17, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306) |
-| Intuitive Surgical ✓ | Software Engineering Intern 🆕 | Software | Sunnyvale, CA, United States | Dec 17, 2026 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) |
-| Analytical Mechanics Associates | Cyber Security Intern 🆕 | Security | Hampton, VA | Dec 17, 2026 | [Apply](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/Cyber-Security-Intern_R-100892) |
-| Monolithic Power Systems ✓ | iOS / iPadOS Engineering Intern 🆕 | Software | San Jose - California | Dec 17, 2026 | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) |
+| Honeywell ✓ | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | Software | Atlanta, GA, United States | Dec 17, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306) |
+| Intuitive Surgical ✓ | Software Engineering Intern | Software | Sunnyvale, CA, United States | Dec 17, 2026 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) |
+| Analytical Mechanics Associates | Cyber Security Intern | Security | Hampton, VA | Dec 17, 2026 | [Apply](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/Cyber-Security-Intern_R-100892) |
+| Monolithic Power Systems ✓ | iOS / iPadOS Engineering Intern | Software | San Jose - California | Dec 17, 2026 | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) |
 | Intuitivemachines | Intern, V&V Infrastructure 🇺🇸 🆕 | Software | San Jose, CA | Dec 16, 2026 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639) |
 | TerraPower | AI Developer Intern | Data & ML/AI | Bellevue, WA | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | Toyota Research Institute ✓ | Robotics Intern, Interactive Robot Policy Learning | Hardware | Cambridge, MA | Dec 16, 2026 | [Apply](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab) |
@@ -818,7 +818,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,386 of 5,465 registered boards returned successfully across 12 ATS platforms (94% of boards attempted, 62% of the full registry) · completed in 128.2s · 36 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,402 of 5,465 registered boards returned successfully across 12 ATS platforms (95% of boards attempted, 62% of the full registry) · completed in 137.2s · 34 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

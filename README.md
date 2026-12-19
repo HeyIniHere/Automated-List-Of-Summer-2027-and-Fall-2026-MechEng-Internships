@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fheyinihere.github.io%2FAutomated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%20hour-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml)
 
-### 1673 open roles (621 listed below) · 111 new this week
+### 1668 open roles (621 listed below) · 99 new this week
 
-5,261 employers tracked · updated Dec 19, 2026 at 01:07 UTC
+5,261 employers tracked · updated Dec 19, 2026 at 07:40 UTC
 
-_1201 have a cycle the employer stated · 472 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_1196 have a cycle the employer stated · 472 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/)** · **[📡 RSS](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml)** · **[⚙️ JSON API](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/api/jobs.json)** · **[✉️ Email alerts](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/#subscribe)**
 
@@ -91,7 +91,7 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Planet | Intern, Geometric Software Engineer 🇺🇸 🆕 | Software | San Francisco, CA | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) |
 | Planet | Intern, Radiometry Software Engineering - Calibration & Validation 🇺🇸 🆕 | Software | San Francisco, CA | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
 | Nokia ✓ | Bell Labs AI-RAN Systems Intern 🆕 | Data & ML/AI | United States | Dec 17, 2026 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) |
-| Handshake | Software Engineer Intern 🆕 | Software | San Francisco, CA | Dec 17, 2026 | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) |
+| Handshake | Software Engineer Intern | Software | San Francisco, CA | Dec 17, 2026 | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) |
 | Amazon ✓ | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | Data & ML/AI | Boston, Massachusetts, USA | Dec 16, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
 | Anduril | 2027 Software Engineer Intern - Connected Warfare | Software | Washington +2 more | Dec 16, 2026 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
 | Figure | Developer Productivity Intern [Summer 2027] | Software | San Jose, CA | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006) |
@@ -128,7 +128,6 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Goaly | Applied AI Engineer Intern — Summer 2027 | Data & ML/AI | Palo Alto, CA, USA | Dec 09, 2026 | [Apply](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db) |
 | iCapital Network ✓ | AI - Summer 2027 Intern 🛂 | Data & ML/AI | New York, New York, United States | Dec 09, 2026 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002) |
 | Samsung Research America ✓ | 2027 Summer Intern, Wireless Connectivity & AI Incubation Research | Data & ML/AI | 6105 Tennyson Pkwy +2 more | Dec 09, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) |
-| Waymo ✓ | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Software | Mountain View, California, United States | Dec 09, 2026 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8465430) |
 | Bose ✓ | Audio Machine Learning Research Intern / Summer 2027 | Data & ML/AI | US, MA - Framingham | Dec 09, 2026 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) |
 | MongoDB ✓ | 2027 - AI and People Transformation Intern, NYC | Data & ML/AI | New York City | Dec 08, 2026 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8462940) |
 | Scout AI | Embedded Software Engineer Intern (Summer 2027) 🇺🇸 | Software | Sunnyvale, CA | Dec 08, 2026 | [Apply](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292) |
@@ -160,7 +159,6 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | The Andersons | Infrastructure Intern - Information Services (Summer 2027) | Software | Maumee, OH | Dec 03, 2026 | [Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475) |
 | University Corporation for Atmospheric Research | 2027 EOL Summer Undergraduate Program for Engineering Research (SUPER) Internship - Benchmark  Application Programming Interface (API) for weather radar products 🛂 | Software | Boulder, CO | Dec 03, 2026 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) |
 | Starfish Space | Mechanical Engineering Intern | Hardware | Tukwila, Washington | Dec 03, 2026 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d) |
-| Sonatype | Software Engineer Intern - 2027 Summer 🛂 | Software | Atlanta, GA - Hybrid | Dec 03, 2026 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) |
 | Emerson Collective | Summer Intern, XQ Institute: Education Programming | Software | Oakland, CA | Dec 02, 2026 | [Apply](https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e) |
 | GoFundMe ✓ | Software Engineer Intern, Summer 2027 | Software | San Francisco, CA | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
 | GoFundMe ✓ | Machine Learning Engineer Intern, Summer 2027 | Data & ML/AI | San Francisco, CA | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) |
@@ -350,6 +348,8 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Castelion | Mechanical Engineering Intern (Summer 2027) 🇺🇸 | Hardware | Allen, TX | Oct 27, 2026 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4468205009) |
 | AECOM ✓ | Structural Engineering Intern - Bridge & Transportation Structures - Hiring Event with AECOM - Arlington, VA | Hardware | Arlington, VA, United States | Oct 27, 2026 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000158171520) |
 | Olsson | Mechanical Engineering Internship - Data Center Facilities | Data & ML/AI | North Kansas City, MO | Oct 27, 2026 | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5465496008) |
+| Assurant | Summer 2027: AI and Data Science Internship | Data & ML/AI | Georgia Virtual | Oct 27, 2026 | [Apply](https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/Georgia-Virtual/Summer-2027--AI-and-Data-Science-Internship_R-116105) |
+| Nissan ✓ | Industrial Engineering Intern - Summer 2027 - Canton, MS | Hardware | Canton +1 more | Oct 27, 2026 | [Apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Canton-Mississippi---United-States-of-America/Industrial-Engineering-Intern---Summer-2027---Canton--MS_R00214256) |
 | Skydio ✓ | Manufacturing Intern - Summer 2027 | Hardware | Hayward, California, United States | Oct 26, 2026 | [Apply](https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c) |
 | DoorDash ✓ | Mechanical Engineering, Intern - Labs (Summer 2027) | Hardware | Oakland, CA | Oct 22, 2026 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
 | Salesforce ✓ | Summer 2027 Intern - AI Research | Data & ML/AI | California - Palo Alto | Oct 20, 2026 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111) |
@@ -759,6 +759,11 @@ _Why each one left is in the last column, because the two reasons carry differen
 
 | Company | Role | Cycle | Closed | Why |
 |---|---|---|---|---|
+| Smartsheet | Product Management Internship - AI Experiences Team | Summer 2027 | 2026-12-19 | gone from feed |
+| Smartsheet | Software Engineering Internship - vsActual | Summer 2027 | 2026-12-19 | gone from feed |
+| Smartsheet | Software Engineering Internship - Subscriptions Team | Summer 2027 | 2026-12-19 | gone from feed |
+| Waymo | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Summer 2027 | 2026-12-19 | gone from feed |
+| Sonatype | Software Engineer Intern - 2027 Summer | Summer 2027 | 2026-12-19 | gone from feed |
 | Coinbase | Software Engineer Intern | Summer 2027 | 2026-12-19 | gone from feed |
 | DLR Group | Structural Engineering Intern / Summer 2027 | Summer 2027 | 2026-12-19 | gone from feed |
 | The Nuclear Company | Summer 2027 Data Science Intern | Summer 2027 | 2026-12-19 | gone from feed |
@@ -794,11 +799,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 | WSP | Structural Engineering Intern- Summer 2027 | Summer 2027 | 2026-12-17 | gone from feed |
 | Amplify | Summer 2027: Software Engineering Intern | Summer 2027 | 2026-12-16 | gone from feed |
 | Amplify | Summer 2027: AI Scientist Intern | Summer 2027 | 2026-12-16 | gone from feed |
-| Amplify | Summer 2027: Product Management Intern | Summer 2027 | 2026-12-16 | gone from feed |
-| Shield AI | 2027 Summer Intern - Software Engineering - 5815 | Summer 2027 | 2026-12-16 | gone from feed |
-| Arc | Software Engineering Intern | Summer 2027 | 2026-12-16 | gone from feed |
-| Rocket Lab | Mechanical Engineering Intern Summer 2027 | Summer 2027 | 2026-12-16 | gone from feed |
-| Nokia | Mobile Network System Intern | Summer 2027 | 2026-12-16 | gone from feed |
 
 </details>
 
@@ -817,7 +817,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,447 of 5,454 registered boards returned successfully across 12 ATS platforms (95% of boards attempted, 63% of the full registry) · completed in 129.6s · 35 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,340 of 5,454 registered boards returned successfully across 12 ATS platforms (93% of boards attempted, 61% of the full registry) · completed in 135.4s · 35 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T01:07:49Z",
+ "generated_at": "2026-12-19T07:40:50Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1673,
+ "count": 1668,
  "jobs": [
   {
    "id": "workday:allegion:/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-2",
@@ -2829,31 +2829,6 @@
    "remote": false
   },
   {
-   "id": "greenhouse:waymo:8465430",
-   "company": "Waymo",
-   "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Mountain View, California, United States",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
-   "posted_at": "2026-12-09T14:38:30-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-10T06:44:34Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "C++",
-    "LLMs"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 284,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "workday:boseallaboutme:/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
    "company": "Bose",
    "title": "Audio Machine Learning Research Intern | Summer 2027",
@@ -3822,83 +3797,6 @@
    "remote": false
   },
   {
-   "id": "greenhouse:smartsheetjobads:8457673",
-   "company": "Smartsheet",
-   "title": "Product Management Internship - AI Experiences Team",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Data & ML/AI",
-   "location": "Bellevue, WA, USA",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
-   "posted_at": "2026-12-07T14:26:29-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-09T02:26:07Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "SQL"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 70,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:smartsheetjobads:8460760",
-   "company": "Smartsheet",
-   "title": "Software Engineering Internship - vsActual",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Bellevue, WA, USA",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
-   "posted_at": "2026-12-07T19:03:14-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-09T02:26:07Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "Java",
-    "C#",
-    "TypeScript",
-    "JavaScript",
-    "LLMs"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 70,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:smartsheetur:8457811",
-   "company": "Smartsheet",
-   "title": "Software Engineering Internship - Subscriptions Team",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Bellevue, WA USA",
-   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
-   "posted_at": "2026-12-07T14:27:51-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-09T02:26:07Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "Java",
-    "AWS",
-    "Terraform"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 70,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "greenhouse:heartflowinc:6279609004",
    "company": "HeartFlow",
    "title": "Information Security Analyst Intern (Summer 2027)",
@@ -4627,33 +4525,6 @@
    "salary": "$1.2K – $1.4K per week • Multiple Ranges",
    "skills": [],
    "source": "ashby",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb",
-   "company": "Sonatype",
-   "title": "Software Engineer Intern - 2027 Summer",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Atlanta, GA - Hybrid",
-   "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
-   "posted_at": "2026-12-03T16:16:56Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-04T23:44:55Z",
-   "sponsorship": "no-sponsorship",
-   "salary": null,
-   "skills": [
-    "Python",
-    "Java",
-    "JavaScript",
-    "SQL",
-    "Linux"
-   ],
-   "source": "lever",
    "h1b_approvals": null,
    "program": "Internship",
    "remote": false

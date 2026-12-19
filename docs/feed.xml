@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-19T14:01:32Z</updated>
+  <updated>2026-12-19T18:16:19Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:ashby:clera:75aac028-a5c2-4947-bf89-65da8818b96f</id>
+    <title>Clera: Product Engineer Intern, Mobile</title>
+    <link href="https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f"/>
+    <updated>2026-12-19T18:16:14Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · United States · TypeScript, Swift, Kotlin</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:allegion:/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-2</id>
     <title>Allegion: Summer Intern – Mechanical Engineer – Indianapolis, IN</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-12T23:57:32Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Palo Alto, CA · Python, Java, C++, JavaScript, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f</id>
-    <title>Rescale: Intern - Software Engineer, Agent Platform</title>
-    <link href="https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Remote (United States) · $48.35 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

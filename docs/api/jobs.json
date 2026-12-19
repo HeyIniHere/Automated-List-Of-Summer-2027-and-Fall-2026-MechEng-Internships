@@ -1,9 +1,34 @@
 {
- "generated_at": "2026-12-19T14:01:32Z",
+ "generated_at": "2026-12-19T18:16:19Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1668,
+ "count": 1667,
  "jobs": [
+  {
+   "id": "ashby:clera:75aac028-a5c2-4947-bf89-65da8818b96f",
+   "company": "Clera",
+   "title": "Product Engineer Intern, Mobile",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Software",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f",
+   "posted_at": "2026-12-19T17:13:38.283+00:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-19T18:16:14Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "TypeScript",
+    "Swift",
+    "Kotlin"
+   ],
+   "source": "ashby",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
   {
    "id": "workday:allegion:/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-2",
    "company": "Allegion",
@@ -5987,27 +6012,6 @@
    "remote": false
   },
   {
-   "id": "smartrecruiters:NBCUniversal3:744000163602429",
-   "company": "NBCUniversal",
-   "title": "Universal Studios Hollywood, Finance & Strategy, Business Analytics & Industrial Engineering Internship – Summer 2027",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Data & ML/AI",
-   "location": "Universal City, CALIFORNIA, United States",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163602429",
-   "posted_at": "2026-11-25T03:09:48.183Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-25T12:27:30Z",
-   "sponsorship": "unknown",
-   "salary": "$22–$25/hr",
-   "skills": [],
-   "source": "smartrecruiters",
-   "h1b_approvals": 105,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "workable:connectprep:9F465A2E1A",
    "company": "ConnectPrep",
    "title": "Data Analyst Internship",
@@ -6032,29 +6036,6 @@
    "h1b_approvals": null,
    "program": "Internship",
    "remote": true
-  },
-  {
-   "id": "smartrecruiters:NBCUniversal3:744000163583264",
-   "company": "NBCUniversal",
-   "title": "Universal Studios Hollywood, Technical Services, Mechanical Engineering Internship – Summer 2027",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Hardware",
-   "location": "Universal City, CALIFORNIA, United States",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163583264",
-   "posted_at": "2026-11-25T01:34:18.252Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-25T02:16:45Z",
-   "sponsorship": "unknown",
-   "salary": "$22–$25/hr",
-   "skills": [
-    "AWS"
-   ],
-   "source": "smartrecruiters",
-   "h1b_approvals": 105,
-   "program": "Internship",
-   "remote": false
   },
   {
    "id": "lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27",

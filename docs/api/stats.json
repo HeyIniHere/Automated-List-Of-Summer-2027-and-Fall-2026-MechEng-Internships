@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T06:00:47Z",
- "duration_seconds": 107.7,
+ "generated_at": "2026-12-20T12:02:02Z",
+ "duration_seconds": 240.7,
  "companies_total": 5465,
  "companies_by_source": {
   "greenhouse": 1270,
@@ -16,25 +16,25 @@
   "breezy": 23,
   "eightfold": 1
  },
- "quarantined": 1911,
- "fetched_ok": 3369,
- "fetch_errors": 185,
+ "quarantined": 1749,
+ "fetched_ok": 3458,
+ "fetch_errors": 258,
  "errors_by_source": {
-  "lever": 2,
-  "workday": 74,
-  "ashby": 2,
-  "greenhouse": 105,
-  "rippling": 1,
-  "workable": 1
+  "ashby": 14,
+  "workday": 141,
+  "greenhouse": 60,
+  "workable": 34,
+  "rippling": 5,
+  "lever": 4
  },
- "fetch_success_rate": 0.948,
- "fetch_success_rate_registry": 0.616,
- "snapshots_complete": 3335,
+ "fetch_success_rate": 0.931,
+ "fetch_success_rate_registry": 0.633,
+ "snapshots_complete": 3424,
  "snapshots_partial": 34,
- "roles_matched": 588,
- "dropped_no_year_in_title": 478,
- "dropped_offcycle_by_text": 95,
- "roles_cycle_inferred": 468,
+ "roles_matched": 613,
+ "dropped_no_year_in_title": 484,
+ "dropped_offcycle_by_text": 99,
+ "roles_cycle_inferred": 467,
  "roles_by_source": {
   "amazon": 25,
   "ashby": 94,
@@ -46,18 +46,18 @@
   "rippling": 9,
   "smartrecruiters": 140,
   "workable": 20,
-  "workday": 973
+  "workday": 972
  },
  "roles_by_cycle": {
   "Summer 2027": 1161,
-  "Not stated": 468,
+  "Not stated": 467,
   "Fall 2026": 34
  },
  "roles_by_region": {
-  "US": 1662
+  "US": 1661
  },
  "sponsorship_counts": {
-  "unknown": 1049,
+  "unknown": 1048,
   "citizens-only": 462,
   "offers": 12,
   "no-sponsorship": 139
@@ -67,7 +67,7 @@
  "enrichment_detail_fetches": 0,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 1662,
+ "open_total": 1661,
  "detection_latency": {
   "median_minutes": 197.8,
   "p95_minutes": 1577.1,
@@ -76,7 +76,7 @@
   "basis": "roles published in the window with an exact source timestamp"
  },
  "posting_lifetime": {
-  "median_days": 22.0,
-  "sample_size": 2560
+  "median_days": 22,
+  "sample_size": 2561
  }
 }

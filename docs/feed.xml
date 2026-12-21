@@ -5,8 +5,24 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-20T21:22:16Z</updated>
+  <updated>2026-12-21T01:15:47Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017553036</id>
+    <title>AbbVie: 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate)</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017553036"/>
+    <updated>2026-12-21T01:15:40Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States · Python, Java, TypeScript, JavaScript, SQL · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:terex:/job/US-AL-Fort-Payne-Heil/Manufacturing-Engineering-Intern--Heil-Environmental_REQ-15765</id>
+    <title>Terex: Manufacturing Engineering Intern, Heil Environmental</title>
+    <link href="https://terex.wd1.myworkdayjobs.com/terexcareers/job/US-AL-Fort-Payne-Heil/Manufacturing-Engineering-Intern--Heil-Environmental_REQ-15765"/>
+    <updated>2026-12-21T01:15:40Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · US-AL Fort Payne Heil</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:ashby:clera:75aac028-a5c2-4947-bf89-65da8818b96f</id>
     <title>Clera: Product Engineer Intern, Mobile</title>
@@ -358,6 +374,14 @@
     <updated>2026-12-17T19:39:13Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · San Francisco, CA · Python, Rust, Pandas, LLMs · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891</id>
+    <title>Nokia: Bell Labs AI-RAN Systems Intern</title>
+    <link href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · United States · Python, C++, MATLAB, PyTorch, LLMs · H-1B track record: ~321 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159306</id>
@@ -782,29 +806,5 @@
     <updated>2026-12-14T04:22:15Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · New York, NY</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:intuitivemachines:/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631</id>
-    <title>Intuitivemachines: Intern, Flight Software Integrated Computer Unit (ICU) 🇺🇸</title>
-    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631"/>
-    <updated>2026-12-12T23:57:32Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Palo Alto, CA · Python, Java, C++, JavaScript, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f</id>
-    <title>Rescale: Intern - Software Engineer, Agent Platform</title>
-    <link href="https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Remote (United States) · $48.35 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:atoms:8980570002</id>
-    <title>Atoms: Manufacturing Intern</title>
-    <link href="https://job-boards.greenhouse.io/atoms/jobs/8980570002"/>
-    <updated>2026-12-12T07:38:10Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · San Francisco, CA · $50/hr · Python</summary>
   </entry>
 </feed>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:41:09Z",
+ "generated_at": "2026-12-21T18:52:05Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -1222,20 +1222,6 @@
    "note": ""
   },
   {
-   "company": "The Exploration Company",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-03",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-03",
-   "days_until": -109,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/86270058-8eec-4692-b49d-97ce59fd54ac",
-   "note": ""
-  },
-  {
    "company": "Waymo",
    "last_cycle_posted": "",
    "posted_on": "2026-09-03",
@@ -1862,7 +1848,7 @@
    "expected": "2026-09-14",
    "days_until": -98,
    "status": "open",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
    "note": "opens fall"
   },
   {
@@ -5563,6 +5549,20 @@
   },
   {
    "company": "Skyward",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-03",
+   "days_until": -109,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "The Exploration Company",
    "last_cycle_posted": "",
    "posted_on": "2026-09-03",
    "precision": "day",

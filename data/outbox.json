@@ -1,13 +1,3 @@
 {
-  "pending": [
-    "greenhouse:bgeinc:5515421008",
-    "greenhouse:bgeinccampus:5515422008",
-    "greenhouse:bgeinc:5517373008",
-    "greenhouse:bgeinccampus:5517372008",
-    "ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
-    "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335",
-    "oracle:iadugs.fa.ocs.oraclecloud.com:2322",
-    "oracle:iadugs.fa.ocs.oraclecloud.com:2319",
-    "oracle:ewvl.fa.us8.oraclecloud.com:2269"
-  ]
+  "pending": []
 }

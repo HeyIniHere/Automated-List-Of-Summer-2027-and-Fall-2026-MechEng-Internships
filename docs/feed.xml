@@ -5,8 +5,48 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-22T08:41:42Z</updated>
+  <updated>2026-12-22T16:38:34Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:greenhouse:echo:4552580009</id>
+    <title>Echo Neurotechnologies: ML Intern</title>
+    <link href="https://job-boards.greenhouse.io/echo/jobs/4552580009"/>
+    <updated>2026-12-22T16:38:26Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Francisco, CA · Python, PyTorch</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000168572679</id>
+    <title>Intuitive Surgical: Computer Vision Software Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000168572679"/>
+    <updated>2026-12-22T16:38:26Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, C++, PyTorch, TensorFlow, Computer Vision · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:newwesterncorporate:541870bd-a966-4a49-84cb-b9302f2358b0</id>
+    <title>New Western Acquisitions: Software Development Intern</title>
+    <link href="https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0"/>
+    <updated>2026-12-22T16:38:26Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Irving, TX · 25 USD/hr · Rust, TypeScript, JavaScript, SQL, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000168532854</id>
+    <title>Bosch: Software Engineering Intern – Agentic AI Platform</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000168532854"/>
+    <updated>2026-12-22T16:38:26Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, LLMs, Kubernetes, Docker, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009441</id>
+    <title>Stantec: Transportation Planning Intern/Co-op - Infrastructure (Summer 2027)</title>
+    <link href="https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441"/>
+    <updated>2026-12-22T16:38:26Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Boston, MA, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:bgeinc:5517440008</id>
     <title>BGE: KATY - Structural Engineering - Transportation, Internship</title>
@@ -766,45 +806,5 @@
     <updated>2026-12-14T22:19:59Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · San Mateo, California, United States · $47/hr · Python, C++, SQL · H-1B track record: ~26 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:xcimer:5b1bad22-07c6-423e-9fe5-33926f05fe44</id>
-    <title>Xcimer Energy: Summer 2027 Internship - Manufacturing 🇺🇸</title>
-    <link href="https://jobs.lever.co/xcimer/5b1bad22-07c6-423e-9fe5-33926f05fe44"/>
-    <updated>2026-12-14T22:19:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Denver, CO · 25–35 USD/hr · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:elvp.fa.us2.oraclecloud.com:2857</id>
-    <title>City of Greeley: Intern (II-III) - AI Development and Testing</title>
-    <link href="https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857"/>
-    <updated>2026-12-14T22:19:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Greeley, CO, United States · Python, JavaScript</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:3m:/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Industrial-Engineer-Intern_R01174377</id>
-    <title>3M: Internship - 2027 Undergraduate Industrial Engineer Intern</title>
-    <link href="https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Industrial-Engineer-Intern_R01174377"/>
-    <updated>2026-12-14T22:19:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · US, Minnesota, Maplewood · H-1B track record: ~58 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:3m:/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449</id>
-    <title>3M: Internship - 2027 Undergraduate Manufacturing Technology Intern</title>
-    <link href="https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449"/>
-    <updated>2026-12-14T22:19:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · US, Minnesota, Maplewood · H-1B track record: ~58 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:3m:/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026</id>
-    <title>3M: Reliability Engineer Intern (Mechanical Engineering Intern)</title>
-    <link href="https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026"/>
-    <updated>2026-12-14T22:19:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · US, Minnesota, Maplewood · H-1B track record: ~58 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

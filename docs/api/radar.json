@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:38:34Z",
+ "generated_at": "2026-12-22T21:53:05Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -2310,7 +2310,7 @@
    "expected": "2026-09-29",
    "days_until": -84,
    "status": "open",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11231",
    "note": ""
   },
   {
@@ -3095,6 +3095,20 @@
    "days_until": -56,
    "status": "open",
    "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Claims-Lab-Developer-Intern---Summer-2027_R9803",
+   "note": ""
+  },
+  {
+   "company": "Radiance Technologies",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-27",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-27",
+   "days_until": -56,
+   "status": "open",
+   "url": "https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631",
    "note": ""
   },
   {
@@ -7187,20 +7201,6 @@
   },
   {
    "company": "Loft Orbital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-27",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-27",
-   "days_until": -56,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
-   "company": "Radiance Technologies",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
    "precision": "day",

@@ -5,20 +5,52 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-21T18:52:05Z</updated>
+  <updated>2026-12-22T01:18:03Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:greenhouse:bgeinc:5515421008</id>
-    <title>BGE: FRISCO - Structural Engineering, Internship</title>
-    <link href="https://job-boards.greenhouse.io/bgeinc/jobs/5515421008"/>
-    <updated>2026-12-21T18:51:58Z</updated>
+    <id>urn:intern-engine:greenhouse:bgeinc:5517440008</id>
+    <title>BGE: KATY - Structural Engineering - Transportation, Internship</title>
+    <link href="https://job-boards.greenhouse.io/bgeinc/jobs/5517440008"/>
+    <updated>2026-12-22T01:17:58Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Hardware · 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034</summary>
+    <summary>Not stated · Hardware · 23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:bgeinccampus:5515422008</id>
-    <title>BGE: FRISCO - Structural Engineering, Internship</title>
-    <link href="https://job-boards.greenhouse.io/bgeinccampus/jobs/5515422008"/>
+    <id>urn:intern-engine:greenhouse:bgeinccampus:5517439008</id>
+    <title>BGE: KATY - Structural Engineering - Transportation, Internship</title>
+    <link href="https://job-boards.greenhouse.io/bgeinccampus/jobs/5517439008"/>
+    <updated>2026-12-22T01:17:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · 23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000168328399</id>
+    <title>Bosch: AI/ML: Foundation Models - Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000168328399"/>
+    <updated>2026-12-22T01:17:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, PyTorch, Computer Vision</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101688</id>
+    <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688"/>
+    <updated>2026-12-22T01:17:58Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · New York, NY, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb</id>
+    <title>Centerfield: Software Engineer Intern (6-Month)</title>
+    <link href="https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb"/>
+    <updated>2026-12-21T18:51:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Los Angeles, California · $30 per hour · C#, JavaScript, SQL, React, Node.js · H-1B track record: ~12 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:bgeinc:5515421008</id>
+    <title>BGE: FRISCO - Structural Engineering - Transportation, Internship</title>
+    <link href="https://job-boards.greenhouse.io/bgeinc/jobs/5515421008"/>
     <updated>2026-12-21T18:51:58Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034</summary>
@@ -32,6 +64,14 @@
     <summary>Not stated · Hardware · 10777 Westheimer Road, Suite 400, Houston, Texas 77042</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:greenhouse:bgeinccampus:5515422008</id>
+    <title>BGE: FRISCO - Structural Engineering - Transportation, Internship</title>
+    <link href="https://job-boards.greenhouse.io/bgeinccampus/jobs/5515422008"/>
+    <updated>2026-12-21T18:51:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:greenhouse:bgeinccampus:5517372008</id>
     <title>BGE: HOUSTON - Structural Engineering - Transportation, Internship</title>
     <link href="https://job-boards.greenhouse.io/bgeinccampus/jobs/5517372008"/>
@@ -40,28 +80,12 @@
     <summary>Not stated · Hardware · 10777 Westheimer Road, Suite 400, Houston, Texas 77042</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb</id>
-    <title>Centerfield: Software Engineer Intern (6-Month)</title>
-    <link href="https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb"/>
+    <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2269</id>
+    <title>Savannah River National Laboratory: Global Security ASPIRE Mobile Nuclear Facility Undergraduate Intern</title>
+    <link href="https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2269"/>
     <updated>2026-12-21T18:51:58Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Los Angeles, California · $30 per hour · C#, JavaScript, SQL, React, Node.js · H-1B track record: ~12 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335</id>
-    <title>Copart: Software Engineering Intern</title>
-    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335"/>
-    <updated>2026-12-21T18:51:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Dallas, TX - Headquarters · Python, Java, TypeScript, JavaScript, SQL · H-1B track record: ~83 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2322</id>
-    <title>Legrand: Mechanical Engineer Intern</title>
-    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322"/>
-    <updated>2026-12-21T18:51:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Concord, NC, United States · $20–$25/hr</summary>
+    <summary>Not stated · Security · Aiken, SC, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2319</id>
@@ -72,12 +96,20 @@
     <summary>Not stated · Hardware · Concord, NC, United States · $20–$26/hr</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2269</id>
-    <title>Savannah River National Laboratory: Global Security ASPIRE Mobile Nuclear Facility Undergraduate Intern</title>
-    <link href="https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2269"/>
+    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2322</id>
+    <title>Legrand: Mechanical Engineer Intern</title>
+    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322"/>
     <updated>2026-12-21T18:51:58Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Security · Aiken, SC, United States</summary>
+    <summary>Not stated · Hardware · Concord, NC, United States · $20–$25/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335</id>
+    <title>Copart: Software Engineering Intern</title>
+    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335"/>
+    <updated>2026-12-21T18:51:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Dallas, TX - Headquarters · Python, Java, TypeScript, JavaScript, SQL · H-1B track record: ~83 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017553036</id>
@@ -280,6 +312,14 @@
     <summary>Not stated · Hardware · Greenbelt, Maryland · sponsorship: citizens-only</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9061</id>
+    <title>Corsair: Data Scientist Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061"/>
+    <updated>2026-12-18T04:49:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL, Pandas, AWS, Azure</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:greenhouse:planetlabs:8458821</id>
     <title>Planet: Intern, Edge AI 🇺🇸</title>
     <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458821"/>
@@ -310,14 +350,6 @@
     <updated>2026-12-17T23:37:19Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Security · New York, NY · LLMs · H-1B track record: ~52 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:156200</id>
-    <title>Honeywell: Cybersecurity Data Engineering &amp; AI/Analytics Intern 🇺🇸</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Charlotte, NC, United States · Python, SQL, LLMs, Azure, Git · sponsorship: citizens-only · H-1B track record: ~229 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Eurofins:744000167759530</id>
@@ -358,14 +390,6 @@
     <updated>2026-12-17T23:37:19Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Utah Remote Work · Java, C#, AWS, Azure · H-1B track record: ~191 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621</id>
-    <title>SPS Commerce: Software Engineer Intern</title>
-    <link href="https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · US MN Minneapolis Office · Python, Java, JavaScript, React, AWS</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:trimble:/job/US---CO-Westminster/Product-Management-Intern_R58192-1</id>
@@ -542,14 +566,6 @@
     <updated>2026-12-17T00:51:10Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, PyTorch, TensorFlow, LLMs, Computer Vision · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8497149</id>
-    <title>Smartsheet: Software Engineering Internship - Create, Onboarding &amp; Learning Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"/>
-    <updated>2026-12-17T00:51:10Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, TypeScript, JavaScript, Kotlin · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:terrapowerllc:4557005009</id>
@@ -736,14 +752,6 @@
     <summary>Not stated · Data &amp; ML/AI · Austin, TX · Python, SQL, LLMs, AWS, GCP · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0</id>
-    <title>Quest Analytics: Data Engineer Intern - Summer 2027 🛂</title>
-    <link href="https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0"/>
-    <updated>2026-12-15T16:40:17Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Overland Park, KS · Python, SQL · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2164</id>
     <title>Savannah River National Laboratory: ASPIRE Software Developer Undergraduate Intern 🇺🇸</title>
     <link href="https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164"/>
@@ -795,14 +803,6 @@
     <id>urn:intern-engine:workday:3m:/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Industrial-Engineer-Intern_R01174377</id>
     <title>3M: Internship - 2027 Undergraduate Industrial Engineer Intern</title>
     <link href="https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Industrial-Engineer-Intern_R01174377"/>
-    <updated>2026-12-14T22:19:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · US, Minnesota, Maplewood · H-1B track record: ~58 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:3m:/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449</id>
-    <title>3M: Internship - 2027 Undergraduate Manufacturing Technology Intern</title>
-    <link href="https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449"/>
     <updated>2026-12-14T22:19:59Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Hardware · US, Minnesota, Maplewood · H-1B track record: ~58 approvals (FY2022–2023)</summary>

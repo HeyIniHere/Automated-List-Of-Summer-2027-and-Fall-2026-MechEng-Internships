@@ -8962,6 +8962,7 @@
      "role_ids": [
       "oracle:emit.fa.ca3.oraclecloud.com:100518",
       "oracle:emit.fa.ca3.oraclecloud.com:101249",
+      "oracle:emit.fa.ca3.oraclecloud.com:101688",
       "oracle:emit.fa.ca3.oraclecloud.com:93468",
       "oracle:emit.fa.ca3.oraclecloud.com:93910",
       "oracle:emit.fa.ca3.oraclecloud.com:94283",
@@ -9025,7 +9026,7 @@
       "oracle:emit.fa.ca3.oraclecloud.com:99351",
       "oracle:emit.fa.ca3.oraclecloud.com:99759"
      ],
-     "count": 64
+     "count": 65
     }
    }
   },
@@ -9201,5 +9202,5 @@
    }
   }
  },
- "updated_at": "2026-12-21T18:51:58Z"
+ "updated_at": "2026-12-22T01:17:58Z"
 }

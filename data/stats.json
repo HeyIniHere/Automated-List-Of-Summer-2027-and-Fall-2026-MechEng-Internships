@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T01:17:58Z",
-  "duration_seconds": 128.0,
+  "generated_at": "2026-12-22T08:41:36Z",
+  "duration_seconds": 120.6,
   "companies_total": 5470,
   "companies_by_source": {
     "greenhouse": 1270,
@@ -16,65 +16,65 @@
     "breezy": 23,
     "eightfold": 1
   },
-  "quarantined": 1809,
-  "fetched_ok": 3455,
-  "fetch_errors": 206,
+  "quarantined": 1837,
+  "fetched_ok": 3456,
+  "fetch_errors": 177,
   "errors_by_source": {
-    "workday": 154,
-    "greenhouse": 50,
-    "workable": 1,
-    "ashby": 1
+    "workday": 151,
+    "ashby": 2,
+    "workable": 2,
+    "greenhouse": 22
   },
-  "fetch_success_rate": 0.944,
+  "fetch_success_rate": 0.951,
   "fetch_success_rate_registry": 0.632,
   "snapshots_complete": 3420,
-  "snapshots_partial": 35,
-  "roles_matched": 604,
-  "dropped_no_year_in_title": 491,
-  "dropped_offcycle_by_text": 94,
-  "roles_cycle_inferred": 463,
+  "snapshots_partial": 36,
+  "roles_matched": 586,
+  "dropped_no_year_in_title": 472,
+  "dropped_offcycle_by_text": 92,
+  "roles_cycle_inferred": 461,
   "roles_by_source": {
     "amazon": 25,
     "ashby": 92,
     "breezy": 4,
     "eightfold": 1,
-    "greenhouse": 287,
+    "greenhouse": 284,
     "lever": 72,
-    "oracle": 31,
+    "oracle": 30,
     "rippling": 9,
-    "smartrecruiters": 142,
+    "smartrecruiters": 140,
     "workable": 20,
     "workday": 955
   },
   "roles_by_cycle": {
-    "Summer 2027": 1142,
-    "Not stated": 463,
+    "Summer 2027": 1138,
+    "Not stated": 461,
     "Fall 2026": 34
   },
   "roles_by_region": {
-    "US": 1638
+    "US": 1632
   },
   "sponsorship_counts": {
-    "unknown": 1038,
+    "unknown": 1032,
     "citizens-only": 450,
     "offers": 12,
     "no-sponsorship": 138
   },
   "posted_date_coverage": 0.993,
-  "enriched_this_run": 5,
-  "enrichment_detail_fetches": 5,
+  "enriched_this_run": 0,
+  "enrichment_detail_fetches": 0,
   "purged_this_run": 0,
-  "new_this_run": 4,
-  "open_total": 1638,
+  "new_this_run": 0,
+  "open_total": 1632,
   "detection_latency": {
-    "median_minutes": 197.3,
+    "median_minutes": 194.8,
     "p95_minutes": 1577.1,
-    "sample_size": 45,
+    "sample_size": 44,
     "window_days": 7,
     "basis": "roles published in the window with an exact source timestamp"
   },
   "posting_lifetime": {
     "median_days": 22,
-    "sample_size": 2595
+    "sample_size": 2601
   }
 }

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T01:18:03Z",
+ "generated_at": "2026-12-22T08:41:42Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1638,
+ "count": 1632,
  "jobs": [
   {
    "id": "smartrecruiters:BoschGroup:744000168328399",
@@ -701,31 +701,6 @@
    "remote": false
   },
   {
-   "id": "oracle:edix.fa.us2.oraclecloud.com:9043",
-   "company": "Corsair",
-   "title": "AI Innovation Intern",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Data & ML/AI",
-   "location": "Milpitas, CA, United States",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
-   "posted_at": "2026-12-18",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-12-18T11:05:04Z",
-   "sponsorship": "unknown",
-   "salary": "$30/hr",
-   "skills": [
-    "Python",
-    "JavaScript",
-    "SQL"
-   ],
-   "source": "oracle",
-   "h1b_approvals": 7,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "oracle:edix.fa.us2.oraclecloud.com:9045",
    "company": "Corsair",
    "title": "AI & Automation Intern",
@@ -1121,34 +1096,6 @@
    "source": "oracle",
    "h1b_approvals": 229,
    "program": "Co-op",
-   "remote": false
-  },
-  {
-   "id": "smartrecruiters:Intuitive:744000167742699",
-   "company": "Intuitive Surgical",
-   "title": "Software Engineering Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Software",
-   "location": "Sunnyvale, CA, United States",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000167742699",
-   "posted_at": "2026-12-17T19:04:45.251Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-17T19:39:13Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "C++",
-    "Kubernetes",
-    "Docker",
-    "Linux",
-    "Git"
-   ],
-   "source": "smartrecruiters",
-   "h1b_approvals": 14,
-   "program": "Internship",
    "remote": false
   },
   {
@@ -6255,34 +6202,6 @@
    "remote": false
   },
   {
-   "id": "smartrecruiters:BEUMERGroup1:744000163483739",
-   "company": "BEUMER Group",
-   "title": "AI Development Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Somerset, New Jersey, United States",
-   "url": "https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739",
-   "posted_at": "2026-11-24T15:16:24.662Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-25T02:16:45Z",
-   "sponsorship": "unknown",
-   "salary": "$25/hr",
-   "skills": [
-    "Python",
-    "SQL",
-    "LLMs",
-    "Azure",
-    "Kubernetes",
-    "Git"
-   ],
-   "source": "smartrecruiters",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "smartrecruiters:Intuitive:744000163546809",
    "company": "Intuitive Surgical",
    "title": "Product Management MBA Intern",
@@ -9919,31 +9838,6 @@
    "remote": false
   },
   {
-   "id": "greenhouse:formlabsinternships:8161818",
-   "company": "Formlabsinternships",
-   "title": "Manufacturing Engineering Intern (Summer 2027)",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Hardware",
-   "location": "Somerville, MA",
-   "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8161818",
-   "posted_at": "2026-11-11T16:54:30-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-12T00:27:22Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "SQL",
-    "Tableau"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "greenhouse:lightmatter:5473871008",
    "company": "Lightmatter",
    "title": "Packaging Thermal and Mechanical Analysis Internship - Summer 2027",
@@ -9962,30 +9856,6 @@
     "Python",
     "PyTorch",
     "TensorFlow"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 4,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:lightmatter:5479684008",
-   "company": "Lightmatter",
-   "title": "Packaging Mechanical Design Internship - Summer 2027",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Hardware",
-   "location": "Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5479684008?gh_jid=5479684008",
-   "posted_at": "2026-11-11T17:49:07-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-12T00:27:22Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "LLMs"
    ],
    "source": "greenhouse",
    "h1b_approvals": 4,
@@ -32196,31 +32066,6 @@
     "Python",
     "PyTorch",
     "TensorFlow",
-    "LLMs"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 291,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:coinbase:8175471",
-   "company": "Coinbase",
-   "title": "Analytics Engineer Intern",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Data & ML/AI",
-   "location": "Hybrid - New York, NY",
-   "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-   "posted_at": "2026-09-08T18:20:56-04:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-09-08T23:26:42Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "SQL",
     "LLMs"
    ],
    "source": "greenhouse",

@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-22T01:18:03Z</updated>
+  <updated>2026-12-22T08:41:42Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:greenhouse:bgeinc:5517440008</id>
@@ -24,20 +24,20 @@
     <summary>Not stated · Hardware · 23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000168328399</id>
-    <title>Bosch: AI/ML: Foundation Models - Intern</title>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000168328399"/>
-    <updated>2026-12-22T01:17:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, PyTorch, Computer Vision</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101688</id>
     <title>WSP: Mechanical Engineering Intern- Summer 2027</title>
     <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688"/>
     <updated>2026-12-22T01:17:58Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Hardware · New York, NY, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000168328399</id>
+    <title>Bosch: AI/ML: Foundation Models - Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000168328399"/>
+    <updated>2026-12-22T01:17:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, PyTorch, Computer Vision</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb</id>
@@ -264,14 +264,6 @@
     <summary>Not stated · Data &amp; ML/AI · Kansas City MO</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9043</id>
-    <title>Corsair: AI Innovation Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"/>
-    <updated>2026-12-18T11:05:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9045</id>
     <title>Corsair: AI &amp; Automation Intern</title>
     <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9045"/>
@@ -494,14 +486,6 @@
     <updated>2026-12-17T19:39:13Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Detroit, MI</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000167742699</id>
-    <title>Intuitive Surgical: Software Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000167742699"/>
-    <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Kubernetes, Docker, Linux · H-1B track record: ~14 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:monolithicpower:/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190</id>
@@ -806,5 +790,21 @@
     <updated>2026-12-14T22:19:59Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Hardware · US, Minnesota, Maplewood · H-1B track record: ~58 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:3m:/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449</id>
+    <title>3M: Internship - 2027 Undergraduate Manufacturing Technology Intern</title>
+    <link href="https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449"/>
+    <updated>2026-12-14T22:19:59Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · US, Minnesota, Maplewood · H-1B track record: ~58 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:3m:/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026</id>
+    <title>3M: Reliability Engineer Intern (Mechanical Engineering Intern)</title>
+    <link href="https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026"/>
+    <updated>2026-12-14T22:19:59Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · US, Minnesota, Maplewood · H-1B track record: ~58 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

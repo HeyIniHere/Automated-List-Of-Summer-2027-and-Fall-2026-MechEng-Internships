@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:46:52Z",
+ "generated_at": "2026-12-23T17:11:56Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -589,6 +589,20 @@
    "days_until": -125,
    "status": "open",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Latham-New-York-United-States/Co-op---Manufacturing-Engineering---Latham--NY---January-August-2027_590906",
+   "note": ""
+  },
+  {
+   "company": "WSP",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-20",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-20",
+   "days_until": -125,
+   "status": "open",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688",
    "note": ""
   },
   {
@@ -4092,6 +4106,20 @@
    "note": ""
   },
   {
+   "company": "CYLNDR Studios",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-22",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-22",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+   "note": ""
+  },
+  {
    "company": "Tapestry",
    "last_cycle_posted": "",
    "posted_on": "2026-12-22",
@@ -5003,20 +5031,6 @@
   },
   {
    "company": "Fifth Third Bank",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-20",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-20",
-   "days_until": -125,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
-   "company": "WSP",
    "last_cycle_posted": "",
    "posted_on": "2026-08-20",
    "precision": "day",
@@ -7732,5 +7746,5 @@
    "note": ""
   }
  ],
- "count": 552
+ "count": 553
 }

@@ -5854,6 +5854,18 @@
     }
    }
   },
+  "oceanx": {
+   "name": "OceanX",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-23",
+     "role_ids": [
+      "greenhouse:oceanx:6301295004"
+     ],
+     "count": 1
+    }
+   }
+  },
   "oclc": {
    "name": "OCLC",
    "cycles": {
@@ -7142,9 +7154,11 @@
       "greenhouse:samsungresearchamericainternship:8969975002",
       "greenhouse:samsungresearchamericainternship:8971522002",
       "greenhouse:samsungresearchamericainternship:8971836002",
-      "greenhouse:samsungresearchamericainternship:8976875002"
+      "greenhouse:samsungresearchamericainternship:8976875002",
+      "greenhouse:samsungresearchamericainternship:8993554002",
+      "greenhouse:samsungresearchamericainternship:8994178002"
      ],
-     "count": 8
+     "count": 10
     }
    }
   },
@@ -8821,6 +8835,19 @@
     }
    }
   },
+  "wavestone": {
+   "name": "Wavestone",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-23",
+     "role_ids": [
+      "smartrecruiters:Wavestone1:744000168797987",
+      "smartrecruiters:Wavestone1:744000168801429"
+     ],
+     "count": 2
+    }
+   }
+  },
   "wavetronix": {
    "name": "Wavetronix",
    "cycles": {
@@ -8996,6 +9023,7 @@
       "oracle:emit.fa.ca3.oraclecloud.com:100518",
       "oracle:emit.fa.ca3.oraclecloud.com:101249",
       "oracle:emit.fa.ca3.oraclecloud.com:101688",
+      "oracle:emit.fa.ca3.oraclecloud.com:101862",
       "oracle:emit.fa.ca3.oraclecloud.com:93468",
       "oracle:emit.fa.ca3.oraclecloud.com:93910",
       "oracle:emit.fa.ca3.oraclecloud.com:94283",
@@ -9059,7 +9087,7 @@
       "oracle:emit.fa.ca3.oraclecloud.com:99351",
       "oracle:emit.fa.ca3.oraclecloud.com:99759"
      ],
-     "count": 65
+     "count": 66
     }
    }
   },
@@ -9235,5 +9263,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T17:11:50Z"
+ "updated_at": "2026-12-23T22:46:48Z"
 }

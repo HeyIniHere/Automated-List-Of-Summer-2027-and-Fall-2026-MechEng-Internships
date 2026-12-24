@@ -5,15 +5,23 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-24T11:19:03Z</updated>
+  <updated>2026-12-24T18:34:40Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444507</id>
-    <title>Cummins: Manufacturing Summer Internship Positions</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444507"/>
-    <updated>2026-12-24T11:18:58Z</updated>
+    <id>urn:intern-engine:workable:evolv-technology:D87892FB3B</id>
+    <title>Evolve Technology: Applied Scientist Intern, CV &amp; Sensor Fusion (Summer 27)</title>
+    <link href="https://apply.workable.com/evolv-technology/j/D87892FB3B/"/>
+    <updated>2026-12-24T18:34:32Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+    <summary>Not stated · Data &amp; ML/AI · Waltham, Massachusetts, United States · $20–$27/hr · Python, PyTorch, TensorFlow, scikit-learn, Pandas</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d</id>
+    <title>Wayve: Intern, Spatial AI</title>
+    <link href="https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d"/>
+    <updated>2026-12-24T11:18:58Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Office - Sunnyvale USA · CA$190K · Python, PyTorch, LLMs, Computer Vision</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444398</id>
@@ -24,25 +32,17 @@
     <summary>Not stated · Hardware · Columbus, IN, United States · MATLAB · H-1B track record: ~917 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444434</id>
-    <title>Cummins: Structural, Dynamic and Acoustic Systems - Summer Internship Positions</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444434"/>
-    <updated>2026-12-24T11:18:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444497</id>
-    <title>Cummins: Manufacturing Co-Op Positions</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444497"/>
-    <updated>2026-12-24T11:18:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444433</id>
     <title>Cummins: Structural, Dynamic and Acoustic Systems - Co-Op Positions</title>
     <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444433"/>
+    <updated>2026-12-24T11:18:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444434</id>
+    <title>Cummins: Structural, Dynamic and Acoustic Systems - Summer Internship Positions</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444434"/>
     <updated>2026-12-24T11:18:58Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
@@ -56,12 +56,20 @@
     <summary>Not stated · Hardware · Columbus, IN, United States · MATLAB · H-1B track record: ~917 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d</id>
-    <title>Wayve: Intern, Spatial AI</title>
-    <link href="https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d"/>
+    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444497</id>
+    <title>Cummins: Manufacturing Co-Op Positions</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444497"/>
     <updated>2026-12-24T11:18:58Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Office - Sunnyvale USA · CA$190K · Python, PyTorch, LLMs, Computer Vision</summary>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444507</id>
+    <title>Cummins: Manufacturing Summer Internship Positions</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444507"/>
+    <updated>2026-12-24T11:18:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Mechanical-Engineering-Intern_27062</id>
@@ -798,13 +806,5 @@
     <updated>2026-12-17T23:37:19Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · US - OH, Dayton · H-1B track record: ~72 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158</id>
-    <title>Trimble: Mechanical Engineering Intern</title>
-    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · US - OH, Dayton · Python, MATLAB · H-1B track record: ~72 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

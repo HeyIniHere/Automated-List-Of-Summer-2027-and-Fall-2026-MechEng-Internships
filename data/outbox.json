@@ -1,3 +1,11 @@
 {
-  "pending": []
+  "pending": [
+    "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444507",
+    "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444398",
+    "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444434",
+    "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444497",
+    "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444433",
+    "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444437",
+    "ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d"
+  ]
 }

@@ -5,8 +5,64 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-24T03:13:33Z</updated>
+  <updated>2026-12-24T11:19:03Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444507</id>
+    <title>Cummins: Manufacturing Summer Internship Positions</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444507"/>
+    <updated>2026-12-24T11:18:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444398</id>
+    <title>Cummins: Thermal and Fluid Sciences Engineering - Internship Positions</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398"/>
+    <updated>2026-12-24T11:18:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Columbus, IN, United States · MATLAB · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444434</id>
+    <title>Cummins: Structural, Dynamic and Acoustic Systems - Summer Internship Positions</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444434"/>
+    <updated>2026-12-24T11:18:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444497</id>
+    <title>Cummins: Manufacturing Co-Op Positions</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444497"/>
+    <updated>2026-12-24T11:18:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444433</id>
+    <title>Cummins: Structural, Dynamic and Acoustic Systems - Co-Op Positions</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444433"/>
+    <updated>2026-12-24T11:18:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444437</id>
+    <title>Cummins: Thermal and Fluid Sciences Engineering Co-Op Positions</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444437"/>
+    <updated>2026-12-24T11:18:58Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Columbus, IN, United States · MATLAB · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d</id>
+    <title>Wayve: Intern, Spatial AI</title>
+    <link href="https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d"/>
+    <updated>2026-12-24T11:18:58Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Office - Sunnyvale USA · CA$190K · Python, PyTorch, LLMs, Computer Vision</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:cartech:/job/Reading-PA/Mechanical-Engineering-Intern_27062</id>
     <title>Carpenter Technology: Mechanical Engineering Intern</title>
@@ -16,20 +72,20 @@
     <summary>Not stated · Hardware · Reading, PA</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:draper:/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1</id>
-    <title>Draper: Software Engineering Intern (Summer 2027) 🇺🇸</title>
-    <link href="https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1"/>
-    <updated>2026-12-24T03:13:29Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Cambridge, MA · C++, Linux · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:draper:/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189</id>
     <title>Draper: Cyber Effects Engineering Intern (Summer 2027)</title>
     <link href="https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189"/>
     <updated>2026-12-24T03:13:29Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Security · Cambridge, MA · Python, C++, Linux, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:draper:/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1</id>
+    <title>Draper: Software Engineering Intern (Summer 2027) 🇺🇸</title>
+    <link href="https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1"/>
+    <updated>2026-12-24T03:13:29Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Cambridge, MA · C++, Linux · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:highmarkhealth:/job/Camp-Hill-PA-17011-Center-Street-Building-1B/Summer-2027-Cyber-Risk-Management-Analyst-Undergraduate-Intern_J286841</id>
@@ -56,20 +112,20 @@
     <summary>Summer 2027 · Security · Dallas, TX · Python, SQL</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:proofpoint:/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1</id>
-    <title>Proofpoint: Software Engineer Intern</title>
-    <link href="https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1"/>
-    <updated>2026-12-24T03:13:29Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Sunnyvale, CA · Python, Java, Go, SQL, Node.js · H-1B track record: ~103 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:proofpoint:/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092</id>
     <title>Proofpoint: AI Platform Engineer Intern - Enterprise AI Enablement</title>
     <link href="https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092"/>
     <updated>2026-12-24T03:13:29Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Sunnyvale, CA · Python · H-1B track record: ~103 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:proofpoint:/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1</id>
+    <title>Proofpoint: Software Engineer Intern</title>
+    <link href="https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1"/>
+    <updated>2026-12-24T03:13:29Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Sunnyvale, CA · Python, Java, Go, SQL, Node.js · H-1B track record: ~103 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:tt:/job/Boston-MA-USA/Structural-Engineer-Intern_R7718</id>
@@ -88,20 +144,20 @@
     <summary>Summer 2027 · Hardware · Gaithersburg, MD · $25/hr</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:zoll:/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R21122</id>
-    <title>ZOLL Medical Corporation: Manufacturing Engineering Intern</title>
-    <link href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R21122"/>
-    <updated>2026-12-24T03:13:29Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · US CA San Jose</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:zoll:/job/Pawtucket-RI/Manufacturing-Engineering-Co-Op_R21171</id>
     <title>ZOLL Medical Corporation: Manufacturing Engineering Co-Op</title>
     <link href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pawtucket-RI/Manufacturing-Engineering-Co-Op_R21171"/>
     <updated>2026-12-24T03:13:29Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · Pawtucket, RI</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:zoll:/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R21122</id>
+    <title>ZOLL Medical Corporation: Manufacturing Engineering Intern</title>
+    <link href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R21122"/>
+    <updated>2026-12-24T03:13:29Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · US CA San Jose</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8</id>
@@ -750,61 +806,5 @@
     <updated>2026-12-17T23:37:19Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · US - OH, Dayton · Python, MATLAB · H-1B track record: ~72 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1</id>
-    <title>Vertex Pharmaceuticals: Summer 2027 Intern, Statistical Programming (Remote) 🛂</title>
-    <link href="https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Boston, MA · sponsorship: no-sponsorship · H-1B track record: ~171 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8458485</id>
-    <title>Planet: Intern, Geometric Software Engineer 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458485"/>
-    <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, CA · Python, LLMs, AWS, GCP, Linux · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8496900</id>
-    <title>Planet: Intern, Radiometry Software Engineering - Calibration &amp; Validation 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8496900"/>
-    <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, CA · Python, Rust, Pandas, LLMs · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159306</id>
-    <title>Honeywell: Full Stack Software Engineer Co-op - Masters (Atlanta, GA)</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306"/>
-    <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Atlanta, GA, United States · $20/hr · Python, Java, C++ · H-1B track record: ~229 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc</id>
-    <title>GreenLancer: Software Engineer Intern - Summer 2027 Internship</title>
-    <link href="https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"/>
-    <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Detroit, MI</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:monolithicpower:/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190</id>
-    <title>Monolithic Power Systems: iOS / iPadOS Engineering Intern</title>
-    <link href="https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190"/>
-    <updated>2026-12-17T19:39:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · San Jose - California · Swift, LLMs, Git · H-1B track record: ~20 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774</id>
-    <title>Handshake: Software Engineer Intern</title>
-    <link href="https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774"/>
-    <updated>2026-12-17T07:03:31Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, CA · $49 per hour · Python, TypeScript, JavaScript, React</summary>
   </entry>
 </feed>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:13:33Z",
+ "generated_at": "2026-12-24T11:19:03Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -308,7 +308,7 @@
    "expected": "2026-07-28",
    "days_until": -149,
    "status": "open",
-   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Intern--Summer-2027-_JR003093",
+   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
    "note": ""
   },
   {
@@ -1079,20 +1079,6 @@
    "days_until": -114,
    "status": "open",
    "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Embedded-Engineering-Summer-Intern-2027_REQ-1000052019",
-   "note": ""
-  },
-  {
-   "company": "Stokespacetechnologies",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-01",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-01",
-   "days_until": -114,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004",
    "note": ""
   },
   {
@@ -2072,7 +2058,7 @@
    "expected": "2026-09-17",
    "days_until": -98,
    "status": "open",
-   "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Rockville-MD/Mechanical-Engineering-Internship---Summer-2027_R101319-1",
+   "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Gaithersburg-MD/Mechanical-Engineering-Intern_R101489",
    "note": ""
   },
   {
@@ -2296,7 +2282,7 @@
    "expected": "2026-09-29",
    "days_until": -86,
    "status": "open",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11231",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320",
    "note": ""
   },
   {
@@ -3851,6 +3837,20 @@
    "days_until": -23,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759158005",
+   "note": ""
+  },
+  {
+   "company": "Wayve",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-01",
+   "days_until": -23,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
    "note": ""
   },
   {
@@ -5479,6 +5479,20 @@
   },
   {
    "company": "Mondelez International",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-01",
+   "days_until": -114,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Stokespacetechnologies",
    "last_cycle_posted": "",
    "posted_on": "2026-09-01",
    "precision": "day",
@@ -7802,5 +7816,5 @@
    "note": ""
   }
  ],
- "count": 557
+ "count": 558
 }

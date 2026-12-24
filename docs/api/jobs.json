@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T18:34:40Z",
+ "generated_at": "2026-12-24T23:29:12Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1644,
+ "count": 1643,
  "jobs": [
   {
    "id": "workable:evolv-technology:D87892FB3B",
@@ -355,35 +355,6 @@
    ],
    "source": "workable",
    "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:queracomputinginc:5519208008",
-   "company": "QuEra Computing",
-   "title": "Applied AI Engineer-Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Boston, MA, USA",
-   "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
-   "posted_at": "2026-12-23T08:17:04-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-23T17:11:50Z",
-   "sponsorship": "unknown",
-   "salary": "$40–$45/hr",
-   "skills": [
-    "Python",
-    "TypeScript",
-    "PyTorch",
-    "LLMs",
-    "React",
-    "Kubernetes",
-    "Docker"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 2,
    "program": "Internship",
    "remote": false
   },

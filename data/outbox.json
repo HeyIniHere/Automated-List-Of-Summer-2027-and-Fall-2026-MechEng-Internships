@@ -1,3 +1,16 @@
 {
-  "pending": []
+  "pending": [
+    "workday:cartech:/job/Reading-PA/Mechanical-Engineering-Intern_27062",
+    "workday:draper:/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
+    "workday:draper:/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
+    "workday:highmarkhealth:/job/Camp-Hill-PA-17011-Center-Street-Building-1B/Summer-2027-Cyber-Risk-Management-Analyst-Undergraduate-Intern_J286841",
+    "workday:integer:/job/Quakertown-PA/Manufacturing-Engineer-Intern_R37464",
+    "workday:learfield:/job/Dallas-TX/Cybersecurity---Compliance-Intern_R101697",
+    "workday:proofpoint:/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
+    "workday:proofpoint:/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092",
+    "workday:tt:/job/Boston-MA-USA/Structural-Engineer-Intern_R7718",
+    "workday:xenergy:/job/Gaithersburg-MD/Mechanical-Engineering-Intern_R101489",
+    "workday:zoll:/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R21122",
+    "workday:zoll:/job/Pawtucket-RI/Manufacturing-Engineering-Co-Op_R21171"
+  ]
 }

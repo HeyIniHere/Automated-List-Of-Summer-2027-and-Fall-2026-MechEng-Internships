@@ -2390,11 +2390,13 @@
      "first_posted": "2026-07-28",
      "role_ids": [
       "workday:draper:/job/Cambridge-MA/Classified-Cybersecurity-IT-Internship--Summer-2027-_JR003021",
+      "workday:draper:/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
       "workday:draper:/job/Cambridge-MA/Electro-Mechanical-Instrument-Intern--Summer-2027-_JR003093",
       "workday:draper:/job/Cambridge-MA/Electronics---Embedded-Systems-Intern--Summer-2027-_JR002735",
-      "workday:draper:/job/Cambridge-MA/Mechanical-Engineering---System-Packaging-Intern--Summer-2027-_JR002943"
+      "workday:draper:/job/Cambridge-MA/Mechanical-Engineering---System-Packaging-Intern--Summer-2027-_JR002943",
+      "workday:draper:/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1"
      ],
-     "count": 4
+     "count": 6
     }
    }
   },
@@ -4474,6 +4476,18 @@
     }
    }
   },
+  "learfield amplify": {
+   "name": "Learfield Amplify",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "workday:learfield:/job/Dallas-TX/Cybersecurity---Compliance-Intern_R101697"
+     ],
+     "count": 1
+    }
+   }
+  },
   "lego": {
    "name": "Lego",
    "cycles": {
@@ -6384,6 +6398,18 @@
      "first_posted": "2026-10-04",
      "role_ids": [
       "workday:primient:/job/Schaumburg-IL/AI-Analyst-Intern---Summer-2027_JREQ7056"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "proofpoint": {
+   "name": "Proofpoint",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-07",
+     "role_ids": [
+      "workday:proofpoint:/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092"
      ],
      "count": 1
     }
@@ -9097,9 +9123,10 @@
     "Summer 2027": {
      "first_posted": "2026-09-17",
      "role_ids": [
+      "workday:xenergy:/job/Gaithersburg-MD/Mechanical-Engineering-Intern_R101489",
       "workday:xenergy:/job/Rockville-MD/Mechanical-Engineering-Internship---Summer-2027_R101319-1"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -9263,5 +9290,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T22:46:48Z"
+ "updated_at": "2026-12-24T03:13:29Z"
 }

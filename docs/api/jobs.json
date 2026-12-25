@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T19:44:06Z",
+ "generated_at": "2026-12-25T23:50:52Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1636,
+ "count": 1634,
  "jobs": [
   {
    "id": "workable:connectprep:620BFD5091",
@@ -5156,31 +5156,6 @@
    "remote": false
   },
   {
-   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:159301",
-   "company": "Honeywell",
-   "title": "Full Stack Data Engineer (Masters Coop)",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Atlanta, GA, United States",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301",
-   "posted_at": "2026-12-04",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-12-04T23:44:55Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "Java",
-    "C++"
-   ],
-   "source": "oracle",
-   "h1b_approvals": 229,
-   "program": "Co-op",
-   "remote": false
-  },
-  {
    "id": "lever:tri:16ca9377-715c-44e2-a0de-494e3d2bb5a3",
    "company": "Toyota Research Institute",
    "title": "Robotics Intern, Research Transfer and Operations",
@@ -6707,32 +6682,6 @@
    "h1b_approvals": 291,
    "program": "Internship",
    "remote": false
-  },
-  {
-   "id": "workable:connectprep:9F465A2E1A",
-   "company": "ConnectPrep",
-   "title": "Data Analyst Internship",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Washington, District of Columbia, United States (Remote)",
-   "url": "https://apply.workable.com/connectprep/j/9F465A2E1A/",
-   "posted_at": "2026-11-25T00:00:00.000Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-11-25T12:27:30Z",
-   "sponsorship": "citizens-only",
-   "salary": null,
-   "skills": [
-    "Python",
-    "SQL",
-    "Pandas",
-    "Tableau"
-   ],
-   "source": "workable",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": true
   },
   {
    "id": "lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27",

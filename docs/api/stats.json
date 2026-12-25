@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T19:44:01Z",
- "duration_seconds": 244.7,
+ "generated_at": "2026-12-25T23:50:46Z",
+ "duration_seconds": 151.5,
  "companies_total": 5516,
  "companies_by_source": {
   "greenhouse": 1276,
@@ -16,26 +16,23 @@
   "breezy": 23,
   "eightfold": 1
  },
- "quarantined": 1619,
- "fetched_ok": 3482,
- "fetch_errors": 415,
+ "quarantined": 1867,
+ "fetched_ok": 3426,
+ "fetch_errors": 223,
  "errors_by_source": {
-  "workday": 197,
-  "greenhouse": 85,
-  "rippling": 3,
-  "lever": 39,
-  "ashby": 58,
-  "workable": 32,
-  "oracle": 1
+  "workday": 153,
+  "greenhouse": 68,
+  "ashby": 1,
+  "workable": 1
  },
- "fetch_success_rate": 0.894,
- "fetch_success_rate_registry": 0.631,
- "snapshots_complete": 3446,
+ "fetch_success_rate": 0.939,
+ "fetch_success_rate_registry": 0.621,
+ "snapshots_complete": 3390,
  "snapshots_partial": 36,
- "roles_matched": 625,
- "dropped_no_year_in_title": 469,
- "dropped_offcycle_by_text": 88,
- "roles_cycle_inferred": 462,
+ "roles_matched": 586,
+ "dropped_no_year_in_title": 451,
+ "dropped_offcycle_by_text": 83,
+ "roles_cycle_inferred": 460,
  "roles_by_source": {
   "amazon": 25,
   "ashby": 92,
@@ -43,36 +40,36 @@
   "eightfold": 1,
   "greenhouse": 282,
   "lever": 69,
-  "oracle": 34,
+  "oracle": 33,
   "rippling": 9,
   "smartrecruiters": 144,
-  "workable": 23,
+  "workable": 22,
   "workday": 953
  },
  "roles_by_cycle": {
   "Summer 2027": 1141,
-  "Not stated": 462,
+  "Not stated": 460,
   "Fall 2026": 34
  },
  "roles_by_region": {
-  "US": 1636
+  "US": 1634
  },
  "sponsorship_counts": {
-  "unknown": 1048,
-  "citizens-only": 444,
+  "unknown": 1047,
+  "citizens-only": 443,
   "offers": 12,
   "no-sponsorship": 132
  },
  "posted_date_coverage": 0.992,
- "enriched_this_run": 3,
- "enrichment_detail_fetches": 3,
- "purged_this_run": 0,
- "new_this_run": 4,
- "open_total": 1636,
+ "enriched_this_run": 0,
+ "enrichment_detail_fetches": 0,
+ "purged_this_run": 2,
+ "new_this_run": 0,
+ "open_total": 1634,
  "detection_latency": {
   "median_minutes": 158.3,
-  "p95_minutes": 1162.5,
-  "sample_size": 26,
+  "p95_minutes": 1062.9,
+  "sample_size": 24,
   "window_days": 7,
   "basis": "roles published in the window with an exact source timestamp"
  },

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T05:27:05Z",
-  "duration_seconds": 126.4,
+  "generated_at": "2026-12-25T13:31:50Z",
+  "duration_seconds": 411.8,
   "companies_total": 5493,
   "companies_by_source": {
     "greenhouse": 1275,
@@ -16,25 +16,23 @@
     "breezy": 23,
     "eightfold": 1
   },
-  "quarantined": 1939,
-  "fetched_ok": 3361,
-  "fetch_errors": 193,
+  "quarantined": 1812,
+  "fetched_ok": 3399,
+  "fetch_errors": 282,
   "errors_by_source": {
-    "workday": 68,
-    "greenhouse": 119,
-    "lever": 1,
-    "ashby": 2,
-    "workable": 2,
-    "oracle": 1
+    "workable": 108,
+    "workday": 167,
+    "greenhouse": 5,
+    "ashby": 2
   },
-  "fetch_success_rate": 0.946,
-  "fetch_success_rate_registry": 0.612,
-  "snapshots_complete": 3325,
-  "snapshots_partial": 36,
-  "roles_matched": 594,
-  "dropped_no_year_in_title": 451,
-  "dropped_offcycle_by_text": 88,
-  "roles_cycle_inferred": 464,
+  "fetch_success_rate": 0.923,
+  "fetch_success_rate_registry": 0.619,
+  "snapshots_complete": 3373,
+  "snapshots_partial": 26,
+  "roles_matched": 597,
+  "dropped_no_year_in_title": 466,
+  "dropped_offcycle_by_text": 87,
+  "roles_cycle_inferred": 462,
   "roles_by_source": {
     "amazon": 25,
     "ashby": 92,
@@ -42,22 +40,22 @@
     "eightfold": 1,
     "greenhouse": 282,
     "lever": 69,
-    "oracle": 36,
+    "oracle": 35,
     "rippling": 9,
     "smartrecruiters": 144,
     "workable": 22,
-    "workday": 953
+    "workday": 951
   },
   "roles_by_cycle": {
-    "Summer 2027": 1140,
-    "Not stated": 464,
+    "Summer 2027": 1139,
+    "Not stated": 462,
     "Fall 2026": 34
   },
   "roles_by_region": {
-    "US": 1637
+    "US": 1634
   },
   "sponsorship_counts": {
-    "unknown": 1050,
+    "unknown": 1047,
     "citizens-only": 443,
     "offers": 12,
     "no-sponsorship": 132
@@ -65,9 +63,9 @@
   "posted_date_coverage": 0.992,
   "enriched_this_run": 0,
   "enrichment_detail_fetches": 0,
-  "purged_this_run": 0,
+  "purged_this_run": 1,
   "new_this_run": 0,
-  "open_total": 1637,
+  "open_total": 1634,
   "detection_latency": {
     "median_minutes": 191.7,
     "p95_minutes": 7054.9,
@@ -77,6 +75,6 @@
   },
   "posting_lifetime": {
     "median_days": 23.0,
-    "sample_size": 2606
+    "sample_size": 2608
   }
 }

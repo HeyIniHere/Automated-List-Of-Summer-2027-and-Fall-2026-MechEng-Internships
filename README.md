@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fheyinihere.github.io%2FAutomated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%20hour-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml)
 
-### 1637 open roles (610 listed below) · 81 new this week
+### 1634 open roles (609 listed below) · 75 new this week
 
-5,296 employers tracked · updated Dec 25, 2026 at 05:27 UTC
+5,296 employers tracked · updated Dec 25, 2026 at 13:31 UTC
 
-_1173 have a cycle the employer stated · 464 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_1172 have a cycle the employer stated · 462 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/)** · **[📡 RSS](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml)** · **[⚙️ JSON API](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/api/jobs.json)** · **[✉️ Email alerts](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/#subscribe)**
 
@@ -407,7 +407,7 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Applied Materials ✓ | 2026-27 Materials Engineering (Thin Film) Co-op, Doctorate (Gloucester, MA) | Hardware | Gloucester,MA | Apr 01, 2026 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2026-Fall-Materials-Engineering-Co-op---Doctorate--Gloucester--MA-_R2611503) |
 | Alloy Enterprises | Co-Op, Thermal Test Engineer, Fall 2026 (July-December) 🇺🇸 | Hardware | Burlington, MA | Mar 25, 2026 | [Apply](https://jobs.ashbyhq.com/alloyenterprises/946e7ae1-d2ac-4889-a72a-268b0aeda9bd) |
 
-## Recently posted — cycle not stated  (284 roles)
+## Recently posted — cycle not stated  (283 roles)
 
 These postings never name a cycle — not in the title, not in the posting text — so neither do we. They're recent tech internships (posted within the last few weeks), often exactly the early drops worth applying to first; we just can't tell you which cycle they're for, and we'd rather say so than guess. The moment a posting's own text states a cycle, the role moves up into that section automatically.
 
@@ -416,7 +416,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Evolve Technology | Applied Scientist Intern, CV & Sensor Fusion (Summer 27) 🆕 | Data & ML/AI | Waltham, Massachusetts, United States | Dec 24, 2026 | [Apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/) |
 | Cummins ✓ | Thermal and Fluid Sciences Engineering - Internship Positions 🆕 | Hardware | Columbus, IN, United States | Dec 24, 2026 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398) |
 | Cummins ✓ | Structural, Dynamic and Acoustic Systems - Co-Op Positions 🆕 | Hardware | Columbus, IN, United States | Dec 24, 2026 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444433) |
-| Cummins ✓ | Structural, Dynamic and Acoustic Systems - Summer Internship Positions 🆕 | Hardware | Columbus, IN, United States | Dec 24, 2026 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444434) |
+| Cummins ✓ | Thermal and Fluid Sciences Engineering Co-Op Positions 🆕 | Hardware | Columbus, IN, United States | Dec 24, 2026 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444437) |
 | Weave | Data Engineer Intern 🆕 | Data & ML/AI | Weave - Headquarters (Lehi, UT) | Dec 23, 2026 | [Apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8) |
 | Evolve Technology | ML Engineer Intern, Edge AI & Model Optimization (Summer 27) 🆕 | Data & ML/AI | Waltham, Massachusetts, United States | Dec 23, 2026 | [Apply](https://apply.workable.com/evolv-technology/j/46D1F60503/) |
 | SPS Commerce | Software Engineer Intern 🆕 | Software | US MN Minneapolis Office | Dec 23, 2026 | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
@@ -537,7 +537,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Snorkel AI | Research Internship — Human AI Systems | Data & ML/AI | San Francisco, CA (Hybrid) | Nov 30, 2026 | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004) |
 | Solidigm ✓ | AI Software Engineer Intern | Data & ML/AI | San Jose, CA, United States | Nov 30, 2026 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164417609) |
 | Nordson | Manufacturing Engineer Intern | Hardware | USA - Florida - St. Petersburg | Nov 30, 2026 | [Apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Florida---St-Petersburg/Manufacturing-Engineer-Intern_REQ53120) |
-| Tranetechnologies | Manufacturing Engineering Intern | Hardware | Grand Rapids, Michigan | Nov 25, 2026 | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529) |
 | QuEra Computing | Internship – Technical Product Management | Software | Boston, MA, USA | Nov 25, 2026 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
 | ConnectPrep | Data Analyst Internship 🇺🇸 🏠 | Data & ML/AI | Washington +2 more | Nov 25, 2026 | [Apply](https://apply.workable.com/connectprep/j/9F465A2E1A/) |
 | PatientPoint | Data Engineer Intern | Data & ML/AI | Cincinnati, Ohio, United States | Nov 24, 2026 | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005) |
@@ -748,6 +747,7 @@ _Why each one left is in the last column, because the two reasons carry differen
 
 | Company | Role | Cycle | Closed | Why |
 |---|---|---|---|---|
+| OCLC | Software Engineer Summer Intern | Summer 2027 | 2026-12-25 | gone from feed |
 | Tapestry | 2027 Intern, Software Engineering (Backend) | Summer 2027 | 2026-12-25 | gone from feed |
 | Corsair | Data Scientist Intern | Summer 2027 | 2026-12-25 | gone from feed |
 | IMEG | Structural Engineering Intern / Ontario, CA | Summer 2027 | 2026-12-24 | gone from feed |
@@ -787,7 +787,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 | Mondelez International | Manufacturing- Process Engineering Co-Op(For Naperville, IL Local Candidates Only) | Summer 2027 | 2026-12-22 | gone from feed |
 | Midland States Bank | Intern - IT Infrastructure | Summer 2027 | 2026-12-22 | gone from feed |
 | The Exploration Company | Summer 2027 Internship (Software) | Summer 2027 | 2026-12-21 | out of scope |
-| Robinhood | Software Engineering Intern, Android (Summer 2027) | Summer 2027 | 2026-12-21 | gone from feed |
 
 </details>
 
@@ -806,7 +805,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,361 of 5,493 registered boards returned successfully across 12 ATS platforms (94% of boards attempted, 61% of the full registry) · completed in 126.4s · 36 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,399 of 5,493 registered boards returned successfully across 12 ATS platforms (92% of boards attempted, 61% of the full registry) · completed in 411.8s · 26 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

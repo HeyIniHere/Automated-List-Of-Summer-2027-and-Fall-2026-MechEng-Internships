@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-25T05:27:09Z</updated>
+  <updated>2026-12-25T13:31:55Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:workable:evolv-technology:D87892FB3B</id>
@@ -35,14 +35,6 @@
     <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444433</id>
     <title>Cummins: Structural, Dynamic and Acoustic Systems - Co-Op Positions</title>
     <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444433"/>
-    <updated>2026-12-24T11:18:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2444434</id>
-    <title>Cummins: Structural, Dynamic and Acoustic Systems - Summer Internship Positions</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444434"/>
     <updated>2026-12-24T11:18:58Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
@@ -806,5 +798,13 @@
     <updated>2026-12-17T19:39:13Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · San Francisco, CA · Python, LLMs, AWS, GCP, Linux · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:planetlabs:8496900</id>
+    <title>Planet: Intern, Radiometry Software Engineering - Calibration &amp; Validation 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8496900"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Francisco, CA · Python, Rust, Pandas, LLMs · sponsorship: citizens-only</summary>
   </entry>
 </feed>

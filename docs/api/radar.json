@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:31:55Z",
+ "generated_at": "2026-12-25T19:44:06Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -3238,6 +3238,20 @@
    "note": ""
   },
   {
+   "company": "Tepa",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-03",
+   "days_until": -52,
+   "status": "open",
+   "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274",
+   "note": ""
+  },
+  {
    "company": "Bose",
    "last_cycle_posted": "",
    "posted_on": "2026-11-04",
@@ -3417,6 +3431,20 @@
    "days_until": -46,
    "status": "open",
    "url": "https://jobs.lever.co/pivotal/3a80913d-886a-4d22-bf5e-9a011b157ec4",
+   "note": ""
+  },
+  {
+   "company": "Sanofi",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-09",
+   "days_until": -46,
+   "status": "open",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864636",
    "note": ""
   },
   {
@@ -7494,20 +7522,6 @@
    "note": ""
   },
   {
-   "company": "Sanofi",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-09",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-09",
-   "days_until": -46,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
    "company": "Hunt Oil Company",
    "last_cycle_posted": "",
    "posted_on": "2026-11-10",
@@ -7816,5 +7830,5 @@
    "note": ""
   }
  ],
- "count": 558
+ "count": 559
 }

@@ -7194,9 +7194,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-09",
      "role_ids": [
-      "workday:sanofi:/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Automation-and-Manufacturing-Sys-Swiftwater-PA_R2865046"
+      "workday:sanofi:/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Automation-and-Manufacturing-Sys-Swiftwater-PA_R2865046",
+      "workday:sanofi:/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864636"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -8127,6 +8128,18 @@
       "ashby:telus-digital:8c55d9eb-4e10-44e8-b323-cbc2146b620f",
       "ashby:telus-digital:d3c383b5-6a56-46b6-8c4e-186188b19e1a"
      ]
+    }
+   }
+  },
+  "tepa": {
+   "name": "Tepa",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-03",
+     "role_ids": [
+      "workday:tepa:/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274"
+     ],
+     "count": 1
     }
    }
   },
@@ -9302,5 +9315,5 @@
    }
   }
  },
- "updated_at": "2026-12-25T13:31:50Z"
+ "updated_at": "2026-12-25T19:44:01Z"
 }

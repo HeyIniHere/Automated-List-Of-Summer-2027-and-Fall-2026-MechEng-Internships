@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-24T23:29:12Z</updated>
+  <updated>2026-12-25T05:27:09Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:workable:evolv-technology:D87892FB3B</id>
@@ -326,14 +326,6 @@
     <updated>2026-12-23T17:11:50Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · US MN Minneapolis Office · Python, Java, JavaScript, React, AWS</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:tapestryenergy:8995772002</id>
-    <title>Tapestry: 2027 Intern, Software Engineering (Backend)</title>
-    <link href="https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002"/>
-    <updated>2026-12-23T02:03:43Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY · Python, Java, C++, SQL, Kotlin · H-1B track record: ~52 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2274</id>
@@ -664,14 +656,6 @@
     <summary>Not stated · Hardware · Greenbelt, Maryland · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9061</id>
-    <title>Corsair: Data Scientist Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061"/>
-    <updated>2026-12-18T04:49:24Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL, Pandas, AWS, Azure</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:planetlabs:8458821</id>
     <title>Planet: Intern, Edge AI 🇺🇸</title>
     <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458821"/>
@@ -806,5 +790,21 @@
     <updated>2026-12-17T23:37:19Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · US - OH, Dayton · Python, MATLAB · H-1B track record: ~72 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1</id>
+    <title>Vertex Pharmaceuticals: Summer 2027 Intern, Statistical Programming (Remote) 🛂</title>
+    <link href="https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1"/>
+    <updated>2026-12-17T23:37:19Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Boston, MA · sponsorship: no-sponsorship · H-1B track record: ~171 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:planetlabs:8458485</id>
+    <title>Planet: Intern, Geometric Software Engineer 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458485"/>
+    <updated>2026-12-17T19:39:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Francisco, CA · Python, LLMs, AWS, GCP, Linux · sponsorship: citizens-only</summary>
   </entry>
 </feed>

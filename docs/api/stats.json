@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T18:01:37Z",
- "duration_seconds": 238.2,
+ "generated_at": "2026-12-26T21:41:15Z",
+ "duration_seconds": 95.7,
  "companies_total": 5546,
  "companies_by_source": {
   "greenhouse": 1281,
@@ -16,28 +16,26 @@
   "breezy": 25,
   "eightfold": 1
  },
- "quarantined": 1864,
- "fetched_ok": 3462,
- "fetch_errors": 220,
+ "quarantined": 1941,
+ "fetched_ok": 3443,
+ "fetch_errors": 162,
  "errors_by_source": {
-  "ashby": 13,
-  "workday": 118,
-  "greenhouse": 49,
-  "workable": 31,
-  "rippling": 5,
-  "lever": 4
+  "workday": 83,
+  "lever": 1,
+  "oracle": 1,
+  "greenhouse": 77
  },
- "fetch_success_rate": 0.94,
- "fetch_success_rate_registry": 0.624,
- "snapshots_complete": 3425,
+ "fetch_success_rate": 0.955,
+ "fetch_success_rate_registry": 0.621,
+ "snapshots_complete": 3406,
  "snapshots_partial": 37,
- "roles_matched": 618,
- "dropped_no_year_in_title": 498,
- "dropped_offcycle_by_text": 84,
- "roles_cycle_inferred": 453,
+ "roles_matched": 588,
+ "dropped_no_year_in_title": 455,
+ "dropped_offcycle_by_text": 81,
+ "roles_cycle_inferred": 452,
  "roles_by_source": {
   "amazon": 25,
-  "ashby": 90,
+  "ashby": 89,
   "breezy": 4,
   "eightfold": 1,
   "greenhouse": 289,
@@ -50,24 +48,24 @@
  },
  "roles_by_cycle": {
   "Summer 2027": 1170,
-  "Not stated": 453,
+  "Not stated": 452,
   "Fall 2026": 34
  },
  "roles_by_region": {
-  "US": 1656
+  "US": 1655
  },
  "sponsorship_counts": {
-  "unknown": 1059,
+  "unknown": 1058,
   "citizens-only": 443,
   "offers": 12,
   "no-sponsorship": 142
  },
  "posted_date_coverage": 0.992,
- "enriched_this_run": 23,
- "enrichment_detail_fetches": 22,
- "purged_this_run": 5,
- "new_this_run": 32,
- "open_total": 1656,
+ "enriched_this_run": 0,
+ "enrichment_detail_fetches": 0,
+ "purged_this_run": 0,
+ "new_this_run": 0,
+ "open_total": 1655,
  "detection_latency": {
   "median_minutes": 190.5,
   "p95_minutes": 1062.9,
@@ -76,7 +74,7 @@
   "basis": "roles published in the window with an exact source timestamp"
  },
  "posting_lifetime": {
-  "median_days": 23.0,
-  "sample_size": 2610
+  "median_days": 23,
+  "sample_size": 2611
  }
 }

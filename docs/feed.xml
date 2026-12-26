@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-25T23:50:52Z</updated>
+  <updated>2026-12-26T05:23:46Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:zoll:/job/Chelmsford-MA/Software-Engineering-Intern_R20923</id>
+    <title>ZOLL Medical Corporation: Software Engineering Intern</title>
+    <link href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923"/>
+    <updated>2026-12-26T05:23:40Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Chelmsford, MA</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workable:connectprep:620BFD5091</id>
     <title>ConnectPrep: Data Analyst Internship 🇺🇸</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-17T23:37:19Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · US - OH, Dayton · H-1B track record: ~72 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158</id>
-    <title>Trimble: Mechanical Engineering Intern</title>
-    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · US - OH, Dayton · Python, MATLAB · H-1B track record: ~72 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

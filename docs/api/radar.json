@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:45:22Z",
+ "generated_at": "2026-12-26T18:01:43Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -1275,6 +1275,20 @@
    "days_until": -113,
    "status": "open",
    "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/AI-Automation-Intern---Summer-2027_R202682342",
+   "note": ""
+  },
+  {
+   "company": "ENFOS",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-04",
+   "days_until": -113,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/enfos/jobs/4469165009",
    "note": ""
   },
   {
@@ -3336,6 +3350,20 @@
    "note": ""
   },
   {
+   "company": "Tenet Healthcare",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-05",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-05",
+   "days_until": -51,
+   "status": "open",
+   "url": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291",
+   "note": ""
+  },
+  {
    "company": "Western Alliance",
    "last_cycle_posted": "",
    "posted_on": "2026-11-05",
@@ -3840,6 +3868,20 @@
    "note": ""
   },
   {
+   "company": "E-gineering",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-01",
+   "days_until": -25,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/eginterns/jobs/8770427002",
+   "note": ""
+  },
+  {
    "company": "Moloco",
    "last_cycle_posted": "",
    "posted_on": "2026-12-01",
@@ -4022,6 +4064,20 @@
    "note": ""
   },
   {
+   "company": "Cypherpunk",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-10",
+   "days_until": -16,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5",
+   "note": ""
+  },
+  {
    "company": "Planet",
    "last_cycle_posted": "",
    "posted_on": "2026-12-10",
@@ -4047,6 +4103,20 @@
    "days_until": -16,
    "status": "open",
    "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
+   "note": ""
+  },
+  {
+   "company": "Endeavour",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-16",
+   "days_until": -10,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009",
    "note": ""
   },
   {
@@ -4159,6 +4229,20 @@
    "days_until": -8,
    "status": "open",
    "url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Cybersecurity---Compliance-Intern_R101697",
+   "note": ""
+  },
+  {
+   "company": "Sargent & Lundy",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-21",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-21",
+   "days_until": -5,
+   "status": "open",
+   "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857",
    "note": ""
   },
   {
@@ -5633,20 +5717,6 @@
   },
   {
    "company": "AMCA",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-04",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-04",
-   "days_until": -113,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
-   "company": "ENFOS",
    "last_cycle_posted": "",
    "posted_on": "2026-09-04",
    "precision": "day",
@@ -7830,5 +7900,5 @@
    "note": ""
   }
  ],
- "count": 559
+ "count": 564
 }

@@ -5,8 +5,264 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-26T12:45:22Z</updated>
+  <updated>2026-12-26T18:01:43Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5</id>
+    <title>Cypherpunk: Software Engineering Intern</title>
+    <link href="https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York City · $50 per hour · Rust, TypeScript, Swift, Kotlin</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:eginterns:8770427002</id>
+    <title>E-gineering: Summer 2027 Software Development Intern</title>
+    <link href="https://job-boards.greenhouse.io/eginterns/jobs/8770427002"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Indianapolis, IN · SQL, LLMs, Azure, Docker, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:summer_intern_program:4505575009</id>
+    <title>Endeavour: 2027 Summer BIM &amp; VDC AI Automation Intern</title>
+    <link href="https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · United States (Remote) · Python · H-1B track record: ~17 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:summer_intern_program:4534389009</id>
+    <title>Endeavour: Edged Energy - 2027 Summer Infrastructure Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · United States (Remote) · H-1B track record: ~17 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:summer_intern_program:4469006009</id>
+    <title>Endeavour: Endeavour Infrastructure - 2027 Summer Electrical Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/summer_intern_program/jobs/4469006009"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Raleigh, NC (Hybrid) · H-1B track record: ~17 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:summer_intern_program:4469017009</id>
+    <title>Endeavour: Endeavour Infrastructure - 2027 Summer Mechanical Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/summer_intern_program/jobs/4469017009"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Raleigh, NC (Hybrid) · H-1B track record: ~17 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:summer_intern_program:4534432009</id>
+    <title>Endeavour: Mechatronics Engineer Intern</title>
+    <link href="https://job-boards.greenhouse.io/summer_intern_program/jobs/4534432009"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · United States (Remote) · Python, C++, MATLAB, Git · H-1B track record: ~17 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:enfos:4469165009</id>
+    <title>ENFOS: Software Engineer Intern (Summer 2027)</title>
+    <link href="https://job-boards.greenhouse.io/enfos/jobs/4469165009"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Durham, NC · $50/hr · Python, Java, TypeScript, JavaScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:enfos:4547269009</id>
+    <title>ENFOS: Software Engineer Intern (Summer 2027)</title>
+    <link href="https://job-boards.greenhouse.io/enfos/jobs/4547269009"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Chicago, IL · $50/hr · Python, Java, TypeScript, JavaScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:imanage:4551811009</id>
+    <title>iManage: Applied AI Intern</title>
+    <link href="https://job-boards.greenhouse.io/imanage/jobs/4551811009"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Chicago, United States · Python, PyTorch, LLMs · H-1B track record: ~17 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857</id>
+    <title>Sargent &amp; Lundy: AI &amp; Automation Intern (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Wilmington, DE · Python, PyTorch, TensorFlow, scikit-learn, Pandas · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889</id>
+    <title>Sargent &amp; Lundy: Software Engineer Intern (Summer 2027)</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Chicago, IL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Chicago-IL/Cyber-Security-Intern--Summer-2027-_JR-2026-26192</id>
+    <title>Sargent &amp; Lundy: Cyber Security Intern (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Cyber-Security-Intern--Summer-2027-_JR-2026-26192"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Chicago, IL · SQL, Tableau · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986</id>
+    <title>Sargent &amp; Lundy: AI &amp; Automation Intern (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL · Python, PyTorch, TensorFlow, scikit-learn, Pandas · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26618</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Nuclear (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26618"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Englewood, CO · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-25856-1</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Nuclear (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-25856-1"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Englewood, CO · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Minneapolis-MN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26620</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Nuclear (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Minneapolis-MN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26620"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Minneapolis, MN · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Minneapolis-MN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27174</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Nuclear (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Minneapolis-MN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27174"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Minneapolis, MN · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Richland-WA/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27200</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Nuclear (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Richland-WA/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27200"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Richland, WA · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Chicago-IL/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27169</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Nuclear (Summer 2027)</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27169"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Chicago, IL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Pittsburgh-PA/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27201</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Nuclear (Summer 2027)</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Pittsburgh-PA/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27201"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Pittsburgh, PA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Warrenville-IL/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-28669</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Nuclear (Summer 2027)</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Warrenville-IL/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-28669"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Warrenville, IL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Wilmington-DE/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-25801</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Nuclear (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-25801"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Wilmington, DE · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Charlotte-NC/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26454</id>
+    <title>Sargent &amp; Lundy: Structural Engineering Intern - Nuclear (Summer 2027)</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Charlotte-NC/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26454"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Charlotte, NC</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Chattanooga-TN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26522</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Nuclear (Summer 2027)</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chattanooga-TN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26522"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Chattanooga, TN</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Wilmington-DE/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26572</id>
+    <title>Sargent &amp; Lundy: Structural Engineering Intern - Nuclear (Summer 2027)</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26572"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Wilmington, DE</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Chattanooga-TN/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26573</id>
+    <title>Sargent &amp; Lundy: Structural Engineering Intern - Nuclear (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chattanooga-TN/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26573"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Chattanooga, TN · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Englewood-CO/Structural-Engineering-Intern---Oil---Gas--Summer-2027-_JR-2026-26738</id>
+    <title>Sargent &amp; Lundy: Structural Engineering Intern - Oil &amp; Gas (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Structural-Engineering-Intern---Oil---Gas--Summer-2027-_JR-2026-26738"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Englewood, CO · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Oil---Gas--Summer-2027-_JR-2026-25990-1</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Oil &amp; Gas (Summer 2027) 🛂</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Mechanical-Engineering-Intern---Oil---Gas--Summer-2027-_JR-2026-25990-1"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Englewood, CO · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Energy---Industrial--Summer-2027-_JR-2026-27068</id>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Energy &amp; Industrial (Summer 2027)</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Mechanical-Engineering-Intern---Energy---Industrial--Summer-2027-_JR-2026-27068"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Englewood, CO</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:sargentlundy:/job/Chicago-IL/Energy-Consulting-Intern---Mechanical--Summer-2027-_JR-2026-26802</id>
+    <title>Sargent &amp; Lundy: Energy Consulting Intern - Mechanical (Summer 2027)</title>
+    <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Energy-Consulting-Intern---Mechanical--Summer-2027-_JR-2026-26802"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Chicago, IL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eodr.fa.us2.oraclecloud.com:2603028291</id>
+    <title>Tenet Healthcare: Data Engineer Intern  – Summer 2027 – Onsite in Dallas, TX</title>
+    <link href="https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291"/>
+    <updated>2026-12-26T18:01:37Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Dallas, TX, United States · Python, SQL</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:zoll:/job/Chelmsford-MA/Software-Engineering-Intern_R20923</id>
     <title>ZOLL Medical Corporation: Software Engineering Intern</title>
@@ -550,261 +806,5 @@
     <updated>2026-12-18T21:48:30Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · New York · Python, SQL, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:ambiqmicroinc:4469944009</id>
-    <title>Ambiq: MCU Software Security Summer Intern 🛂</title>
-    <link href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009"/>
-    <updated>2026-12-18T21:48:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Austin, Texas, United States · Python · sponsorship: no-sponsorship · H-1B track record: ~11 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:tanium:8176472</id>
-    <title>Tanium: AI Data Scientist Intern - Summer 2027 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/tanium/jobs/8176472"/>
-    <updated>2026-12-18T21:48:30Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Durham, NC (Hybrid); Emeryville, CA (Hybrid) · Python, PyTorch, TensorFlow, scikit-learn, Pandas · sponsorship: citizens-only · H-1B track record: ~11 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:evolv-technology:164E81E772</id>
-    <title>Evolve Technology: Front-End Software Engineering Intern (Summer 27')</title>
-    <link href="https://apply.workable.com/evolv-technology/j/164E81E772/"/>
-    <updated>2026-12-18T21:48:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Waltham, Massachusetts, United States · $20–$27/hr · TypeScript, React, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:intuitivemachines:/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639</id>
-    <title>Intuitivemachines: Intern, V&amp;V Infrastructure 🇺🇸</title>
-    <link href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639"/>
-    <updated>2026-12-18T21:48:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · San Jose, CA · Python, Java, C++, Linux · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:braze:8494675</id>
-    <title>Braze: Application Security Intern</title>
-    <link href="https://job-boards.greenhouse.io/braze/jobs/8494675"/>
-    <updated>2026-12-18T17:40:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · New York City · $60/hr · Python, Java, TypeScript, JavaScript, Kotlin · H-1B track record: ~21 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:gofundme:8380612</id>
-    <title>GoFundMe: Infrastructure Security Intern (2027)</title>
-    <link href="https://job-boards.greenhouse.io/gofundme/jobs/8380612"/>
-    <updated>2026-12-18T17:40:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · San Francisco, CA · Python, AWS, GCP, Azure, Linux · H-1B track record: ~11 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488</id>
-    <title>GM financial: Intern - Data Engineer</title>
-    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488"/>
-    <updated>2026-12-18T17:40:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Fort Worth, TX, United States · Python, Java, C++, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496</id>
-    <title>GM financial: Intern - Software Development Engineer</title>
-    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496"/>
-    <updated>2026-12-18T17:40:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Irving, TX, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Veolia:744000167701749</id>
-    <title>Veolia: Manufacturing Software Engineer Intern 🛂</title>
-    <link href="https://jobs.smartrecruiters.com/Veolia/744000167701749"/>
-    <updated>2026-12-18T17:40:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Boulder, CO, United States · Python, Java, C#, SQL, Git · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397</id>
-    <title>Copart: Software Engineer Intern</title>
-    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397"/>
-    <updated>2026-12-18T17:40:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Dallas, TX - Headquarters · Java, JavaScript, SQL, Angular, Spring · H-1B track record: ~83 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:umb:/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1</id>
-    <title>UMB: Data Product Management Intern</title>
-    <link href="https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1"/>
-    <updated>2026-12-18T17:40:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Kansas City MO</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9045</id>
-    <title>Corsair: AI &amp; Automation Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9045"/>
-    <updated>2026-12-18T11:05:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9068</id>
-    <title>Corsair: AI &amp; Automation Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068"/>
-    <updated>2026-12-18T11:05:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9069</id>
-    <title>Corsair: Software Engineering Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069"/>
-    <updated>2026-12-18T11:05:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · C++, TypeScript</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9079</id>
-    <title>Corsair: Data Scientist Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079"/>
-    <updated>2026-12-18T11:05:04Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL, PyTorch, TensorFlow, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:trinzic:/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124</id>
-    <title>Trinzic: Mechanical Engineer Summer Intern 🇺🇸</title>
-    <link href="https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Greenbelt-Maryland/Mechanical-Engineer-Summer-Intern_R3002124"/>
-    <updated>2026-12-18T11:05:04Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Greenbelt, Maryland · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:planetlabs:8458821</id>
-    <title>Planet: Intern, Edge AI 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/planetlabs/jobs/8458821"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, LLMs, Computer Vision, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:prophet:4765482005</id>
-    <title>Prophet: Software Engineer Intern — AI Foundry &amp; Digital Growth</title>
-    <link href="https://job-boards.greenhouse.io/prophet/jobs/4765482005"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · New York · Python, TypeScript, SQL, LLMs, React</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:schonfeld:8498389</id>
-    <title>Schonfeld: 2027 Software Engineering Intern</title>
-    <link href="https://job-boards.greenhouse.io/schonfeld/jobs/8498389"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Greenwich, Connecticut, United States · C#, SQL · H-1B track record: ~41 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:thenewyorktimes:4765079005</id>
-    <title>The New York Times: Cybersecurity Intern</title>
-    <link href="https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · New York, NY · LLMs · H-1B track record: ~52 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Eurofins:744000167759530</id>
-    <title>Eurofins: Facilities Intern (Mechanical Systems &amp; Preventive Maintenance)</title>
-    <link href="https://jobs.smartrecruiters.com/Eurofins/744000167759530"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Lancaster, PA, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:cibc:/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1</id>
-    <title>CIBC: 2027 Summer Intern  Data Science and Reporting</title>
-    <link href="https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL · H-1B track record: ~17 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:motorolasolutions:/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839</id>
-    <title>Motorola: Software System Technologist Intern (Summer 2027 Internship) 🇺🇸</title>
-    <link href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Chicago, IL · sponsorship: citizens-only · H-1B track record: ~191 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:motorolasolutions:/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024</id>
-    <title>Motorola: Data Scientist Intern (Summer 2027 Internship Program) 🛂</title>
-    <link href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Schaumburg, IL · sponsorship: no-sponsorship · H-1B track record: ~191 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:motorolasolutions:/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446</id>
-    <title>Motorola: Software Development Intern - Summer 2027 Internship</title>
-    <link href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Utah Remote Work · Java, C#, AWS, Azure · H-1B track record: ~191 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:trimble:/job/US---CO-Westminster/Product-Management-Intern_R58192-1</id>
-    <title>Trimble: Product Management Intern 🛂</title>
-    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · US - CO, Westminster · sponsorship: no-sponsorship · H-1B track record: ~72 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:trimble:/job/US---CO-Westminster/Product-Management-Intern_R58295</id>
-    <title>Trimble: Product Management Intern 🛂</title>
-    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · US - CO, Westminster · sponsorship: no-sponsorship · H-1B track record: ~72 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:trimble:/job/US---CO-Westminster/Product-Management-Intern_R58296</id>
-    <title>Trimble: Product Management Intern</title>
-    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · US - CO, Westminster · H-1B track record: ~72 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:trimble:/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077</id>
-    <title>Trimble: Software Testing Engineer Intern 🛂</title>
-    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · US - CO, Westminster · Python, SQL · sponsorship: no-sponsorship · H-1B track record: ~72 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163</id>
-    <title>Trimble: Firmware Engineering Intern</title>
-    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · US - OH, Dayton · Python, C++, Git · H-1B track record: ~72 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763</id>
-    <title>Trimble: Hardware/Software Test Engineer Intern 🛂</title>
-    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · US - OH, Dayton · Python, MATLAB · sponsorship: no-sponsorship · H-1B track record: ~72 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910</id>
-    <title>Trimble: Mechanical Engineering Co-Op</title>
-    <link href="https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910"/>
-    <updated>2026-12-17T23:37:19Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · US - OH, Dayton · H-1B track record: ~72 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

@@ -2161,6 +2161,18 @@
     }
    }
   },
+  "cypherpunk": {
+   "name": "Cypherpunk",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-10",
+     "role_ids": [
+      "ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5"
+     ],
+     "count": 1
+    }
+   }
+  },
   "danaher": {
    "name": "Danaher Corporation",
    "cycles": {
@@ -2496,6 +2508,18 @@
     }
    }
   },
+  "e gineering": {
+   "name": "E-gineering",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-01",
+     "role_ids": [
+      "greenhouse:eginterns:8770427002"
+     ],
+     "count": 1
+    }
+   }
+  },
   "elanco": {
    "name": "Elanco",
    "cycles": {
@@ -2565,15 +2589,32 @@
     }
    }
   },
+  "endeavour": {
+   "name": "Endeavour",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "greenhouse:summer_intern_program:4469006009",
+      "greenhouse:summer_intern_program:4469017009",
+      "greenhouse:summer_intern_program:4505575009",
+      "greenhouse:summer_intern_program:4534389009"
+     ],
+     "count": 4
+    }
+   }
+  },
   "enfos": {
    "name": "ENFOS",
    "cycles": {
     "Summer 2027": {
      "first_posted": "2026-09-04",
      "role_ids": [
+      "greenhouse:enfos:4469165009",
+      "greenhouse:enfos:4547269009",
       "workable:enfos-inc:CA15908E0A"
      ],
-     "count": 1
+     "count": 3
     }
    }
   },
@@ -7201,6 +7242,38 @@
     }
    }
   },
+  "sargent lundy": {
+   "name": "Sargent & Lundy",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-21",
+     "role_ids": [
+      "workday:sargentlundy:/job/Charlotte-NC/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26454",
+      "workday:sargentlundy:/job/Chattanooga-TN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26522",
+      "workday:sargentlundy:/job/Chattanooga-TN/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26573",
+      "workday:sargentlundy:/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986",
+      "workday:sargentlundy:/job/Chicago-IL/Cyber-Security-Intern--Summer-2027-_JR-2026-26192",
+      "workday:sargentlundy:/job/Chicago-IL/Energy-Consulting-Intern---Mechanical--Summer-2027-_JR-2026-26802",
+      "workday:sargentlundy:/job/Chicago-IL/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27169",
+      "workday:sargentlundy:/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889",
+      "workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Energy---Industrial--Summer-2027-_JR-2026-27068",
+      "workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-25856-1",
+      "workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26618",
+      "workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Oil---Gas--Summer-2027-_JR-2026-25990-1",
+      "workday:sargentlundy:/job/Englewood-CO/Structural-Engineering-Intern---Oil---Gas--Summer-2027-_JR-2026-26738",
+      "workday:sargentlundy:/job/Minneapolis-MN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26620",
+      "workday:sargentlundy:/job/Minneapolis-MN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27174",
+      "workday:sargentlundy:/job/Pittsburgh-PA/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27201",
+      "workday:sargentlundy:/job/Richland-WA/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27200",
+      "workday:sargentlundy:/job/Warrenville-IL/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-28669",
+      "workday:sargentlundy:/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857",
+      "workday:sargentlundy:/job/Wilmington-DE/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-25801",
+      "workday:sargentlundy:/job/Wilmington-DE/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26572"
+     ],
+     "count": 21
+    }
+   }
+  },
   "saronic": {
    "name": "Saronic",
    "cycles": {
@@ -8128,6 +8201,18 @@
       "ashby:telus-digital:8c55d9eb-4e10-44e8-b323-cbc2146b620f",
       "ashby:telus-digital:d3c383b5-6a56-46b6-8c4e-186188b19e1a"
      ]
+    }
+   }
+  },
+  "tenet healthcare": {
+   "name": "Tenet Healthcare",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-05",
+     "role_ids": [
+      "oracle:eodr.fa.us2.oraclecloud.com:2603028291"
+     ],
+     "count": 1
     }
    }
   },
@@ -9315,5 +9400,5 @@
    }
   }
  },
- "updated_at": "2026-12-26T12:45:15Z"
+ "updated_at": "2026-12-26T18:01:37Z"
 }

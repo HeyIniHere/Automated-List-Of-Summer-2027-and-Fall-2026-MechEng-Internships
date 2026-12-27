@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-27T16:00:02Z</updated>
+  <updated>2026-12-27T20:34:20Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:ashby:clera:07b5eb62-a8b8-418e-87a3-b18a9201b20a</id>
+    <title>Clera: Product Engineer Intern, Mobile</title>
+    <link href="https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a"/>
+    <updated>2026-12-27T20:34:14Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · United States · $4K – $8K per month · TypeScript, Swift, Kotlin</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:clear:8507036</id>
     <title>CLEAR: Conversational AI &amp; Member Experience Intern</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-22T01:17:58Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, PyTorch, Computer Vision</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb</id>
-    <title>Centerfield: Software Engineer Intern (6-Month)</title>
-    <link href="https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb"/>
-    <updated>2026-12-21T18:51:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Los Angeles, California · $30 per hour · C#, JavaScript, SQL, React, Node.js · H-1B track record: ~12 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

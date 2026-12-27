@@ -1,9 +1,34 @@
 {
- "generated_at": "2026-12-27T16:00:02Z",
+ "generated_at": "2026-12-27T20:34:20Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1653,
+ "count": 1654,
  "jobs": [
+  {
+   "id": "ashby:clera:07b5eb62-a8b8-418e-87a3-b18a9201b20a",
+   "company": "Clera",
+   "title": "Product Engineer Intern, Mobile",
+   "season": "Not stated",
+   "seasons": null,
+   "season_inferred": true,
+   "category": "Software",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a",
+   "posted_at": "2026-12-27T17:14:40.276+00:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-27T20:34:14Z",
+   "sponsorship": "unknown",
+   "salary": "$4K – $8K per month",
+   "skills": [
+    "TypeScript",
+    "Swift",
+    "Kotlin"
+   ],
+   "source": "ashby",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
   {
    "id": "greenhouse:clear:8507036",
    "company": "CLEAR",

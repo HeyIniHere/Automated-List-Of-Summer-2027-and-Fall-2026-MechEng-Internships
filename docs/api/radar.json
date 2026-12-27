@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:49:57Z",
+ "generated_at": "2026-12-27T16:00:02Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -617,20 +617,6 @@
    "days_until": -128,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002",
-   "note": ""
-  },
-  {
-   "company": "Brunswick",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-24",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-24",
-   "days_until": -125,
-   "status": "open",
-   "url": "https://brunswick.wd1.myworkdayjobs.com/search/job/Brownsburg-IN/Mercury-Marine--Industrial-Engineer-Intern_JR-051584",
    "note": ""
   },
   {
@@ -3504,20 +3490,6 @@
    "note": ""
   },
   {
-   "company": "Beli",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-10",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-10",
-   "days_until": -47,
-   "status": "open",
-   "url": "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027",
-   "note": ""
-  },
-  {
    "company": "Entegris",
    "last_cycle_posted": "",
    "posted_on": "2026-11-10",
@@ -3654,7 +3626,7 @@
    "expected": "2026-11-13",
    "days_until": -44,
    "status": "open",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1",
    "note": ""
   },
   {
@@ -5241,6 +5213,20 @@
   },
   {
    "company": "BNY",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-24",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-24",
+   "days_until": -125,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Brunswick",
    "last_cycle_posted": "",
    "posted_on": "2026-08-24",
    "precision": "day",
@@ -7587,6 +7573,20 @@
    "source": "engine",
    "expected": "2026-11-08",
    "days_until": -49,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Beli",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-10",
+   "days_until": -47,
    "status": "dropped",
    "url": "",
    "note": ""

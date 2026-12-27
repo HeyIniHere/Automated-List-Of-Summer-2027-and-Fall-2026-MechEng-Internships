@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-27T08:49:57Z</updated>
+  <updated>2026-12-27T16:00:02Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
-  <entry>
-    <id>urn:intern-engine:workday:bloomberg:/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846</id>
-    <title>Bloomberg Industry Group: Engineering Intern - AI Enablement</title>
-    <link href="https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846"/>
-    <updated>2026-12-27T08:49:52Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Arlington, VA - 1801 S Bell (INDG)</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:clear:8507036</id>
     <title>CLEAR: Conversational AI &amp; Member Experience Intern</title>
@@ -22,6 +14,14 @@
     <updated>2026-12-27T08:49:52Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · New York, New York, United States · $26/hr · LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bloomberg:/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846</id>
+    <title>Bloomberg Industry Group: Engineering Intern - AI Enablement</title>
+    <link href="https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846"/>
+    <updated>2026-12-27T08:49:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Arlington, VA - 1801 S Bell (INDG)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:gi:/job/CA--ON--Toronto---25-King-Street-West/Intern--Mechanical-Designer_6606</id>
@@ -48,6 +48,14 @@
     <summary>Summer 2027 · Hardware · US | MO | St. Louis - 6 South Old Orchard · $23–$28/hr</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:workday:invenergyllc:/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1</id>
+    <title>Invenergy: Intern, Applied AI (Enterprise Analytics &amp; AI)</title>
+    <link href="https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1"/>
+    <updated>2026-12-27T08:49:52Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Chicago, IL</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:workday:invenergyllc:/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1</id>
     <title>Invenergy: Intern, Electrical Engineering (Thermal)</title>
     <link href="https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1"/>
@@ -56,12 +64,28 @@
     <summary>Not stated · Hardware · Chicago, IL</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:invenergyllc:/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1</id>
-    <title>Invenergy: Intern, Applied AI (Enterprise Analytics &amp; AI)</title>
-    <link href="https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1"/>
+    <id>urn:intern-engine:workday:statestreet:/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1</id>
+    <title>State Street: Software Engineering Intern - Full-time Internship (Jan - June 2027)</title>
+    <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1"/>
     <updated>2026-12-27T08:49:52Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Chicago, IL</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Boston, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:statestreet:/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272</id>
+    <title>State Street: Software Engineering Intern - Full-time Internship (Jan - June 2027)</title>
+    <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272"/>
+    <updated>2026-12-27T08:49:52Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Boston, Massachusetts · $41.6k–$65k/yr · Python, Java, C++, JavaScript, React · H-1B track record: ~540 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:statestreet:/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232</id>
+    <title>State Street: Full Stack Development Intern, Full-time Internship (Jan - June 2027)</title>
+    <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232"/>
+    <updated>2026-12-27T08:49:52Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Quincy, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:statestreet:/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234</id>
@@ -80,14 +104,6 @@
     <summary>Summer 2027 · Software · Quincy, Massachusetts · $41.6k–$65k/yr · Java, C++, C#, JavaScript, LLMs · H-1B track record: ~540 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:statestreet:/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238</id>
-    <title>State Street: Software Engineering Intern - Full-time Internship (Jan - June 2027)</title>
-    <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238"/>
-    <updated>2026-12-27T08:49:52Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Quincy, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:workday:statestreet:/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237</id>
     <title>State Street: Software Engineering Intern - Full-time Internship (Jan - June 2027)</title>
     <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237"/>
@@ -96,28 +112,12 @@
     <summary>Summer 2027 · Software · Quincy, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workday:statestreet:/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232</id>
-    <title>State Street: Full Stack Development Intern, Full-time Internship (Jan - June 2027)</title>
-    <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232"/>
+    <id>urn:intern-engine:workday:statestreet:/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238</id>
+    <title>State Street: Software Engineering Intern - Full-time Internship (Jan - June 2027)</title>
+    <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238"/>
     <updated>2026-12-27T08:49:52Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Quincy, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:statestreet:/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1</id>
-    <title>State Street: Software Engineering Intern - Full-time Internship (Jan - June 2027)</title>
-    <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1"/>
-    <updated>2026-12-27T08:49:52Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Boston, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:statestreet:/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272</id>
-    <title>State Street: Software Engineering Intern - Full-time Internship (Jan - June 2027)</title>
-    <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272"/>
-    <updated>2026-12-27T08:49:52Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Boston, Massachusetts · $41.6k–$65k/yr · Python, Java, C++, JavaScript, React · H-1B track record: ~540 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5</id>

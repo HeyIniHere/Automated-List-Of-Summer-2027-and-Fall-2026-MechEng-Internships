@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:20:07Z",
+ "generated_at": "2026-12-27T08:49:57Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -4288,6 +4288,20 @@
    "note": ""
   },
   {
+   "company": "CLEAR",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-26",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+   "note": ""
+  },
+  {
    "company": "APEX Analytix",
    "last_cycle_posted": "",
    "posted_on": "",
@@ -7900,5 +7914,5 @@
    "note": ""
   }
  ],
- "count": 564
+ "count": 565
 }

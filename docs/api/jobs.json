@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T00:54:27Z",
+ "generated_at": "2026-12-28T07:55:33Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1653,
+ "count": 1652,
  "jobs": [
   {
    "id": "oracle:ekcf.fa.us6.oraclecloud.com:8262",
@@ -5403,27 +5403,6 @@
    "skills": null,
    "source": "workday",
    "h1b_approvals": 58,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "workday:statestreet:/job/Princeton-New-Jersey/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235",
-   "company": "State Street",
-   "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Princeton, New Jersey",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235",
-   "posted_at": "2026-12-07T00:00:00Z",
-   "posted_at_source": "relative_derived",
-   "first_seen_at": "2026-12-14T22:19:59Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": null,
-   "source": "workday",
-   "h1b_approvals": 540,
    "program": "Internship",
    "remote": false
   },

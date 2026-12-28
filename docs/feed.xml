@@ -5,8 +5,40 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-28T07:55:32Z</updated>
+  <updated>2026-12-28T18:50:25Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009490</id>
+    <title>Stantec: Mechanical Engineering Intern - Buildings (Summer 2027)</title>
+    <link href="https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009490"/>
+    <updated>2026-12-28T18:50:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Denver, CO, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009491</id>
+    <title>Stantec: Mechanical Engineering Intern - Buildings (Summer 2027)</title>
+    <link href="https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009491"/>
+    <updated>2026-12-28T18:50:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Phoenix, AZ, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009492</id>
+    <title>Stantec: Mechanical Engineering Intern - Buildings (Summer 2027)</title>
+    <link href="https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009492"/>
+    <updated>2026-12-28T18:50:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Boise, ID, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101586</id>
+    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586"/>
+    <updated>2026-12-28T18:50:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Boston, MA, United States</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:oracle:ekcf.fa.us6.oraclecloud.com:8262</id>
     <title>Powell: Mechanical Engineering Intern 🛂</title>
@@ -76,16 +108,16 @@
     <title>Invenergy: Intern, Applied AI (Enterprise Analytics &amp; AI)</title>
     <link href="https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1"/>
     <updated>2026-12-27T08:49:52Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Chicago, IL</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL · Python, LLMs, Azure</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:invenergyllc:/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1</id>
     <title>Invenergy: Intern, Electrical Engineering (Thermal)</title>
     <link href="https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1"/>
     <updated>2026-12-27T08:49:52Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Chicago, IL</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Chicago, IL</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:statestreet:/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1</id>
@@ -774,37 +806,5 @@
     <updated>2026-12-22T16:38:26Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Boston, MA, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000168532854</id>
-    <title>Bosch: Software Engineering Intern – Agentic AI Platform</title>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000168532854"/>
-    <updated>2026-12-22T16:38:26Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, LLMs, Kubernetes, Docker, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000168572679</id>
-    <title>Intuitive Surgical: Computer Vision Software Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000168572679"/>
-    <updated>2026-12-22T16:38:26Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, C++, PyTorch, TensorFlow, Computer Vision · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:bgeinc:5517440008</id>
-    <title>BGE: KATY - Structural Engineering - Transportation, Internship</title>
-    <link href="https://job-boards.greenhouse.io/bgeinc/jobs/5517440008"/>
-    <updated>2026-12-22T01:17:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · 23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:bgeinccampus:5517439008</id>
-    <title>BGE: KATY - Structural Engineering - Transportation, Internship</title>
-    <link href="https://job-boards.greenhouse.io/bgeinccampus/jobs/5517439008"/>
-    <updated>2026-12-22T01:17:58Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · 23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494</summary>
   </entry>
 </feed>

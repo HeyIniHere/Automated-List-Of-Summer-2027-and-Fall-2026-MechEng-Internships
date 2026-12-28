@@ -4132,6 +4132,19 @@
     }
    }
   },
+  "invenergy": {
+   "name": "Invenergy",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "workday:invenergyllc:/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1",
+      "workday:invenergyllc:/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1"
+     ],
+     "count": 2
+    }
+   }
+  },
   "inversion space": {
    "name": "Inversion Space",
    "cycles": {
@@ -7882,9 +7895,12 @@
       "oracle:hdhl.fa.us6.oraclecloud.com:1009203",
       "oracle:hdhl.fa.us6.oraclecloud.com:1009204",
       "oracle:hdhl.fa.us6.oraclecloud.com:1009205",
-      "oracle:hdhl.fa.us6.oraclecloud.com:1009441"
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009441",
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009490",
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009491",
+      "oracle:hdhl.fa.us6.oraclecloud.com:1009492"
      ],
-     "count": 58
+     "count": 61
     }
    }
   },
@@ -9180,6 +9196,7 @@
      "role_ids": [
       "oracle:emit.fa.ca3.oraclecloud.com:100518",
       "oracle:emit.fa.ca3.oraclecloud.com:101249",
+      "oracle:emit.fa.ca3.oraclecloud.com:101586",
       "oracle:emit.fa.ca3.oraclecloud.com:101688",
       "oracle:emit.fa.ca3.oraclecloud.com:101862",
       "oracle:emit.fa.ca3.oraclecloud.com:93468",
@@ -9245,7 +9262,7 @@
       "oracle:emit.fa.ca3.oraclecloud.com:99351",
       "oracle:emit.fa.ca3.oraclecloud.com:99759"
      ],
-     "count": 66
+     "count": 67
     }
    }
   },
@@ -9422,5 +9439,5 @@
    }
   }
  },
- "updated_at": "2026-12-28T07:55:25Z"
+ "updated_at": "2026-12-28T18:50:20Z"
 }

@@ -5,8 +5,56 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-28T18:50:25Z</updated>
+  <updated>2026-12-29T02:20:07Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:greenhouse:codalinc:5520773008</id>
+    <title>Codal: Full Stack Software Engineer Intern - Summer 2027 Internship</title>
+    <link href="http://codal.jobs?gh_jid=5520773008"/>
+    <updated>2026-12-29T02:19:59Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Chicago, IL · Python, JavaScript, SQL, LLMs, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9</id>
+    <title>Cologix: Data Center AI and Software Development Intern 🛂</title>
+    <link href="https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9"/>
+    <updated>2026-12-29T02:19:59Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Columbus, OH · 23 USD/hr · Python, SQL, LLMs, Git · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8</id>
+    <title>Institute of Foundation Models: AI Research Intern - Product</title>
+    <link href="https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8"/>
+    <updated>2026-12-29T02:19:59Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA · 100,000–140,000 USD/yr · Python, C++, PyTorch, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2382</id>
+    <title>Legrand: Mechanical Engineer Intern</title>
+    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2382"/>
+    <updated>2026-12-29T02:19:59Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Concord, NC, United States · $19–$25/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100613</id>
+    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613"/>
+    <updated>2026-12-29T02:19:59Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · San Diego, CA, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101586</id>
+    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586"/>
+    <updated>2026-12-28T18:50:20Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Boston, MA, United States</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009490</id>
     <title>Stantec: Mechanical Engineering Intern - Buildings (Summer 2027)</title>
@@ -30,14 +78,6 @@
     <updated>2026-12-28T18:50:20Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Hardware · Boise, ID, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101586</id>
-    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586"/>
-    <updated>2026-12-28T18:50:20Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Boston, MA, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:ekcf.fa.us6.oraclecloud.com:8262</id>
@@ -648,14 +688,6 @@
     <summary>Summer 2027 · Software · 665 Clyde Avenue, Mountain View,  CA, USA · Python, TypeScript, JavaScript · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101862</id>
-    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101862"/>
-    <updated>2026-12-23T22:46:48Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Milwaukee, WI, United States</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:smartrecruiters:Wavestone1:744000168797987</id>
     <title>Wavestone: Internship Summer 2027 - Undergraduate Level  (Cybersecurity) 🛂</title>
     <link href="https://jobs.smartrecruiters.com/Wavestone1/744000168797987"/>
@@ -774,37 +806,5 @@
     <updated>2026-12-23T17:11:50Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · US MN Minneapolis Office · Python, Java, JavaScript, React, AWS</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2274</id>
-    <title>Savannah River National Laboratory: Global Security Software Engineer ASPIRE Undergraduate Intern</title>
-    <link href="https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274"/>
-    <updated>2026-12-22T21:53:00Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Security · Aiken, SC, United States · Python, Java, C++, C#, JavaScript</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:radiancetech:/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631</id>
-    <title>Radiance Technologies: Mechanical Engineer Intern 🇺🇸</title>
-    <link href="https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631"/>
-    <updated>2026-12-22T21:53:00Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Huntsville, AL · MATLAB · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:echo:4552580009</id>
-    <title>Echo Neurotechnologies: ML Intern</title>
-    <link href="https://job-boards.greenhouse.io/echo/jobs/4552580009"/>
-    <updated>2026-12-22T16:38:26Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · San Francisco, CA · Python, PyTorch</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009441</id>
-    <title>Stantec: Transportation Planning Intern/Co-op - Infrastructure (Summer 2027)</title>
-    <link href="https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441"/>
-    <updated>2026-12-22T16:38:26Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Boston, MA, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

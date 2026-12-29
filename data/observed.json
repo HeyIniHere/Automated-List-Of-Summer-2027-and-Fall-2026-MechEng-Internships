@@ -1884,6 +1884,18 @@
     }
    }
   },
+  "codal": {
+   "name": "Codal",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-28",
+     "role_ids": [
+      "greenhouse:codalinc:5520773008"
+     ],
+     "count": 1
+    }
+   }
+  },
   "cohesity": {
    "name": "Cohesity",
    "cycles": {
@@ -1910,6 +1922,18 @@
       "greenhouse:coinbase:8415869"
      ],
      "count": 6
+    }
+   }
+  },
+  "cologix": {
+   "name": "Cologix",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-28",
+     "role_ids": [
+      "lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9"
+     ],
+     "count": 1
     }
    }
   },
@@ -9195,6 +9219,7 @@
      "first_posted": "2026-08-20",
      "role_ids": [
       "oracle:emit.fa.ca3.oraclecloud.com:100518",
+      "oracle:emit.fa.ca3.oraclecloud.com:100613",
       "oracle:emit.fa.ca3.oraclecloud.com:101249",
       "oracle:emit.fa.ca3.oraclecloud.com:101586",
       "oracle:emit.fa.ca3.oraclecloud.com:101688",
@@ -9262,7 +9287,7 @@
       "oracle:emit.fa.ca3.oraclecloud.com:99351",
       "oracle:emit.fa.ca3.oraclecloud.com:99759"
      ],
-     "count": 67
+     "count": 68
     }
    }
   },
@@ -9439,5 +9464,5 @@
    }
   }
  },
- "updated_at": "2026-12-28T18:50:20Z"
+ "updated_at": "2026-12-29T02:19:59Z"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:41:49Z",
+ "generated_at": "2026-12-29T18:43:39Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -840,7 +840,7 @@
    "expected": "2026-08-28",
    "days_until": -123,
    "status": "open",
-   "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009204",
+   "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008180",
    "note": ""
   },
   {
@@ -981,6 +981,20 @@
    "days_until": -120,
    "status": "open",
    "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165",
+   "note": ""
+  },
+  {
+   "company": "ALTREN AI",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-01",
+   "days_until": -119,
+   "status": "open",
+   "url": "https://apply.workable.com/altrenai/j/AC536E5EE2/",
    "note": ""
   },
   {
@@ -3445,6 +3459,20 @@
    "days_until": -49,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910324002",
+   "note": ""
+  },
+  {
+   "company": "Beli",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-10",
+   "days_until": -49,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b",
    "note": ""
   },
   {
@@ -7620,20 +7648,6 @@
    "note": ""
   },
   {
-   "company": "Beli",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-10",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-10",
-   "days_until": -49,
-   "status": "dropped",
-   "url": "",
-   "note": ""
-  },
-  {
    "company": "Hunt Oil Company",
    "last_cycle_posted": "",
    "posted_on": "2026-11-10",
@@ -7956,5 +7970,5 @@
    "note": ""
   }
  ],
- "count": 568
+ "count": 569
 }

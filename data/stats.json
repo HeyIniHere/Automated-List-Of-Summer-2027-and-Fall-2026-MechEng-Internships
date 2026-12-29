@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T02:19:59Z",
-  "duration_seconds": 275.9,
+  "generated_at": "2026-12-29T10:41:42Z",
+  "duration_seconds": 138.8,
   "companies_total": 5551,
   "companies_by_source": {
     "greenhouse": 1282,
@@ -16,31 +16,29 @@
     "breezy": 25,
     "eightfold": 1
   },
-  "quarantined": 1473,
-  "fetched_ok": 3518,
-  "fetch_errors": 560,
+  "quarantined": 1841,
+  "fetched_ok": 3525,
+  "fetch_errors": 185,
   "errors_by_source": {
-    "workday": 374,
-    "greenhouse": 55,
-    "rippling": 3,
-    "lever": 40,
-    "ashby": 56,
-    "workable": 32
+    "workday": 161,
+    "lever": 1,
+    "workable": 4,
+    "greenhouse": 19
   },
-  "fetch_success_rate": 0.863,
-  "fetch_success_rate_registry": 0.634,
-  "snapshots_complete": 3482,
+  "fetch_success_rate": 0.95,
+  "fetch_success_rate_registry": 0.635,
+  "snapshots_complete": 3489,
   "snapshots_partial": 36,
-  "roles_matched": 586,
-  "dropped_no_year_in_title": 497,
-  "dropped_offcycle_by_text": 85,
+  "roles_matched": 590,
+  "dropped_no_year_in_title": 492,
+  "dropped_offcycle_by_text": 87,
   "roles_cycle_inferred": 438,
   "roles_by_source": {
     "amazon": 25,
-    "ashby": 88,
+    "ashby": 87,
     "breezy": 2,
     "eightfold": 1,
-    "greenhouse": 284,
+    "greenhouse": 283,
     "lever": 65,
     "oracle": 38,
     "rippling": 9,
@@ -49,25 +47,25 @@
     "workday": 979
   },
   "roles_by_cycle": {
-    "Summer 2027": 1180,
+    "Summer 2027": 1178,
     "Not stated": 438,
     "Fall 2026": 34
   },
   "roles_by_region": {
-    "US": 1651
+    "US": 1649
   },
   "sponsorship_counts": {
-    "unknown": 1044,
-    "citizens-only": 443,
+    "unknown": 1043,
+    "citizens-only": 442,
     "offers": 12,
     "no-sponsorship": 152
   },
   "posted_date_coverage": 0.992,
-  "enriched_this_run": 5,
-  "enrichment_detail_fetches": 3,
+  "enriched_this_run": 0,
+  "enrichment_detail_fetches": 0,
   "purged_this_run": 0,
-  "new_this_run": 5,
-  "open_total": 1651,
+  "new_this_run": 0,
+  "open_total": 1649,
   "detection_latency": {
     "median_minutes": 211.2,
     "p95_minutes": 1162.5,
@@ -77,6 +75,6 @@
   },
   "posting_lifetime": {
     "median_days": 23.0,
-    "sample_size": 2632
+    "sample_size": 2634
   }
 }

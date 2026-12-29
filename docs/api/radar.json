@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:20:07Z",
+ "generated_at": "2026-12-29T10:41:49Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -602,7 +602,7 @@
    "expected": "2026-08-20",
    "days_until": -131,
    "status": "open",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613",
    "note": ""
   },
   {
@@ -1205,20 +1205,6 @@
    "days_until": -117,
    "status": "open",
    "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
-   "note": ""
-  },
-  {
-   "company": "Waymo",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-03",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-03",
-   "days_until": -117,
-   "status": "open",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
    "note": ""
   },
   {
@@ -5717,6 +5703,20 @@
   },
   {
    "company": "The Exploration Company",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-03",
+   "days_until": -117,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Waymo",
    "last_cycle_posted": "",
    "posted_on": "2026-09-03",
    "precision": "day",

@@ -5,39 +5,23 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-29T18:43:39Z</updated>
+  <updated>2026-12-30T00:19:20Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:lever:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59</id>
-    <title>ACDS: Part-Time AI Operations Intern</title>
-    <link href="https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59"/>
-    <updated>2026-12-29T18:43:31Z</updated>
+    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572</id>
+    <title>Copart: Software Engineering Intern</title>
+    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572"/>
+    <updated>2026-12-30T00:19:15Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Lowell, AR · 15 USD/hr</summary>
+    <summary>Not stated · Software · Dallas, TX - Headquarters · Java, JavaScript, SQL, Angular, Spring · H-1B track record: ~83 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:workable:altrenai:AC536E5EE2</id>
-    <title>ALTREN AI: AI Data Science Intern (MAQR) - Summer 2027</title>
-    <link href="https://apply.workable.com/altrenai/j/AC536E5EE2/"/>
-    <updated>2026-12-29T18:43:31Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Santa Monica, California, United States · $50/hr · Python, PyTorch, TensorFlow, scikit-learn, Pandas</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:altrenai:263B34D737</id>
-    <title>ALTREN AI: AI Data Science Intern (SOLT) - Summer 2027</title>
-    <link href="https://apply.workable.com/altrenai/j/263B34D737/"/>
-    <updated>2026-12-29T18:43:31Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Santa Monica, California, United States · $50/hr · Python, PyTorch, scikit-learn, Pandas, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b</id>
-    <title>Beli: Software Engineer Intern - Summer 2027</title>
-    <link href="https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b"/>
-    <updated>2026-12-29T18:43:31Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York City · Python, TypeScript, JavaScript, Angular, Django</summary>
+    <id>urn:intern-engine:greenhouse:sharpelectronics:4562130009</id>
+    <title>Sharp Electronics: AI &amp; Automation Summer Intern 🛂</title>
+    <link href="https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009"/>
+    <updated>2026-12-30T00:19:15Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Montvale, New Jersey, United States · Python, JavaScript, LLMs · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:beli:25876312-d48f-4464-bf22-3080b0ed9187</id>
@@ -48,12 +32,28 @@
     <summary>Summer 2027 · Data &amp; ML/AI · New York City · Python, SQL, Pandas, Tableau</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:OurNationalConversation:744000169149440</id>
-    <title>Our National Conversation: Software Development Intern</title>
-    <link href="https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440"/>
+    <id>urn:intern-engine:ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b</id>
+    <title>Beli: Software Engineer Intern - Summer 2027</title>
+    <link href="https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b"/>
+    <updated>2026-12-29T18:43:31Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York City · Python, TypeScript, JavaScript, Angular, Django</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59</id>
+    <title>ACDS: Part-Time AI Operations Intern</title>
+    <link href="https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59"/>
     <updated>2026-12-29T18:43:31Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Los Angeles, CA, United States (Remote) · Python, JavaScript, Git</summary>
+    <summary>Not stated · Data &amp; ML/AI · Lowell, AR · 15 USD/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296</id>
+    <title>Woven: Software Engineer, Tooling (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296"/>
+    <updated>2026-12-29T18:43:31Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Ann Arbor, MI · Python, C++, Rust, JavaScript, AWS · H-1B track record: ~47 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02</id>
@@ -64,12 +64,28 @@
     <summary>Not stated · Software · Ann Arbor, MI · $30–$55/hr · C++, Docker, Linux, Git · H-1B track record: ~47 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:lever:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296</id>
-    <title>Woven: Software Engineer, Tooling (Internship)</title>
-    <link href="https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296"/>
+    <id>urn:intern-engine:smartrecruiters:OurNationalConversation:744000169149440</id>
+    <title>Our National Conversation: Software Development Intern</title>
+    <link href="https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440"/>
     <updated>2026-12-29T18:43:31Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Ann Arbor, MI · Python, C++, Rust, JavaScript, AWS · H-1B track record: ~47 approvals (FY2022–2023)</summary>
+    <summary>Not stated · Software · Los Angeles, CA, United States (Remote) · Python, JavaScript, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:altrenai:263B34D737</id>
+    <title>ALTREN AI: AI Data Science Intern (SOLT) - Summer 2027</title>
+    <link href="https://apply.workable.com/altrenai/j/263B34D737/"/>
+    <updated>2026-12-29T18:43:31Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Santa Monica, California, United States · $50/hr · Python, PyTorch, scikit-learn, Pandas, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:altrenai:AC536E5EE2</id>
+    <title>ALTREN AI: AI Data Science Intern (MAQR) - Summer 2027</title>
+    <link href="https://apply.workable.com/altrenai/j/AC536E5EE2/"/>
+    <updated>2026-12-29T18:43:31Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Santa Monica, California, United States · $50/hr · Python, PyTorch, TensorFlow, scikit-learn, Pandas</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:codalinc:5520773008</id>
@@ -81,7 +97,7 @@
   </entry>
   <entry>
     <id>urn:intern-engine:lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9</id>
-    <title>Cologix: Data Center AI and Software Development Intern 🛂</title>
+    <title>Cologix: Summer Internship - Data Center AI and Software Development 🛂</title>
     <link href="https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9"/>
     <updated>2026-12-29T02:19:59Z</updated>
     <category term="Summer 2027"/>
@@ -142,22 +158,6 @@
     <updated>2026-12-28T18:50:20Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Hardware · Boise, ID, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ekcf.fa.us6.oraclecloud.com:8262</id>
-    <title>Powell: Mechanical Engineering Intern 🛂</title>
-    <link href="https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8262"/>
-    <updated>2026-12-28T00:54:21Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Houston, TX, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ekcf.fa.us6.oraclecloud.com:8273</id>
-    <title>Powell: Manufacturing Engineering Intern 🛂</title>
-    <link href="https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8273"/>
-    <updated>2026-12-28T00:54:21Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Northlake, IL, United States · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:clera:07b5eb62-a8b8-418e-87a3-b18a9201b20a</id>

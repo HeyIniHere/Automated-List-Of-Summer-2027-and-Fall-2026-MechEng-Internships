@@ -5,8 +5,32 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-30T07:47:51Z</updated>
+  <updated>2026-12-30T16:03:14Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:borgwarner:/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913</id>
+    <title>BorgWarner: Manufacturing Process Engineering Intern (Year-Round)</title>
+    <link href="https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913"/>
+    <updated>2026-12-30T16:03:10Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Kokomo Technical Center - Indiana - USA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bristolmyerssquibb:/job/San-Diego---CA---US/Agentic-AI---Knowledge-Graphs-Intern_R1609333</id>
+    <title>Bristol Myers Squibb: Agentic AI &amp; Knowledge Graphs Intern</title>
+    <link href="https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/San-Diego---CA---US/Agentic-AI---Knowledge-Graphs-Intern_R1609333"/>
+    <updated>2026-12-30T16:03:10Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Diego - CA - US · H-1B track record: ~226 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:bristolmyerssquibb:/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308</id>
+    <title>Bristol Myers Squibb: Summer Intern – AI for Single-Cell &amp; Spatial Genomics in Neurodegeneration</title>
+    <link href="https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308"/>
+    <updated>2026-12-30T16:03:10Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Seattle 400 Dexter - WA - US · H-1B track record: ~226 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:lever:hermeus:838b116b-4a15-4a9f-9f08-50f5d4d02246</id>
     <title>Hermeus: Avionics Manufacturing Engineering Intern - Summer 2027 🇺🇸</title>
@@ -782,29 +806,5 @@
     <updated>2026-12-23T22:46:48Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Waltham, Massachusetts, United States · $20–$27/hr · Python, C++, PyTorch, TensorFlow, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:bgeinc:5515449008</id>
-    <title>BGE: DALLAS - Structural Engineering - Transportation, Internship</title>
-    <link href="https://job-boards.greenhouse.io/bgeinc/jobs/5515449008"/>
-    <updated>2026-12-23T17:11:50Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · 2200 Ross Ave, Suite 2550, Dallas, TX 75201</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:bgeinccampus:5515450008</id>
-    <title>BGE: DALLAS - Structural Engineering - Transportation, Internship</title>
-    <link href="https://job-boards.greenhouse.io/bgeinccampus/jobs/5515450008"/>
-    <updated>2026-12-23T17:11:50Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · 2200 Ross Ave, Suite 2550, Dallas, TX 75201</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:cylndrstudios:8510153</id>
-    <title>CYLNDR Studios: CYLNDR Studios Internship - Jr. Developer</title>
-    <link href="https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153"/>
-    <updated>2026-12-23T17:11:50Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Durham, NC, New York, NY</summary>
   </entry>
 </feed>

@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fheyinihere.github.io%2FAutomated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%20hour-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml)
 
-### 1658 open roles (603 listed below) · 108 new this week
+### 1656 open roles (603 listed below) · 109 new this week
 
-5,359 employers tracked · updated Dec 30, 2026 at 00:19 UTC
+5,359 employers tracked · updated Dec 30, 2026 at 07:47 UTC
 
-_1215 have a cycle the employer stated · 443 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_1213 have a cycle the employer stated · 443 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/)** · **[📡 RSS](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml)** · **[⚙️ JSON API](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/api/jobs.json)** · **[✉️ Email alerts](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/#subscribe)**
 
@@ -132,7 +132,6 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Nightwing Intelligence Solutions | Software Developer Intern/Coop 🇺🇸 | Software | AL600: 600 Boulevard South +2 more | Dec 16, 2026 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) |
 | Vertex Pharmaceuticals ✓ | Summer Intern 2027, Structural and Physical Characterization 🛂 | Hardware | Boston, MA | Dec 16, 2026 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2) |
 | Motorola ✓ | Software Development Intern - Summer 2027 Internship 🏠 | Software | Utah Remote Work | Dec 15, 2026 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) |
-| Shield AI | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | Hardware | Seattle, WA, US | Dec 15, 2026 | [Apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333) |
 | Ralliant | AI Product Quality & Innovation Intern (Summer 2027) | Data & ML/AI | Beaverton, OR, United States | Dec 15, 2026 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) |
 | AbbVie ✓ | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | Data & ML/AI | North Chicago, IL, United States | Dec 15, 2026 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
 | Amazon ✓ | Aerospace Manufacturing Engineer Intern - Summer 2027 🇺🇸 | Hardware | Kirkland, Washington, USA | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027) |
@@ -144,6 +143,7 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | MetOx International | Mechanical Engineering Co-Op/Intern (Summer & Fall 2027) | Hardware | Houston, TX | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5508849008) |
 | Rocket Lab | Flight Software Intern Summer 2027 🇺🇸 | Software | Long Beach, CA | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | Bose ✓ | Audio Machine Learning Research Intern / Summer 2027 | Data & ML/AI | US, MA - Framingham | Dec 11, 2026 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) |
+| Hermeus | Avionics Manufacturing Engineering Intern - Summer 2027 🇺🇸 🆕 | Hardware | Atlanta, GA | Dec 10, 2026 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) |
 | Cypherpunk | Software Engineering Intern | Software | New York City | Dec 10, 2026 | [Apply](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5) |
 | ENFOS | Software Engineer Intern (Summer 2027) | Software | Chicago, IL | Dec 10, 2026 | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4547269009) |
 | Draper | Software Engineering Intern (Summer 2027) 🇺🇸 | Software | Cambridge, MA | Dec 10, 2026 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
@@ -311,6 +311,7 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Zoox ✓ | AI Engineering Intern, Operational Safety [Summer 2027] | Data & ML/AI | Foster City, CA | Nov 07, 2026 | [Apply](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) |
 | Notion ✓ | Software Engineering Intern, iOS (Summer 2027) | Software | New York, New York | Nov 06, 2026 | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) |
 | Notion ✓ | Software Engineering Intern, Full Stack (Summer 2027) | Software | San Francisco, California | Nov 06, 2026 | [Apply](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) |
+| Shield AI | 2027 Summer Intern - Hardware Test, Software Engineering #6342 | Hardware | Seattle, WA, US | Nov 06, 2026 | [Apply](https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29) |
 | Varda Space | Site Reliability Internship - Summer 2027 🇺🇸 | Other | El Segundo, California, United States | Nov 06, 2026 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003) |
 | Zoox ✓ | Data Science Intern [Summer 2027] | Data & ML/AI | Foster City, CA | Nov 06, 2026 | [Apply](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
 | Invesco ✓ | Early Career Intern - Real Estate (Data Science) | Data & ML/AI | Dallas, Texas | Nov 06, 2026 | [Apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Dallas-Texas/Early-Career-Intern---Real-Estate--Data-Science-_R-15091-1) |
@@ -351,7 +352,6 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Tevora | Cybersecurity Internship Summer 2027 - Threat | Security | Irvine, CA | Oct 31, 2026 | [Apply](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758) |
 | Tevora | Cybersecurity Internship Summer 2027 - International Organization for Standardization (ISO) | Security | Irvine, CA | Oct 31, 2026 | [Apply](https://jobs.lever.co/tevora/648630ae-0dce-4b80-af2b-911c2c8f159c) |
 | Stripe ✓ | Master's Machine Learning Engineer, Intern | Data & ML/AI | San Francisco, New York City, Seattle | Oct 30, 2026 | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
-| Garda Capital Partners | Infrastructure Engineer Intern | Software | Wayzata, Minnesota, United States | Oct 30, 2026 | [Apply](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) |
 | Skydio ✓ | Manufacturing Intern - Summer 2027 | Hardware | Hayward, California, United States | Oct 26, 2026 | [Apply](https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c) |
 | DoorDash ✓ | Mechanical Engineering, Intern - Labs (Summer 2027) | Hardware | Oakland, CA | Oct 22, 2026 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
 | Salesforce ✓ | Summer 2027 Intern - AI Research | Data & ML/AI | California - Palo Alto | Oct 20, 2026 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111) |
@@ -413,8 +413,8 @@ These postings never name a cycle — not in the title, not in the posting text 
 
 | Company | Role | Category | Location | Posted | Apply |
 |---|---|---|---|---|---|
-| Copart ✓ | Software Engineering Intern 🆕 | Software | Dallas, TX - Headquarters | Dec 29, 2026 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572) |
 | Sharp Electronics | AI & Automation Summer Intern 🛂 🆕 | Data & ML/AI | Montvale, New Jersey, United States | Dec 29, 2026 | [Apply](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) |
+| Copart ✓ | Software Engineering Intern 🆕 | Software | Dallas, TX - Headquarters | Dec 29, 2026 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572) |
 | ACDS | Part-Time AI Operations Intern 🆕 | Data & ML/AI | Lowell, AR | Dec 29, 2026 | [Apply](https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59) |
 | Woven ✓ | Software Engineer, Tooling (Internship) 🆕 | Software | Ann Arbor, MI | Dec 29, 2026 | [Apply](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296) |
 | Woven ✓ | Software Engineer, Embedded (Internship) 🆕 | Software | Ann Arbor, MI | Dec 29, 2026 | [Apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) |
@@ -741,6 +741,9 @@ _Why each one left is in the last column, because the two reasons carry differen
 
 | Company | Role | Cycle | Closed | Why |
 |---|---|---|---|---|
+| Allen Control Systems | Computer Vision/Machine Learning Intern, 2027 | Summer 2027 | 2026-12-30 | gone from feed |
+| Shield AI | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | Summer 2027 | 2026-12-30 | gone from feed |
+| State Street | State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027 | Summer 2027 | 2026-12-30 | gone from feed |
 | Radiance Technologies | Mechanical Engineer Intern | Summer 2027 | 2026-12-30 | gone from feed |
 | Scout AI | Embedded Software Engineer Intern (Summer 2027) | Summer 2027 | 2026-12-29 | gone from feed |
 | Waymo | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | Summer 2027 | 2026-12-29 | gone from feed |
@@ -778,9 +781,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 | The Toro Company | Hardware and Software Engineering Intern - Ditch Witch | Summer 2027 | 2026-12-23 | gone from feed |
 | The Toro Company | Manufacturing Engineer Intern - The Toro Company | Summer 2027 | 2026-12-23 | gone from feed |
 | Arc | Mechanical Engineering Intern - Powertrain | Summer 2027 | 2026-12-23 | gone from feed |
-| Arc | Manufacturing Engineering Intern | Summer 2027 | 2026-12-23 | gone from feed |
-| National Life | Data Science Intern – Summer 2027 | Summer 2027 | 2026-12-23 | gone from feed |
-| Coinbase | Analytics Engineer Intern | Summer 2027 | 2026-12-22 | gone from feed |
 
 </details>
 
@@ -799,7 +799,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,431 of 5,561 registered boards returned successfully across 12 ATS platforms (94% of boards attempted, 61% of the full registry) · completed in 119.6s · 35 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,519 of 5,561 registered boards returned successfully across 12 ATS platforms (95% of boards attempted, 63% of the full registry) · completed in 137.6s · 35 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:19:20Z",
+ "generated_at": "2026-12-30T07:47:51Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -1359,20 +1359,6 @@
    "days_until": -114,
    "status": "open",
    "url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Boston-MA-Parcel-B-Laboratory/XMLNAME-2027-Future-Talent-Program---Nonclinical-Drug-Safety-Data-Scientist---Intern_R412861",
-   "note": ""
-  },
-  {
-   "company": "Allen Control Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-08",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-08",
-   "days_until": -113,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037",
    "note": ""
   },
   {
@@ -5809,6 +5795,20 @@
    "source": "engine",
    "expected": "2026-09-07",
    "days_until": -114,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Allen Control Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-08",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-08",
+   "days_until": -113,
    "status": "dropped",
    "url": "",
    "note": ""

@@ -5,15 +5,15 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-30T00:19:20Z</updated>
+  <updated>2026-12-30T07:47:51Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572</id>
-    <title>Copart: Software Engineering Intern</title>
-    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572"/>
-    <updated>2026-12-30T00:19:15Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Dallas, TX - Headquarters · Java, JavaScript, SQL, Angular, Spring · H-1B track record: ~83 approvals (FY2022–2023)</summary>
+    <id>urn:intern-engine:lever:hermeus:838b116b-4a15-4a9f-9f08-50f5d4d02246</id>
+    <title>Hermeus: Avionics Manufacturing Engineering Intern - Summer 2027 🇺🇸</title>
+    <link href="https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246"/>
+    <updated>2026-12-30T07:47:45Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Atlanta, GA · 30–35 USD/hr · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:sharpelectronics:4562130009</id>
@@ -22,6 +22,14 @@
     <updated>2026-12-30T00:19:15Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Montvale, New Jersey, United States · Python, JavaScript, LLMs · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572</id>
+    <title>Copart: Software Engineering Intern</title>
+    <link href="https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572"/>
+    <updated>2026-12-30T00:19:15Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Dallas, TX - Headquarters · Java, JavaScript, SQL, Angular, Spring · H-1B track record: ~83 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:beli:25876312-d48f-4464-bf22-3080b0ed9187</id>
@@ -229,7 +237,7 @@
     <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1"/>
     <updated>2026-12-27T08:49:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Boston, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Boston, Massachusetts · $41.6k–$65k/yr · Python, Java, C++, JavaScript, React · H-1B track record: ~540 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:statestreet:/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272</id>
@@ -245,7 +253,7 @@
     <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232"/>
     <updated>2026-12-27T08:49:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Quincy, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Quincy, Massachusetts · $41.6k–$65k/yr · Python, Java, TypeScript, JavaScript, SQL · H-1B track record: ~540 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:statestreet:/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234</id>
@@ -253,7 +261,7 @@
     <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234"/>
     <updated>2026-12-27T08:49:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Quincy, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Quincy, Massachusetts · $41.6k–$65k/yr · Python, Java, SQL, Spring, AWS · H-1B track record: ~540 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:statestreet:/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236</id>
@@ -269,7 +277,7 @@
     <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237"/>
     <updated>2026-12-27T08:49:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Quincy, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Quincy, Massachusetts · $41.6k–$65k/yr · Java, C++, C#, JavaScript, LLMs · H-1B track record: ~540 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:statestreet:/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238</id>
@@ -277,7 +285,7 @@
     <link href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238"/>
     <updated>2026-12-27T08:49:52Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Quincy, Massachusetts · H-1B track record: ~540 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Quincy, Massachusetts · $41.6k–$65k/yr · Java, C++, C#, JavaScript, React · H-1B track record: ~540 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5</id>
@@ -798,13 +806,5 @@
     <updated>2026-12-23T17:11:50Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Durham, NC, New York, NY</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Veolia:744000168774989</id>
-    <title>Veolia: Manufacturing Software Engineer Intern 🛂</title>
-    <link href="https://jobs.smartrecruiters.com/Veolia/744000168774989"/>
-    <updated>2026-12-23T17:11:50Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Boulder, CO, United States · Python, Java, C#, SQL, Git · sponsorship: no-sponsorship</summary>
   </entry>
 </feed>

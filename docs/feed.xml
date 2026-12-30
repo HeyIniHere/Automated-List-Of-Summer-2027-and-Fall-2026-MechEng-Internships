@@ -5,8 +5,64 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-30T16:03:14Z</updated>
+  <updated>2026-12-30T21:57:59Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:greenhouse:asteraearlycareer2027:4767506005</id>
+    <title>Astera Labs: MRP Data Analyst Intern</title>
+    <link href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005"/>
+    <updated>2026-12-30T21:57:53Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · San Jose, CA · $35/hr · H-1B track record: ~29 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:loop:0919abc2-5aad-45ef-8139-da04aea0d0b1</id>
+    <title>Loop: 2027 Summer Intern | AI Software Engineer (Chicago)</title>
+    <link href="https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1"/>
+    <updated>2026-12-30T21:57:53Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Chicago, IL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:loop:7acccfe9-1876-46a5-b8d3-c83fd0451cbe</id>
+    <title>Loop: 2027 Summer Intern | AI Software Engineer (NY)</title>
+    <link href="https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe"/>
+    <updated>2026-12-30T21:57:53Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:loop:16667b24-c2c9-4d08-813c-00a8339ae706</id>
+    <title>Loop: 2027 Summer Intern | AI Software Engineer (SF)</title>
+    <link href="https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706"/>
+    <updated>2026-12-30T21:57:53Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:muonspace:5341005007</id>
+    <title>Muon Space: Product Management Intern-Information Systems (Summer 2027) 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/muonspace/jobs/5341005007"/>
+    <updated>2026-12-30T21:57:53Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Jose, CA · $40/hr · SQL, LLMs · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:RESPECInc:744000169430719</id>
+    <title>RESPEC: Student Engineering Intern - Mechanical</title>
+    <link href="https://jobs.smartrecruiters.com/RESPECInc/744000169430719"/>
+    <updated>2026-12-30T21:57:53Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Juneau, AK, United States · $26/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:8a2a89e6-21ea-48ae-b62e-fec680b8aedd</id>
+    <title>Woven: Software Engineer, Full Stack (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd"/>
+    <updated>2026-12-30T21:57:53Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Ann Arbor, MI · Python, TypeScript, JavaScript, SQL, React · H-1B track record: ~47 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:borgwarner:/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913</id>
     <title>BorgWarner: Manufacturing Process Engineering Intern (Year-Round)</title>
@@ -144,28 +200,12 @@
     <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA · 100,000–140,000 USD/yr · Python, C++, PyTorch, LLMs</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:100613</id>
-    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613"/>
-    <updated>2026-12-29T02:19:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · San Diego, CA, United States</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:iadugs.fa.ocs.oraclecloud.com:2382</id>
     <title>Legrand: Mechanical Engineer Intern</title>
     <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2382"/>
     <updated>2026-12-29T02:19:59Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · Concord, NC, United States · $19–$25/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:emit.fa.ca3.oraclecloud.com:101586</id>
-    <title>WSP: Mechanical Engineering Intern - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586"/>
-    <updated>2026-12-28T18:50:20Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Boston, MA, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009490</id>
@@ -766,45 +806,5 @@
     <updated>2026-12-23T22:46:48Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · New York City, NY · $20/hr · Python, TypeScript, JavaScript, SQL, Git · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8993554002</id>
-    <title>Samsung Research America: 2027 Summer Intern, Security Research Engineer (KNOX)</title>
-    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002"/>
-    <updated>2026-12-23T22:46:48Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · 665 Clyde Avenue, Mountain View,  CA, USA · Linux · H-1B track record: ~98 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8994178002</id>
-    <title>Samsung Research America: 2027 Summer Intern, Agentic Browser Research Engineer</title>
-    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002"/>
-    <updated>2026-12-23T22:46:48Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · 665 Clyde Avenue, Mountain View,  CA, USA · Python, TypeScript, JavaScript · H-1B track record: ~98 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Wavestone1:744000168797987</id>
-    <title>Wavestone: Internship Summer 2027 - Undergraduate Level  (Cybersecurity) 🛂</title>
-    <link href="https://jobs.smartrecruiters.com/Wavestone1/744000168797987"/>
-    <updated>2026-12-23T22:46:48Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Pittsburgh, PA, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Wavestone1:744000168801429</id>
-    <title>Wavestone: Internship Summer 2027 - Undergraduate Level (Data &amp; AI) 🛂</title>
-    <link href="https://jobs.smartrecruiters.com/Wavestone1/744000168801429"/>
-    <updated>2026-12-23T22:46:48Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Pittsburgh, PA, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workable:evolv-technology:46D1F60503</id>
-    <title>Evolve Technology: ML Engineer Intern, Edge AI &amp; Model Optimization (Summer 27)</title>
-    <link href="https://apply.workable.com/evolv-technology/j/46D1F60503/"/>
-    <updated>2026-12-23T22:46:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Waltham, Massachusetts, United States · $20–$27/hr · Python, C++, PyTorch, TensorFlow, LLMs</summary>
   </entry>
 </feed>

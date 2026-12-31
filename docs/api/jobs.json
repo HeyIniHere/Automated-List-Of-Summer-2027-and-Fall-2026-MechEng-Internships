@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T02:27:41Z",
+ "generated_at": "2026-12-31T10:29:06Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1657,
+ "count": 1655,
  "jobs": [
   {
    "id": "greenhouse:nuro:8470421",
@@ -13519,31 +13519,6 @@
    "remote": false
   },
   {
-   "id": "greenhouse:galaxydigitalservices:6250002004",
-   "company": "Galaxy",
-   "title": "2027 Digital Infrastructure Intern - NYC",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Software",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250002004",
-   "posted_at": "2026-11-06T09:12:05-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-06T15:00:34Z",
-   "sponsorship": "unknown",
-   "salary": "$55/hr",
-   "skills": [
-    "Python",
-    "Rust",
-    "SQL"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "lever:matchgroup:54a814d1-9a73-43d7-a266-c933ffd99ce3",
    "company": "Match Group",
    "title": "Backend Engineer Intern",
@@ -20331,27 +20306,6 @@
    "skills": [],
    "source": "oracle",
    "h1b_approvals": 38,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "smartrecruiters:RESPECInc:744000156379056",
-   "company": "RESPEC",
-   "title": "Student Intern (Civil or Structural Engineering)",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Hardware",
-   "location": "Juneau, AK, United States",
-   "url": "https://jobs.smartrecruiters.com/RESPECInc/744000156379056",
-   "posted_at": "2026-10-19T16:40:37.932Z",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-10-19T20:35:14Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [],
-   "source": "smartrecruiters",
-   "h1b_approvals": null,
    "program": "Internship",
    "remote": false
   },

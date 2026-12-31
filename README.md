@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fheyinihere.github.io%2FAutomated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%20hour-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml)
 
-### 1661 open roles (605 listed below) · 105 new this week
+### 1657 open roles (604 listed below) · 99 new this week
 
-5,360 employers tracked · updated Dec 30, 2026 at 21:57 UTC
+5,360 employers tracked · updated Dec 31, 2026 at 02:27 UTC
 
-_1215 have a cycle the employer stated · 446 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_1212 have a cycle the employer stated · 445 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/)** · **[📡 RSS](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml)** · **[⚙️ JSON API](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/api/jobs.json)** · **[✉️ Email alerts](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/#subscribe)**
 
@@ -75,9 +75,10 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 
 | Company | Role | Category | Location | Posted | Apply |
 |---|---|---|---|---|---|
+| Nuro ✓ | 2027 Summer Intern, Embedded Software Engineer 🆕 | Software | Mountain View, California (HQ) | Dec 30, 2026 | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) |
 | Muon Space | Product Management Intern-Information Systems (Summer 2027) 🇺🇸 🆕 | Software | San Jose, CA | Dec 30, 2026 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) |
-| Codal | Full Stack Software Engineer Intern - Summer 2027 Internship 🆕 | Software | Chicago, IL | Dec 28, 2026 | [Apply](http://codal.jobs?gh_jid=5520773008) |
-| Cologix | Summer Internship - Data Center AI and Software Development 🛂 🆕 | Data & ML/AI | Columbus, OH | Dec 28, 2026 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9) |
+| Codal | Full Stack Software Engineer Intern - Summer 2027 Internship | Software | Chicago, IL | Dec 28, 2026 | [Apply](http://codal.jobs?gh_jid=5520773008) |
+| Cologix | Summer Internship - Data Center AI and Software Development 🛂 | Data & ML/AI | Columbus, OH | Dec 28, 2026 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9) |
 | Stantec ✓ | Mechanical Engineering Intern - Buildings (Summer 2027) | Hardware | Denver, CO, United States | Dec 28, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009490) |
 | Stantec ✓ | Mechanical Engineering Intern - Buildings (Summer 2027) | Hardware | Phoenix, AZ, United States | Dec 28, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009491) |
 | Stantec ✓ | Mechanical Engineering Intern - Buildings (Summer 2027) | Hardware | Boise, ID, United States | Dec 28, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009492) |
@@ -306,7 +307,6 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Moog | Intern, Mechanical Design Engineering | Hardware | Buffalo, NY | Nov 09, 2026 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Mechanical-Design-Engineering_R-26-21029) |
 | Sierra Nevada Corporation | Functional Structural Engineer Intern (Summer 2027) 🇺🇸 | Hardware | Lone Tree, CO | Nov 09, 2026 | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Functional-Structural-Engineer-Intern--Summer-2027-_R0031371-1) |
 | Warner Bros. ✓ | WB Games Software Engineering Co-op: Needham, MA - January-May 2027 | Software | MA Needham 117 Kendrick St | Nov 09, 2026 | [Apply](https://warnerbros.wd5.myworkdayjobs.com/global/job/MA-Needham-117-Kendrick-St/WB-Games-Engineering-Co-op--Needham--MA---January-May-2027_R000109901) |
-| Warner Bros. ✓ | WB Games Product Management Co-op: Needham, MA - January-May 2027 | Software | MA Needham 117 Kendrick St | Nov 09, 2026 | [Apply](https://warnerbros.wd5.myworkdayjobs.com/global/job/MA-Needham-117-Kendrick-St/WB-Games-Product-Management-Co-op--Needham--MA---January-May-2027_R000109850) |
 | Zoox ✓ | AI Engineering Intern, Operational Safety [Summer 2027] | Data & ML/AI | Foster City, CA | Nov 07, 2026 | [Apply](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) |
 | Notion ✓ | Software Engineering Intern, iOS (Summer 2027) | Software | New York, New York | Nov 06, 2026 | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) |
 | Notion ✓ | Software Engineering Intern, Full Stack (Summer 2027) | Software | San Francisco, California | Nov 06, 2026 | [Apply](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) |
@@ -352,6 +352,7 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Tevora | Cybersecurity Internship Summer 2027 - International Organization for Standardization (ISO) | Security | Irvine, CA | Oct 31, 2026 | [Apply](https://jobs.lever.co/tevora/648630ae-0dce-4b80-af2b-911c2c8f159c) |
 | Stripe ✓ | Master's Machine Learning Engineer, Intern | Data & ML/AI | San Francisco, New York City, Seattle | Oct 30, 2026 | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
 | Garda Capital Partners | Infrastructure Engineer Intern | Software | Wayzata, Minnesota, United States | Oct 30, 2026 | [Apply](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) |
+| United Parcel Service (UPS) | 2027 Industrial Engineering Summer Internship - Denver, CO 🇺🇸 | Hardware | US - COMMERCE CITY (CODEN) | Oct 30, 2026 | [Apply](https://hcmportal.wd5.myworkdayjobs.com/Search/job/US---COMMERCE-CITY-CODEN/XMLNAME-2027-Industrial-Engineering-Summer-Internship---Denver--CO_R26039749) |
 | Skydio ✓ | Manufacturing Intern - Summer 2027 | Hardware | Hayward, California, United States | Oct 26, 2026 | [Apply](https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c) |
 | DoorDash ✓ | Mechanical Engineering, Intern - Labs (Summer 2027) | Hardware | Oakland, CA | Oct 22, 2026 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
 | Salesforce ✓ | Summer 2027 Intern - AI Research | Data & ML/AI | California - Palo Alto | Oct 20, 2026 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111) |
@@ -359,7 +360,6 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Anduril | 2027 Firmware Engineer Intern | Hardware | Costa Mesa, California, United States | Oct 13, 2026 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007) |
 | DoorDash ✓ | Software Engineer, Intern - Labs (Summer 2027) | Software | San Francisco, CA | Oct 08, 2026 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) |
 | IMC Trading | Machine Learning Engineer Intern - Summer 2027 | Data & ML/AI | New York, United States | Oct 08, 2026 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) |
-| Apple Bank | 2027 Summer Intern- Information Security 🛂 | Security | New York, NY | Oct 07, 2026 | [Apply](https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern--Information-Security_2026-1416) |
 | Hudson River Trading ✓ | Data Scientist Intern - 2027 | Data & ML/AI | New York, NY, United States | Oct 05, 2026 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369) |
 | Affirm ✓ | Software Engineer Intern (Summer 2027), Early Career | Software | San Francisco, California, United States | Oct 02, 2026 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
 | Pinterest ✓ | Software Engineering Intern 2027 (Toronto) | Software | Toronto, ON, CA | Oct 01, 2026 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
@@ -407,23 +407,23 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Applied Materials ✓ | 2026-27 Materials Engineering (Thin Film) Co-op, Doctorate (Gloucester, MA) | Hardware | Gloucester,MA | Apr 01, 2026 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2026-Fall-Materials-Engineering-Co-op---Doctorate--Gloucester--MA-_R2611503) |
 | Alloy Enterprises | Co-Op, Thermal Test Engineer, Fall 2026 (July-December) 🇺🇸 | Hardware | Burlington, MA | Mar 25, 2026 | [Apply](https://jobs.ashbyhq.com/alloyenterprises/946e7ae1-d2ac-4889-a72a-268b0aeda9bd) |
 
-## Recently posted — cycle not stated  (279 roles)
+## Recently posted — cycle not stated  (278 roles)
 
 These postings never name a cycle — not in the title, not in the posting text — so neither do we. They're recent tech internships (posted within the last few weeks), often exactly the early drops worth applying to first; we just can't tell you which cycle they're for, and we'd rather say so than guess. The moment a posting's own text states a cycle, the role moves up into that section automatically.
 
 | Company | Role | Category | Location | Posted | Apply |
 |---|---|---|---|---|---|
 | Astera Labs ✓ | MRP Data Analyst Intern 🆕 | Data & ML/AI | San Jose, CA | Dec 30, 2026 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
-| RESPEC | Student Engineering Intern - Mechanical 🆕 | Hardware | Juneau, AK, United States | Dec 30, 2026 | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000169430719) |
 | Woven ✓ | Software Engineer, Full Stack (Internship) 🆕 | Software | Ann Arbor, MI | Dec 30, 2026 | [Apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd) |
+| RESPEC | Student Engineering Intern - Mechanical 🆕 | Hardware | Juneau, AK, United States | Dec 30, 2026 | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000169430719) |
 | Sharp Electronics | AI & Automation Summer Intern 🛂 🆕 | Data & ML/AI | Montvale, New Jersey, United States | Dec 29, 2026 | [Apply](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) |
 | Copart ✓ | Software Engineering Intern 🆕 | Software | Dallas, TX - Headquarters | Dec 29, 2026 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572) |
 | ACDS | Part-Time AI Operations Intern 🆕 | Data & ML/AI | Lowell, AR | Dec 29, 2026 | [Apply](https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59) |
 | Woven ✓ | Software Engineer, Tooling (Internship) 🆕 | Software | Ann Arbor, MI | Dec 29, 2026 | [Apply](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296) |
 | Woven ✓ | Software Engineer, Embedded (Internship) 🆕 | Software | Ann Arbor, MI | Dec 29, 2026 | [Apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) |
 | Our National Conversation | Software Development Intern 🏠 🆕 | Software | Los Angeles, CA, United States (Remote) | Dec 28, 2026 | [Apply](https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440) |
-| Institute of Foundation Models | AI Research Intern - Product 🆕 | Data & ML/AI | Sunnyvale, CA | Dec 28, 2026 | [Apply](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8) |
-| Legrand | Mechanical Engineer Intern 🆕 | Hardware | Concord, NC, United States | Dec 28, 2026 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2382) |
+| Institute of Foundation Models | AI Research Intern - Product | Data & ML/AI | Sunnyvale, CA | Dec 28, 2026 | [Apply](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8) |
+| Legrand | Mechanical Engineer Intern | Hardware | Concord, NC, United States | Dec 28, 2026 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2382) |
 | Clera | Product Engineer Intern, Mobile | Software | United States | Dec 27, 2026 | [Apply](https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a) |
 | ZOLL Medical Corporation | Software Engineering Intern | Software | Chelmsford, MA | Dec 25, 2026 | [Apply](https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923) |
 | ConnectPrep | Data Analyst Internship 🇺🇸 🏠 | Data & ML/AI | Washington +2 more | Dec 25, 2026 | [Apply](https://apply.workable.com/connectprep/j/620BFD5091/) |
@@ -672,7 +672,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Base Power | Embedded Software Engineering Intern | Software | Austin, TX | Sep 14, 2026 | [Apply](https://jobs.ashbyhq.com/base-power/a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7) |
 | Thermo Fisher Scientific ✓ | Industrial Engineering Co-op | Hardware | Rochester, New York, USA | Sep 11, 2026 | [Apply](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Rochester-New-York-USA/Industrial-Engineering-Co-op_R-01366625) |
 | Thermo Fisher Scientific ✓ | Mechanical Engineering Co-op | Hardware | Rochester, New York, USA | Sep 11, 2026 | [Apply](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Rochester-New-York-USA/Mechanical-Engineering-Co-op_R-01366623) |
-| DigiKey | Product Management & Supplier Development Intern 🛂 | Software | Thief River Falls, MN | Sep 11, 2026 | [Apply](https://digikey.wd5.myworkdayjobs.com/digi-key/job/Thief-River-Falls-MN/Product-Management---Supplier-Development-Intern_R5829) |
 | Moog | Intern, Mechanical Manufacturing Engineering | Hardware | Blacksburg, VA | Sep 11, 2026 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Mechanical-Manufacturing-Engineering_R-26-19925) |
 | Niagara Bottling ✓ | Manufacturing Internship - Plainfield | Hardware | Plainfield - Plainfield, IN | Sep 10, 2026 | [Apply](https://niagarawater.wd5.myworkdayjobs.com/niagara/job/Plainfield---Plainfield-IN/Manufacturing-Internship---Plainfield_R56553) |
 | RTX | Co-Op, Software Engineer- Onsite 🇺🇸 | Software | US-IA-CEDAR RAPIDS-109 ~ 400 Collins Rd… | Sep 10, 2026 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-109--400-Collins-Rd-NE--BLDG-109/Co-Op--Software-Engineer--Onsite_01871298) |
@@ -734,7 +733,7 @@ Stop refreshing career pages. 🎯 = the employer's **own posted date**, read fr
 | 🎯 Western Digital | Jun 28 | dropped Jun 28 | ✅ [open now](https://jobs.smartrecruiters.com/WesternDigital/744000160975819) |
 | 🎯 Glean | Sep 03 | dropped Sep 03 · closed | 🗓️ dropped |
 
-_570 companies on the [full radar](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/#radar). **549** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
+_571 companies on the [full radar](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/#radar). **550** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
 <summary><strong>Recently closed</strong> — 40 roles that left the list in the last 14 days</summary>
@@ -743,6 +742,10 @@ _Why each one left is in the last column, because the two reasons carry differen
 
 | Company | Role | Cycle | Closed | Why |
 |---|---|---|---|---|
+| DV Trading | Software Developer Intern - Summer 2027 (DV Equities) | Summer 2027 | 2026-12-31 | gone from feed |
+| Apple Bank | 2027 Summer Intern- Information Security | Summer 2027 | 2026-12-31 | gone from feed |
+| Howden | Underwriting Intern, Cyber | Summer 2027 | 2026-12-31 | gone from feed |
+| Warner Bros. | WB Games Product Management Co-op: Needham, MA - January-May 2027 | Summer 2027 | 2026-12-31 | gone from feed |
 | WSP | Mechanical Engineering Intern - Summer 2027 | Summer 2027 | 2026-12-30 | gone from feed |
 | WSP | Mechanical Engineering Intern - Summer 2027 | Summer 2027 | 2026-12-30 | gone from feed |
 | Allen Control Systems | Computer Vision/Machine Learning Intern, 2027 | Summer 2027 | 2026-12-30 | gone from feed |
@@ -779,10 +782,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 | Workday | Machine Learning Engineer Intern | Summer 2027 | 2026-12-24 | gone from feed |
 | Workday | Software Application Development Engineer Intern | Summer 2027 | 2026-12-24 | gone from feed |
 | Workday | Software Development Engineer Intern | Summer 2027 | 2026-12-24 | gone from feed |
-| United Parcel Service (UPS) | 2027 Industrial Engineering Summer Internship - Phoenix, AZ | Summer 2027 | 2026-12-23 | gone from feed |
-| The Toro Company | Manufacturing Engineer Intern - Exmark | Summer 2027 | 2026-12-23 | gone from feed |
-| The Toro Company | Mechanical Engineering Intern - HammerHead | Summer 2027 | 2026-12-23 | gone from feed |
-| The Toro Company | Hardware and Software Engineering Intern - Ditch Witch | Summer 2027 | 2026-12-23 | gone from feed |
 
 </details>
 
@@ -801,7 +800,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,492 of 5,564 registered boards returned successfully across 12 ATS platforms (95% of boards attempted, 62% of the full registry) · completed in 124.7s · 36 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,568 of 5,564 registered boards returned successfully across 12 ATS platforms (90% of boards attempted, 64% of the full registry) · completed in 335.2s · 36 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

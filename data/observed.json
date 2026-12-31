@@ -5926,6 +5926,18 @@
     }
    }
   },
+  "nuro": {
+   "name": "Nuro",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-30",
+     "role_ids": [
+      "greenhouse:nuro:8470421"
+     ],
+     "count": 1
+    }
+   }
+  },
   "nvent": {
    "name": "nVent",
    "cycles": {
@@ -9481,5 +9493,5 @@
    }
   }
  },
- "updated_at": "2026-12-30T21:57:53Z"
+ "updated_at": "2026-12-31T02:27:37Z"
 }

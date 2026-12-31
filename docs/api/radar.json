@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:29:06Z",
+ "generated_at": "2026-12-31T18:34:21Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -4246,6 +4246,20 @@
    "note": ""
   },
   {
+   "company": "Empower",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-31",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-31",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
+   "note": ""
+  },
+  {
    "company": "APEX Analytix",
    "last_cycle_posted": "",
    "posted_on": "",
@@ -7998,5 +8012,5 @@
    "note": ""
   }
  ],
- "count": 571
+ "count": 572
 }

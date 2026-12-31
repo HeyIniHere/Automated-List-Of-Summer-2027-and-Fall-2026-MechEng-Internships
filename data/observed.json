@@ -2640,6 +2640,18 @@
     }
    }
   },
+  "empower": {
+   "name": "Empower",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-31",
+     "role_ids": [
+      "workday:empower:/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444"
+     ],
+     "count": 1
+    }
+   }
+  },
   "endeavour": {
    "name": "Endeavour",
    "cycles": {
@@ -7304,9 +7316,10 @@
       "greenhouse:samsungresearchamericainternship:8971836002",
       "greenhouse:samsungresearchamericainternship:8976875002",
       "greenhouse:samsungresearchamericainternship:8993554002",
-      "greenhouse:samsungresearchamericainternship:8994178002"
+      "greenhouse:samsungresearchamericainternship:8994178002",
+      "greenhouse:samsungresearchamericainternship:9001225002"
      ],
-     "count": 10
+     "count": 11
     }
    }
   },
@@ -9493,5 +9506,5 @@
    }
   }
  },
- "updated_at": "2026-12-31T10:29:00Z"
+ "updated_at": "2026-12-31T18:34:16Z"
 }

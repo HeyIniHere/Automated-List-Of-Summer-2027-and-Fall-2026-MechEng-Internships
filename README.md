@@ -6,9 +6,9 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fheyinihere.github.io%2FAutomated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%20hour-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml)
 
-### 1643 open roles (603 listed below) · 87 new this week
+### 1643 open roles (603 listed below) · 83 new this week
 
-5,370 employers tracked · updated Jan 01, 2027 at 16:40 UTC
+5,372 employers tracked · updated Jan 01, 2027 at 22:41 UTC
 
 _1206 have a cycle the employer stated · 437 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -36,7 +36,7 @@ This is an engine, not a hand-kept list. It polls company career feeds several t
 - **A date on nearly every role** - taken from the job portal itself where the portal states one, so newest-first actually means newest. The exact coverage figure is printed at the bottom of this page every run.
 - **Skill tags + pay, extracted** - every posting's text is scanned for the stack it wants (Python, C++, PyTorch, ...) and the pay it states - searchable on the [dashboard](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/), included in the CSV and API.
 - **Alerts your way** - [email digests](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/#subscribe) or [RSS](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml) (point any reader, or a Slack/Discord RSS integration, at it) - plus a [live dashboard](https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/) with search, filters, and a saved-roles list that never leaves your browser.
-- **An engine, not a spreadsheet** - 5,574 job-board endpoints (5,370 distinct employers; some run more than one board) polled every hour across 12 ATS platforms, full source and tests in this repo.
+- **An engine, not a spreadsheet** - 5,576 job-board endpoints (5,372 distinct employers; some run more than one board) polled every hour across 12 ATS platforms, full source and tests in this repo.
 
 ## Scope
 
@@ -78,7 +78,7 @@ I'm building this in the open and adding to it as it grows. Recently shipped: **
 | Samsung Research America ✓ | 2027 Summer Intern, AI Wireless Research 🆕 | Data & ML/AI | 6105 Tennyson Pkwy +2 more | Dec 31, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) |
 | Empower | Summer 2027 Intern - Data Scientist 🛂 🆕 | Data & ML/AI | CO Greenwood Village | Dec 31, 2026 | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) |
 | Nuro ✓ | 2027 Summer Intern, Embedded Software Engineer 🆕 | Software | Mountain View, California (HQ) | Dec 30, 2026 | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) |
-| Muon Space | Product Management Intern-Information Systems (Summer 2027) 🇺🇸 🆕 | Software | San Jose, CA | Dec 30, 2026 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) |
+| Muon Space | Product Management Intern-Information Systems (Summer 2027) 🇺🇸 | Software | San Jose, CA | Dec 30, 2026 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) |
 | Codal | Full Stack Software Engineer Intern - Summer 2027 Internship | Software | Chicago, IL | Dec 28, 2026 | [Apply](http://codal.jobs?gh_jid=5520773008) |
 | Cologix | Summer Internship - Data Center AI and Software Development 🛂 | Data & ML/AI | Columbus, OH | Dec 28, 2026 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9) |
 | Stantec ✓ | Mechanical Engineering Intern - Buildings (Summer 2027) | Hardware | Denver, CO, United States | Dec 28, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009490) |
@@ -417,9 +417,9 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Texas Instruments ✓ | Manufacturing Technician Intern (Dallas/Richardson, TX) 🛂 🆕 | Hardware | Dallas, TX, United States | Jan 01, 2027 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020934) |
 | Texas Instruments ✓ | Manufacturing Technician Intern (South Portland, ME) 🛂 🆕 | Hardware | South Portland, ME, United States | Jan 01, 2027 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020936) |
 | Mayo Clinic ✓ | Intern- Computational Pathology and AI 🛂 🆕 | Data & ML/AI | Rochester, MN, United States | Dec 31, 2026 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) |
-| Astera Labs ✓ | MRP Data Analyst Intern 🆕 | Data & ML/AI | San Jose, CA | Dec 30, 2026 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
-| Woven ✓ | Software Engineer, Full Stack (Internship) 🆕 | Software | Ann Arbor, MI | Dec 30, 2026 | [Apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd) |
-| RESPEC | Student Engineering Intern - Mechanical 🆕 | Hardware | Juneau, AK, United States | Dec 30, 2026 | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000169430719) |
+| Astera Labs ✓ | MRP Data Analyst Intern | Data & ML/AI | San Jose, CA | Dec 30, 2026 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
+| Woven ✓ | Software Engineer, Full Stack (Internship) | Software | Ann Arbor, MI | Dec 30, 2026 | [Apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd) |
+| RESPEC | Student Engineering Intern - Mechanical | Hardware | Juneau, AK, United States | Dec 30, 2026 | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000169430719) |
 | Sharp Electronics | AI & Automation Summer Intern 🛂 | Data & ML/AI | Montvale, New Jersey, United States | Dec 29, 2026 | [Apply](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) |
 | Copart ✓ | Software Engineering Intern | Software | Dallas, TX - Headquarters | Dec 29, 2026 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572) |
 | ACDS | Part-Time AI Operations Intern | Data & ML/AI | Lowell, AR | Dec 29, 2026 | [Apply](https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59) |
@@ -799,7 +799,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,448 of 5,574 registered boards returned successfully across 12 ATS platforms (91% of boards attempted, 61% of the full registry) · completed in 406.3s · 28 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,510 of 5,576 registered boards returned successfully across 12 ATS platforms (91% of boards attempted, 62% of the full registry) · completed in 231.0s · 36 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

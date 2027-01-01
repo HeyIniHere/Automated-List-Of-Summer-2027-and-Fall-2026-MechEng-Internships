@@ -5,8 +5,40 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2027-01-01T00:12:32Z</updated>
+  <updated>2027-01-01T08:03:17Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:workday:plains:/job/Houston-TX/Intern--Cybersecurity-and-Risk_R0015348-1</id>
+    <title>Plains All American Pipeline: Intern, Cybersecurity and Risk</title>
+    <link href="https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Cybersecurity-and-Risk_R0015348-1"/>
+    <updated>2027-01-01T08:03:11Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Houston, TX</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25020931</id>
+    <title>Texas Instruments: Manufacturing Technician Intern (Lehi, UT) 🛂</title>
+    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020931"/>
+    <updated>2027-01-01T08:03:11Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Lehi, UT, United States · sponsorship: no-sponsorship · H-1B track record: ~234 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25020934</id>
+    <title>Texas Instruments: Manufacturing Technician Intern (Dallas/Richardson, TX) 🛂</title>
+    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020934"/>
+    <updated>2027-01-01T08:03:11Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Dallas, TX, United States · sponsorship: no-sponsorship · H-1B track record: ~234 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25020936</id>
+    <title>Texas Instruments: Manufacturing Technician Intern (South Portland, ME) 🛂</title>
+    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020936"/>
+    <updated>2027-01-01T08:03:11Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · South Portland, ME, United States · sponsorship: no-sponsorship · H-1B track record: ~234 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:9001225002</id>
     <title>Samsung Research America: 2027 Summer Intern, AI Wireless Research</title>
@@ -465,11 +497,11 @@
   </entry>
   <entry>
     <id>urn:intern-engine:workday:sargentlundy:/job/Charlotte-NC/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26454</id>
-    <title>Sargent &amp; Lundy: Structural Engineering Intern - Nuclear (Summer 2027)</title>
+    <title>Sargent &amp; Lundy: Structural Engineering Intern - Nuclear (Summer 2027) 🛂</title>
     <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Charlotte-NC/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26454"/>
     <updated>2026-12-26T18:01:37Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Charlotte, NC</summary>
+    <summary>Summer 2027 · Hardware · Charlotte, NC · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:sargentlundy:/job/Chattanooga-TN/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26522</id>
@@ -529,11 +561,11 @@
   </entry>
   <entry>
     <id>urn:intern-engine:workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Energy---Industrial--Summer-2027-_JR-2026-27068</id>
-    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Energy &amp; Industrial (Summer 2027)</title>
+    <title>Sargent &amp; Lundy: Mechanical Engineering Intern - Energy &amp; Industrial (Summer 2027) 🛂</title>
     <link href="https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Mechanical-Engineering-Intern---Energy---Industrial--Summer-2027-_JR-2026-27068"/>
     <updated>2026-12-26T18:01:37Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Englewood, CO</summary>
+    <summary>Summer 2027 · Hardware · Englewood, CO · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:sargentlundy:/job/Englewood-CO/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-25856-1</id>
@@ -774,37 +806,5 @@
     <updated>2026-12-24T03:13:29Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · Boston, MA, USA · H-1B track record: ~60 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:xenergy:/job/Gaithersburg-MD/Mechanical-Engineering-Intern_R101489</id>
-    <title>X-energy: Mechanical Engineering Intern</title>
-    <link href="https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Gaithersburg-MD/Mechanical-Engineering-Intern_R101489"/>
-    <updated>2026-12-24T03:13:29Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Gaithersburg, MD · $25/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:zoll:/job/Pawtucket-RI/Manufacturing-Engineering-Co-Op_R21171</id>
-    <title>ZOLL Medical Corporation: Manufacturing Engineering Co-Op</title>
-    <link href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pawtucket-RI/Manufacturing-Engineering-Co-Op_R21171"/>
-    <updated>2026-12-24T03:13:29Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Pawtucket, RI</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:zoll:/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R21122</id>
-    <title>ZOLL Medical Corporation: Manufacturing Engineering Intern</title>
-    <link href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R21122"/>
-    <updated>2026-12-24T03:13:29Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · US CA San Jose</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8</id>
-    <title>Weave: Data Engineer Intern</title>
-    <link href="https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8"/>
-    <updated>2026-12-23T22:46:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Weave - Headquarters (Lehi, UT) · Python, SQL, Git</summary>
   </entry>
 </feed>

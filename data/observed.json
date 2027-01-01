@@ -6433,6 +6433,18 @@
     }
    }
   },
+  "plains all american pipeline": {
+   "name": "Plains All American Pipeline",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-15",
+     "role_ids": [
+      "workday:plains:/job/Houston-TX/Intern--Cybersecurity-and-Risk_R0015348-1"
+     ],
+     "count": 1
+    }
+   }
+  },
   "planet": {
    "name": "Planet",
    "cycles": {
@@ -9506,5 +9518,5 @@
    }
   }
  },
- "updated_at": "2027-01-01T00:12:25Z"
+ "updated_at": "2027-01-01T08:03:11Z"
 }

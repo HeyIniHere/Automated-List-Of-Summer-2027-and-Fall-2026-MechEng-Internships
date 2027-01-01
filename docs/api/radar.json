@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:12:32Z",
+ "generated_at": "2027-01-01T08:03:18Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -1428,7 +1428,7 @@
    "expected": "2026-09-08",
    "days_until": -115,
    "status": "open",
-   "url": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
+   "url": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-op--May---December-2027-_R0023613",
    "note": ""
   },
   {
@@ -3434,20 +3434,6 @@
    "note": ""
   },
   {
-   "company": "EP Wealth Advisors",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-11",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-11",
-   "days_until": -51,
-   "status": "open",
-   "url": "https://jobs.lever.co/epwealth/6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9",
-   "note": ""
-  },
-  {
    "company": "Huron",
    "last_cycle_posted": "",
    "posted_on": "2026-11-11",
@@ -3991,6 +3977,20 @@
    "days_until": -22,
    "status": "open",
    "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
+   "note": ""
+  },
+  {
+   "company": "Plains All American Pipeline",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-15",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-15",
+   "days_until": -17,
+   "status": "open",
+   "url": "https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Cybersecurity-and-Risk_R0015348-1",
    "note": ""
   },
   {
@@ -7732,6 +7732,20 @@
    "note": ""
   },
   {
+   "company": "EP Wealth Advisors",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-11",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-11",
+   "days_until": -51,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
    "company": "American Electric Power",
    "last_cycle_posted": "",
    "posted_on": "2026-11-12",
@@ -8012,5 +8026,5 @@
    "note": ""
   }
  ],
- "count": 572
+ "count": 573
 }

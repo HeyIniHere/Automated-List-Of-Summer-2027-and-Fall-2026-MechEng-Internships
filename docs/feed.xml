@@ -5,15 +5,15 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2026-12-31T18:34:21Z</updated>
+  <updated>2027-01-01T00:12:32Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:workday:empower:/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444</id>
-    <title>Empower: Summer 2027 Intern - Data Scientist 🛂</title>
-    <link href="https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444"/>
+    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:9001225002</id>
+    <title>Samsung Research America: 2027 Summer Intern, AI Wireless Research</title>
+    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002"/>
     <updated>2026-12-31T18:34:16Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · CO Greenwood Village · $24–$33/hr · Python, SQL · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 · Python, PyTorch, scikit-learn, Pandas · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:388028</id>
@@ -24,12 +24,12 @@
     <summary>Not stated · Data &amp; ML/AI · Rochester, MN, United States · Java, C++, SQL, Angular · sponsorship: no-sponsorship · H-1B track record: ~585 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:9001225002</id>
-    <title>Samsung Research America: 2027 Summer Intern, AI Wireless Research</title>
-    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002"/>
+    <id>urn:intern-engine:workday:empower:/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444</id>
+    <title>Empower: Summer 2027 Intern - Data Scientist 🛂</title>
+    <link href="https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444"/>
     <updated>2026-12-31T18:34:16Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 · Python, PyTorch, scikit-learn, Pandas · H-1B track record: ~98 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · CO Greenwood Village · $24–$33/hr · Python, SQL · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:nuro:8470421</id>
@@ -262,14 +262,6 @@
     <updated>2026-12-28T18:50:20Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Hardware · Boise, ID, United States · H-1B track record: ~96 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:clera:07b5eb62-a8b8-418e-87a3-b18a9201b20a</id>
-    <title>Clera: Product Engineer Intern, Mobile</title>
-    <link href="https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a"/>
-    <updated>2026-12-27T20:34:14Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · United States · $4K – $8K per month · TypeScript, Swift, Kotlin</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:clear:8507036</id>
@@ -806,5 +798,13 @@
     <updated>2026-12-24T03:13:29Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · US CA San Jose</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8</id>
+    <title>Weave: Data Engineer Intern</title>
+    <link href="https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8"/>
+    <updated>2026-12-23T22:46:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Weave - Headquarters (Lehi, UT) · Python, SQL, Git</summary>
   </entry>
 </feed>

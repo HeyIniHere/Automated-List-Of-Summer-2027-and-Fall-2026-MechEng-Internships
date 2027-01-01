@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:03:18Z",
+ "generated_at": "2027-01-01T16:40:41Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -1808,20 +1808,6 @@
    "status": "open",
    "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
    "note": ""
-  },
-  {
-   "company": "Robinhood",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-14",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-14",
-   "days_until": -109,
-   "status": "open",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-   "note": "opens fall"
   },
   {
    "company": "SingleStore",
@@ -6190,6 +6176,20 @@
    "status": "dropped",
    "url": "",
    "note": ""
+  },
+  {
+   "company": "Robinhood",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-14",
+   "days_until": -109,
+   "status": "dropped",
+   "url": "",
+   "note": "opens fall"
   },
   {
    "company": "Schroders",

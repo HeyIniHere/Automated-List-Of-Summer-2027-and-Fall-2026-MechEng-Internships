@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://heyinihere.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships"/>
-  <updated>2027-01-01T08:03:17Z</updated>
+  <updated>2027-01-01T16:40:40Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships</uri></author>
-  <entry>
-    <id>urn:intern-engine:workday:plains:/job/Houston-TX/Intern--Cybersecurity-and-Risk_R0015348-1</id>
-    <title>Plains All American Pipeline: Intern, Cybersecurity and Risk</title>
-    <link href="https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Cybersecurity-and-Risk_R0015348-1"/>
-    <updated>2027-01-01T08:03:11Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Houston, TX</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25020931</id>
     <title>Texas Instruments: Manufacturing Technician Intern (Lehi, UT) 🛂</title>
@@ -38,6 +30,14 @@
     <updated>2027-01-01T08:03:11Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Hardware · South Portland, ME, United States · sponsorship: no-sponsorship · H-1B track record: ~234 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:plains:/job/Houston-TX/Intern--Cybersecurity-and-Risk_R0015348-1</id>
+    <title>Plains All American Pipeline: Intern, Cybersecurity and Risk</title>
+    <link href="https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Cybersecurity-and-Risk_R0015348-1"/>
+    <updated>2027-01-01T08:03:11Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Houston, TX</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:9001225002</id>

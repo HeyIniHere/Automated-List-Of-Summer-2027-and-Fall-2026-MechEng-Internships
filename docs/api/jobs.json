@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T08:03:18Z",
+ "generated_at": "2027-01-01T16:40:41Z",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1645,
+ "count": 1643,
  "jobs": [
   {
    "id": "oracle:edbz.fa.us2.oraclecloud.com:25020931",
@@ -1171,33 +1171,6 @@
    ],
    "source": "smartrecruiters",
    "h1b_approvals": null,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "workday:spscommerce:/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
-   "company": "SPS Commerce",
-   "title": "Software Engineer Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
-   "category": "Software",
-   "location": "US MN Minneapolis Office",
-   "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
-   "posted_at": "2026-12-23T00:00:00Z",
-   "posted_at_source": "date_only",
-   "first_seen_at": "2026-12-23T17:11:50Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "Java",
-    "JavaScript",
-    "React",
-    "AWS"
-   ],
-   "source": "workday",
-   "h1b_approvals": 4,
    "program": "Internship",
    "remote": false
   },
@@ -7553,29 +7526,6 @@
    ],
    "source": "greenhouse",
    "h1b_approvals": 23,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:robinhood:8417735",
-   "company": "Robinhood",
-   "title": "Software Engineering Intern, iOS (Summer 2027)",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-   "posted_at": "2026-12-01T03:00:34-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-01T10:46:09Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Swift"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 310,
    "program": "Internship",
    "remote": false
   },

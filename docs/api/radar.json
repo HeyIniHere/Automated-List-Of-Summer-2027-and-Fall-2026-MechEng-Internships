@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T03:15:37Z",
+ "generated_at": "2027-01-02T11:15:40Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/HeyIniHere/Automated-List-Of-Summer-2027-and-Fall-2026-MechEng-Internships",
  "companies": [
@@ -2563,20 +2563,6 @@
    "days_until": -82,
    "status": "open",
    "url": "https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Manufacturing/Materials-Intern---Cleveland-Manufacturing_R7196",
-   "note": ""
-  },
-  {
-   "company": "Netflix",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-13",
-   "days_until": -81,
-   "status": "open",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
    "note": ""
   },
   {
@@ -7111,6 +7097,20 @@
    "source": "engine",
    "expected": "2026-10-12",
    "days_until": -82,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Netflix",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-13",
+   "days_until": -81,
    "status": "dropped",
    "url": "",
    "note": ""
